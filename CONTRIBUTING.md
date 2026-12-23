@@ -8,6 +8,6 @@
   phone connected, `./gradlew :app:connectedDebugAndroidTest` converts every format for real; it takes a while.
 - A new conversion option belongs in `media/JobSpec.kt`, is turned into an FFmpeg command in `engine/Planner.kt`, and
   gets a test in `PlannerTest`.
-- Changes in `native/` make the workflow build FFmpeg again, which takes about an hour.
+- Changes in `native/` make the workflow build FFmpeg again, which takes about a quarter of an hour.
 
 By contributing you agree that your work is published under GPL-3.0.
