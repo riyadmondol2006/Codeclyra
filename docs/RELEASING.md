@@ -34,5 +34,5 @@ which git ignores, and run `./gradlew :app:assembleRelease -Pbuild=<number>`.
 
 ## Native libraries
 
-FFmpeg and its codecs are built once for each state of `native/` by [native.yml](../.github/workflows/native.yml) and kept as a
+FFmpeg and its codecs are built once for each state of `native/` and [native.yml](../.github/workflows/native.yml) and kept as a
 pre-release `native-<hash>`. Later builds download them from there.

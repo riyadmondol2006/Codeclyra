@@ -1,5 +1,5 @@
 # Builds FFmpeg and its codecs from source and keeps the result as a pre-release "native-<hash>".
-# The hash covers everything in native/, so the libraries are rebuilt only when something there changes.
+# The hash covers native/ and this file, so the libraries are rebuilt only when one of them changes.
 name: Native libraries
 
 on:
@@ -30,7 +30,7 @@ jobs:
       - id: look
         env:
           GH_TOKEN: ${{ github.token }}
-          HASH: ${{ hashFiles('native/**') }}
+          HASH: ${{ hashFiles('native/**', '.github/workflows/native.yml') }}
         run: |
           tag="native-${HASH:0:12}"
           names=$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' 2>/dev/null || true)
@@ -55,6 +55,7 @@ jobs:
       - name: Install build tools
         run: |
           echo "CODECLYRA_NATIVE_WORK=$HOME/native-work" >> "$GITHUB_ENV"
+          echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/30.0.16248370" >> "$GITHUB_ENV" # the runner points at another version
           sudo apt-get update -q
           sudo apt-get install -yq ninja-build autoconf automake libtool pkg-config gperf gettext autopoint nasm
           pipx install 'meson>=1.11' # Ubuntu's own is too old for fontconfig
@@ -63,7 +64,7 @@ jobs:
       - name: Download the sources
         run: for attempt in 1 2 3; do native/fetch.sh && exit 0; sleep $((attempt * 30)); done; exit 1
       - name: Build
-        run: native/build.sh ${{ matrix.abi }}
+        run: grep Pkg.Revision "$ANDROID_NDK_HOME/source.properties" && native/build.sh ${{ matrix.abi }}
       - name: Show the log of a failed step
         if: failure()
         run: |
@@ -88,7 +89,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ needs.look.outputs.tag }}
         run: |
-          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1 || gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1 || gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --prerelease --latest=false \
             --title "FFmpeg libraries ${TAG#native-}" \
             --notes "Libraries built from the sources, patches and options in \`native/\` at commit $GITHUB_SHA. The app builds use them. **To install the app, take the [latest release](https://github.com/$GITHUB_REPOSITORY/releases/latest) instead.**"
           gh release upload "$TAG" ./*.tar.xz --repo "$GITHUB_REPOSITORY" --clobber

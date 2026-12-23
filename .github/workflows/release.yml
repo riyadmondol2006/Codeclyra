@@ -119,4 +119,8 @@ jobs:
             fi
             sleep $((attempt * 20))
           done
+          # GitHub refuses to tag a commit when a later push changed the workflows. That push has its own run.
+          if [ "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" != "$GITHUB_SHA" ]; then
+            echo "::notice title=Not published::A newer push is waiting and its release will contain this one."; exit 0
+          fi
           exit 1
