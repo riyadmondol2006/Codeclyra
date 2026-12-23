@@ -1,0 +1,722 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation and common actions -->
+    <string name="tab_tools">ابزارها</string>
+    <string name="tab_queue">صف</string>
+    <string name="tab_library">کتابخانه</string>
+    <string name="back">برگشت</string>
+    <string name="next">بعدی</string>
+    <string name="cancel">لغو</string>
+    <string name="save">ذخیره</string>
+    <string name="set">اعمال</string>
+    <string name="stop">توقف</string>
+    <string name="pause">مکث</string>
+    <string name="resume">ازسرگیری</string>
+    <string name="play">پخش</string>
+    <string name="retry">تلاش دوباره</string>
+    <string name="remove">برداشتن</string>
+    <string name="change">تغییر</string>
+    <string name="clear">پاک کردن</string>
+    <string name="copy">کپی</string>
+    <string name="copied">کپی شد</string>
+    <string name="share">هم‌رسانی</string>
+    <string name="delete">حذف</string>
+    <string name="rename">تغییر نام</string>
+    <string name="search">جستجو</string>
+    <string name="search_hint">نام فایل</string>
+    <string name="sort">مرتب‌سازی</string>
+    <string name="sort_date">تاریخ</string>
+    <string name="sort_name">نام</string>
+    <string name="sort_size">حجم</string>
+    <string name="sort_duration">مدت</string>
+    <string name="change_view">جابه‌جایی بین نمای شبکه‌ای و فهرست</string>
+    <string name="select_all">انتخاب همه</string>
+    <string name="clear_selection">لغو انتخاب</string>
+    <string name="settings">تنظیمات</string>
+    <string name="help">راهنما</string>
+    <string name="all">همه</string>
+    <string name="off">خاموش</string>
+    <string name="light">کم</string>
+    <string name="medium">متوسط</string>
+    <string name="strong">زیاد</string>
+    <string name="free">آزاد</string>
+    <string name="custom">سفارشی</string>
+    <string name="original">اصلی</string>
+    <string name="automatic">خودکار</string>
+    <string name="recommended">توصیه‌شده</string>
+    <string name="fastest">سریع‌ترین</string>
+    <string name="text">نوشته</string>
+    <string name="image">تصویر</string>
+    <string name="seconds">ثانیه</string>
+    <string name="name">نام</string>
+    <string name="file">فایل</string>
+    <string name="video">ویدیو</string>
+    <string name="videos">ویدیوها</string>
+    <string name="audio">صدا</string>
+    <string name="pictures">تصاویر</string>
+    <string name="subtitles">زیرنویس</string>
+    <string name="size">اندازه</string>
+    <string name="width">عرض</string>
+    <string name="height">ارتفاع</string>
+    <string name="speed">سرعت</string>
+    <string name="quality">کیفیت</string>
+    <string name="position">موقعیت</string>
+    <string name="strength">شدت</string>
+    <string name="language">زبان</string>
+
+    <!-- Home -->
+    <string name="recent">نتایج اخیر</string>
+    <string name="group_video">ویرایش ویدیو</string>
+    <string name="group_audio">صدا</string>
+    <string name="group_files">فایل‌ها</string>
+    <string name="choose_tool">انتخاب ابزار</string>
+
+    <!-- Tools -->
+    <string name="tool_compress">فشرده‌سازی</string>
+    <string name="tool_compress_hint">فایل کوچک‌تر با همان ظاهر</string>
+    <string name="tool_convert">تبدیل</string>
+    <string name="tool_convert_hint">MP4، MKV، MOV و بیشتر</string>
+    <string name="tool_extract_audio">ویدیو به صدا</string>
+    <string name="tool_extract_audio_hint">ذخیره صدا با قالب MP3، M4A و بیشتر</string>
+    <string name="tool_trim_video">برش ویدیو</string>
+    <string name="tool_trim_video_hint">نگه داشتن یا حذف بخش‌ها</string>
+    <string name="tool_merge_video">ادغام ویدیوها</string>
+    <string name="tool_merge_video_hint">پشت سر هم یا کنار هم</string>
+    <string name="tool_crop">برش کادر</string>
+    <string name="tool_crop_hint">حذف لبه‌های تصویر</string>
+    <string name="tool_speed">تغییر سرعت</string>
+    <string name="tool_speed_hint">حرکت آهسته، تند یا معکوس</string>
+    <string name="tool_split">تقسیم به چند بخش</string>
+    <string name="tool_split_hint">برای استوری و وضعیت</string>
+    <string name="tool_gif">ساخت GIF</string>
+    <string name="tool_gif_hint">GIF یا WebP متحرک</string>
+    <string name="tool_frames">ذخیره تصاویر</string>
+    <string name="tool_frames_hint">تبدیل فریم‌ها به عکس</string>
+    <string name="tool_stabilize">لرزش‌گیری ویدیو</string>
+    <string name="tool_stabilize_hint">کاهش لرزش دوربین</string>
+    <string name="tool_subtitles">زیرنویس</string>
+    <string name="tool_subtitles_hint">افزودن جداگانه یا چسباندن روی تصویر</string>
+    <string name="tool_watermark">واترمارک</string>
+    <string name="tool_watermark_hint">افزودن نوشته یا لوگو</string>
+    <string name="tool_replace_audio">افزودن موسیقی</string>
+    <string name="tool_replace_audio_hint">جایگزینی یا ترکیب صدا</string>
+    <string name="tool_convert_audio">تبدیل صدا</string>
+    <string name="tool_convert_audio_hint">MP3، M4A، WAV، FLAC و بیشتر</string>
+    <string name="tool_trim_audio">برش صدا</string>
+    <string name="tool_trim_audio_hint">ساخت آهنگ زنگ یا حذف بخش‌ها</string>
+    <string name="tool_merge_audio">ادغام صداها</string>
+    <string name="tool_merge_audio_hint">یکی کردن چند ضبط در یک فایل</string>
+    <string name="tool_clean_audio">حذف نویز</string>
+    <string name="tool_clean_audio_hint">خش‌خش کمتر، بلندی یکنواخت</string>
+    <string name="tool_tags">ویرایش برچسب‌ها</string>
+    <string name="tool_tags_hint">عنوان، هنرمند، تصویر جلد</string>
+    <string name="tool_repair">تعمیر فایل</string>
+    <string name="tool_repair_hint">برای ویدیوهایی که پخش یا جلو و عقب نمی‌شوند</string>
+    <string name="tool_command">فرمان FFmpeg</string>
+    <string name="tool_command_hint">اجرای فرمان دلخواه</string>
+    <string name="tool_info">جزئیات فایل</string>
+
+    <!-- Main button of each tool -->
+    <string name="action_extract">ذخیره صدا</string>
+    <string name="action_cut">برش</string>
+    <string name="action_merge">ادغام</string>
+    <string name="action_crop">برش کادر</string>
+    <string name="action_split">تقسیم</string>
+    <string name="action_create">ساختن</string>
+    <string name="action_save_pictures">ذخیره تصاویر</string>
+    <string name="action_repair">تعمیر</string>
+    <string name="action_run">اجرا</string>
+
+    <!-- Picking files -->
+    <string name="recent_files">اخیر</string>
+    <string name="folders">پوشه‌ها</string>
+    <string name="browse">مرور</string>
+    <string name="browse_files">مرور فایل‌ها</string>
+    <string name="system_picker">انتخاب از گالری</string>
+    <string name="allow_access">اجازه دسترسی</string>
+    <string name="open_settings">باز کردن تنظیمات</string>
+    <string name="access_title_video">ویدیوهایتان را اینجا ببینید</string>
+    <string name="access_title_audio">فایل‌های صوتی‌تان را اینجا ببینید</string>
+    <string name="access_text">برای دیدن فایل‌های این تلفن اجازه دسترسی بدهید، یا بدون دادن دسترسی فایل‌ها را تکی انتخاب کنید. چیزی بارگذاری نمی‌شود.</string>
+    <string name="partial_access">فقط ویدیوهایی که انتخاب کرده‌اید نشان داده می‌شوند.</string>
+    <string name="choose_more">انتخاب موارد بیشتر</string>
+    <string name="nothing_found">فایلی اینجا نیست</string>
+    <string name="nothing_found_text">Android بعضی انواع فایل مثل VOB یا MTS را پنهان می‌کند. برای یافتن آن‌ها از «مرور» استفاده کنید.</string>
+    <string name="no_match">موردی پیدا نشد</string>
+    <string name="no_match_text">نام کوتاه‌تری را امتحان کنید.</string>
+    <string name="add_files">افزودن فایل</string>
+    <plurals name="files">
+        <item quantity="one">%d فایل</item>
+        <item quantity="other">%d فایل</item>
+    </plurals>
+    <plurals name="files_selected">
+        <item quantity="one">%d مورد انتخاب شد</item>
+        <item quantity="other">%d مورد انتخاب شد</item>
+    </plurals>
+    <plurals name="skipping_files">
+        <item quantity="one">%d فایل خوانده نمی‌شود و از آن رد می‌شویم.</item>
+        <item quantity="other">%d فایل خوانده نمی‌شوند و از آن‌ها رد می‌شویم.</item>
+    </plurals>
+    <plurals name="start_many">
+        <item quantity="one">پردازش %d فایل</item>
+        <item quantity="other">پردازش %d فایل</item>
+    </plurals>
+    <plurals name="more_waiting">
+        <item quantity="one">%d مورد دیگر در انتظار</item>
+        <item quantity="other">%d مورد دیگر در انتظار</item>
+    </plurals>
+    <plurals name="delete_text">
+        <item quantity="one">%d فایل از تلفن شما حذف می‌شود. این کار برگشت‌پذیر نیست.</item>
+        <item quantity="other">%d فایل از تلفن شما حذف می‌شود. این کار برگشت‌پذیر نیست.</item>
+    </plurals>
+
+    <!-- Editor -->
+    <string name="reading_file">در حال خواندن فایل…</string>
+    <string name="cannot_open">این فایل خوانده نمی‌شود</string>
+    <string name="cannot_open_text">شاید خراب یا ناقص باشد، یا فایل ویدیویی یا صوتی نباشد.</string>
+    <string name="more_options">گزینه‌های بیشتر</string>
+    <string name="percent_smaller">%d%% کوچک‌تر</string>
+    <string name="percent_larger">%d%% بزرگ‌تر</string>
+    <string name="smart_footer">حجم فعلی %s. حجم نهایی هنگام تحلیل مشخص می‌شود.</string>
+    <string name="preview_unavailable">Android نمی‌تواند این قالب را پخش کند، ولی تبدیل آن ممکن است.</string>
+    <string name="need_audio_file">اول یک فایل صوتی اضافه کنید</string>
+    <string name="need_subtitle_file">اول زیرنویس اضافه کنید</string>
+    <string name="need_watermark">اول نوشته یا تصویر اضافه کنید</string>
+    <string name="need_command">فرمان باید {in} و {out} داشته باشد</string>
+    <string name="need_target">اول یک حجم انتخاب کنید</string>
+
+    <!-- Quality -->
+    <string name="how_small">چقدر کوچک؟</string>
+    <string name="rate_smart">هوشمند</string>
+    <string name="rate_target">حجم فایل</string>
+    <string name="rate_quality">کیفیت</string>
+    <string name="rate_bitrate">نرخ بیت</string>
+    <string name="smart_identical">کاملاً مثل اصل</string>
+    <string name="smart_identical_hint">حتی از نزدیک هم تفاوتی دیده نمی‌شود</string>
+    <string name="smart_great">ظاهر عالی</string>
+    <string name="smart_great_hint">بهترین تعادل برای نگهداری و هم‌رسانی</string>
+    <string name="smart_small">کوچک‌تر</string>
+    <string name="smart_small_hint">کمی نرم‌تر در نمایشگرهای بزرگ</string>
+    <string name="smart_tiny">کوچک‌ترین</string>
+    <string name="smart_tiny_hint">افت محسوس، برای پیام‌های سریع</string>
+    <string name="test_quality">پیش‌نمایش نتیجه</string>
+    <string name="testing">در حال آزمایش نمونه‌های کوتاه…</string>
+    <string name="test_failed">آزمایش برای این ویدیو انجام نشد. همچنان می‌توانید شروع کنید.</string>
+    <string name="test_result">حدود %1$d%% کوچک‌تر. کیفیت %2$d از ۱۰۰: %3$s.</string>
+    <string name="already_small">این ویدیو از قبل خوب فشرده شده است. کوچک‌تر کردنش کیفیت را به‌طور محسوسی کم می‌کند.</string>
+    <string name="quality_score">کیفیت %1$d از ۱۰۰: %2$s</string>
+    <string name="score_identical">کاملاً مثل اصل</string>
+    <string name="score_great">ظاهر عالی</string>
+    <string name="score_good">ظاهر خوب</string>
+    <string name="score_soft">کمی نرم</string>
+    <string name="score_poor">افت محسوس</string>
+    <string name="smaller_file">فایل کوچک‌تر</string>
+    <string name="better_picture">تصویر بهتر</string>
+    <string name="better_sound">صدای بهتر</string>
+    <string name="no_larger_than">حداکثر حجم</string>
+    <string name="target_hint">دو بار رمزگذاری و نتیجه را بررسی می‌کند تا از سقف مجاز بارگذاری بیشتر نشود</string>
+    <string name="share_of_original">نسبت به فایل اصلی</string>
+    <string name="share_each_hint">هر فایل حد خودش را دارد</string>
+    <string name="video_bitrate">نرخ بیت ویدیو</string>
+    <string name="before">قبل</string>
+    <string name="after">بعد</string>
+    <string name="compare">مقایسه با اصل</string>
+    <string name="compare_desc">قبل و بعد. برای مقایسه بکشید.</string>
+    <string name="compare_failed">بار کردن هر دو تصویر ممکن نشد</string>
+    <string name="show_video">نمایش ویدیو</string>
+
+    <!-- Formats and codecs -->
+    <string name="save_as">ذخیره با قالب</string>
+    <string name="all_formats">همه قالب‌ها</string>
+    <string name="keep_as_is">بدون تغییر</string>
+    <string name="video_codec">کدک ویدیو</string>
+    <string name="audio_codec">کدک صدا</string>
+    <string name="codec_copy">بدون هیچ افت کیفیتی کپی می‌شود</string>
+    <string name="codec_h264">تقریباً همه‌جا پخش می‌شود. فایل‌ها از کدک‌های جدیدتر بزرگ‌ترند.</string>
+    <string name="codec_hevc">حدود یک‌سوم کوچک‌تر از H.264. در بیشتر دستگاه‌های بعد از ۲۰۱۶ پخش می‌شود.</string>
+    <string name="codec_av1">کوچک‌ترین فایل‌ها. تلفن، مرورگر یا تلویزیون جدید لازم دارد.</string>
+    <string name="codec_vp9">مناسب وب و YouTube. رمزگذاری آن کند است.</string>
+    <string name="codec_vp8">برای پخش‌کننده‌های قدیمی وب. فایل‌های بزرگ‌تر.</string>
+    <string name="codec_mpeg4">برای تلفن‌ها و پخش‌کننده‌های قدیمی. فایل‌های بزرگ‌تر.</string>
+    <string name="codec_xvid">برای پخش‌کننده‌های DivX و قدیمی.</string>
+    <string name="codec_mpeg2">برای دستگاه‌های DVD و تلویزیون‌ها. فایل‌های بزرگ.</string>
+    <string name="codec_mpeg1">برای پخش‌کننده‌های خیلی قدیمی. فایل‌های بزرگ.</string>
+    <string name="codec_h263">برای اولین تلفن‌های همراه. کیفیت پایین.</string>
+    <string name="codec_wmv">برای پخش‌کننده‌های قدیمی Windows.</string>
+    <string name="codec_flv1">برای پخش‌کننده‌های قدیمی Flash. کیفیت پایین.</string>
+    <string name="codec_prores">برای تدوین با رایانه. فایل‌های خیلی بزرگ.</string>
+    <string name="acodec_aac">کیفیت خوب و پخش در همه‌جا</string>
+    <string name="acodec_mp3">همه‌جا پخش می‌شود، حتی در پخش‌کننده‌های قدیمی</string>
+    <string name="acodec_opus">بهترین کیفیت در حجم کم. پخش‌کننده جدیدتر لازم دارد.</string>
+    <string name="acodec_vorbis">قالب آزاد برای OGG و WebM</string>
+    <string name="acodec_ac3">صدای فراگیر برای تلویزیون و رسیور</string>
+    <string name="acodec_mp2">برای DVD و پخش تلویزیونی</string>
+    <string name="acodec_flac">بدون افت و حدود نصف حجم WAV</string>
+    <string name="acodec_alac">بدون افت برای دستگاه‌های Apple</string>
+    <string name="acodec_pcm">فشرده‌نشده. فایل‌های خیلی بزرگ.</string>
+    <string name="acodec_wma">برای پخش‌کننده‌های قدیمی Windows</string>
+    <string name="acodec_none">ویدیو را بی‌صدا ذخیره می‌کند</string>
+    <string name="no_audio">بدون صدا</string>
+    <string name="encoder">رمزگذار</string>
+    <string name="encoder_auto">خودکار</string>
+    <string name="encoder_auto_hint">در صورت امکان از تراشه ویدیوی تلفن استفاده می‌کند</string>
+    <string name="encoder_hw">سخت‌افزاری</string>
+    <string name="encoder_hw_hint">چندین برابر سریع‌تر و کم‌مصرف‌تر</string>
+    <string name="encoder_sw">نرم‌افزاری</string>
+    <string name="encoder_sw_hint">کندتر، با فایل‌های کوچک‌تر در همان کیفیت</string>
+    <string name="effort">میزان تلاش رمزگذاری</string>
+    <string name="effort_hint">تلاش بیشتر زمان بیشتری می‌برد و فایل کوچک‌تری می‌دهد</string>
+    <string name="effort_ultrafast">حداقل</string>
+    <string name="effort_veryfast">کم</string>
+    <string name="effort_fast">معمولی</string>
+    <string name="effort_medium">زیاد</string>
+    <string name="effort_slow">خیلی زیاد</string>
+    <string name="effort_veryslow">حداکثر</string>
+    <string name="h264_profile">پروفایل H.264</string>
+    <string name="h264_profile_hint">پروفایل‌های پایین‌تر روی دستگاه‌های قدیمی‌تر پخش می‌شوند</string>
+    <string name="h264_high_hint">کوچک‌ترین فایل‌ها. تقریباً همه‌جا پخش می‌شود.</string>
+    <string name="h264_high42_hint">برای دستگاه‌هایی که سطح 4.2 یا پایین‌تر می‌خواهند</string>
+    <string name="h264_main_hint">برای تلویزیون‌ها و تبلت‌های قدیمی</string>
+    <string name="h264_baseline_hint">برای قدیمی‌ترین گوشی‌ها و پخش‌کننده‌ها. بزرگ‌ترین فایل‌ها.</string>
+    <string name="ten_bit">رنگ ۱۰ بیتی</string>
+    <string name="ten_bit_hint">طیف رنگ نرم‌تر. بعضی دستگاه‌های قدیمی پخشش نمی‌کنند.</string>
+    <string name="hdr_video">ویدیوی %s</string>
+    <string name="hdr_hint">رنگ استاندارد در هر نمایشگری درست دیده می‌شود</string>
+    <string name="hdr_keep">حفظ HDR</string>
+    <string name="hdr_sdr">رنگ استاندارد</string>
+
+    <!-- Size and picture -->
+    <string name="resolution">وضوح</string>
+    <string name="upscale_hint">بزرگ‌تر از اصل است و جزئیاتی اضافه نمی‌شود</string>
+    <string name="frame_rate">نرخ فریم</string>
+    <string name="custom_size">اندازه سفارشی</string>
+    <string name="keep_shape">حفظ تناسب</string>
+    <string name="shape">چرخش و نسبت ابعاد</string>
+    <string name="rotate_left">چرخش به چپ</string>
+    <string name="rotate_right">چرخش به راست</string>
+    <string name="flip_h">قرینه افقی</string>
+    <string name="flip_v">قرینه عمودی</string>
+    <string name="aspect_ratio">نسبت ابعاد</string>
+    <string name="fill_space">فضای خالی</string>
+    <string name="fit_bars">نوار سیاه</string>
+    <string name="fit_blur">پس‌زمینه تار</string>
+    <string name="fit_crop">بزرگ‌نمایی تا پر شدن</string>
+    <string name="fit_stretch">کشیدن</string>
+    <string name="picture">تصویر</string>
+    <string name="brightness">روشنایی</string>
+    <string name="contrast">کنتراست</string>
+    <string name="saturation">شدت رنگ</string>
+    <string name="reduce_noise">کاهش نویز</string>
+    <string name="reduce_noise_hint">دانه‌های ویدیوهای شب را کم می‌کند و حجمشان هم کمتر می‌شود</string>
+    <string name="sharpen">وضوح لبه‌ها</string>
+    <string name="deinterlace">حذف خطوط شانه‌ای</string>
+    <string name="deinterlace_hint">برای ضبط‌های تلویزیونی و دوربین‌های فیلم‌برداری قدیمی</string>
+    <string name="deinterlace_needed">این ویدیو درهم‌تنیده است، پس این گزینه را روشن کنید</string>
+    <string name="fade_in">ظهور تدریجی</string>
+    <string name="fade_out">محو تدریجی</string>
+    <string name="crop_to">برش کادر به</string>
+    <string name="crop_desc">کادر برش. گوشه‌ها را بکشید یا کادر را جابه‌جا کنید.</string>
+    <string name="result_size">نتیجه</string>
+
+    <!-- Audio -->
+    <string name="bitrate_mode">حالت نرخ بیت</string>
+    <string name="bitrate_mode_hint">نوع متغیر با همان حجم صدای بهتری می‌دهد</string>
+    <string name="cbr">ثابت</string>
+    <string name="vbr">متغیر</string>
+    <string name="audio_bitrate">نرخ بیت صدا</string>
+    <string name="sample_rate">نرخ نمونه‌برداری</string>
+    <string name="channels">کانال‌ها</string>
+    <string name="mono">مونو</string>
+    <string name="stereo">استریو</string>
+    <string name="surround51">فراگیر 5.1</string>
+    <string name="surround71">فراگیر 7.1</string>
+    <string name="volume">بلندی صدا</string>
+    <string name="volume_boost">بخش‌های بلند محدود می‌شوند تا صدا خراب نشود</string>
+    <string name="sound">صدا</string>
+    <string name="clean_up">پاک‌سازی</string>
+    <string name="audio_noise_hint">خش‌خش، وزوز و صدای یکنواخت پنکه را حذف می‌کند</string>
+    <string name="even_loudness">یکسان‌سازی بلندی صدا</string>
+    <string name="even_loudness_hint">صداهای آرام و بلند هم‌سطح می‌شوند</string>
+    <string name="trim_silence">حذف سکوت</string>
+    <string name="trim_silence_hint">مکث‌های بیشتر از نیم ثانیه را حذف می‌کند</string>
+    <string name="music">موسیقی</string>
+    <string name="music_hint">هر فایل صوتی یا صدای یک ویدیوی دیگر</string>
+    <string name="original_sound">صدای اصلی</string>
+    <string name="new_sound">صدای اضافه‌شده</string>
+    <string name="loop_music">تکرار تا پایان</string>
+    <string name="loop_music_hint">وقتی موسیقی از ویدیو کوتاه‌تر است</string>
+
+    <!-- Tracks and tags -->
+    <string name="audio_track">تراک صوتی</string>
+    <string name="audio_tracks">تراک‌های صوتی</string>
+    <string name="track_n">تراک %d</string>
+    <string name="add_audio_file">افزودن فایل صوتی</string>
+    <string name="add_subtitle_file">افزودن فایل زیرنویس</string>
+    <string name="one_audio_only">فایل‌های %s فقط یک تراک صوتی دارند</string>
+    <string name="no_subs_in_format">فایل‌های %s نمی‌توانند زیرنویس داشته باشند</string>
+    <string name="use_mkv">استفاده از MKV</string>
+    <string name="subs_need_mkv">زیرنویس‌های تصویری به فایل MKV نیاز دارند</string>
+    <string name="no_text_subs">فایل‌های %s فقط زیرنویس تصویری DVD را نگه می‌دارند</string>
+    <string name="tracks">تراک‌ها</string>
+    <string name="all_audio">نگه داشتن همهٔ تراک‌های صوتی</string>
+    <string name="all_audio_hint">وگرنه فقط تراک اصلی هر فایل می‌ماند</string>
+    <string name="all_subtitles">نگه داشتن همهٔ زیرنویس‌ها</string>
+    <string name="all_subtitles_hint">همهٔ آن‌هایی که در فایل‌های %s جا می‌گیرند</string>
+    <string name="track_tags">نام و زبان</string>
+    <string name="how_shown">شیوه نمایش</string>
+    <string name="subs_track">قابل خاموش کردن</string>
+    <string name="subs_track_hint">جداگانه در فایل ذخیره می‌شود. ویدیو دوباره رمزگذاری نمی‌شود.</string>
+    <string name="subs_burn">همیشه نمایان</string>
+    <string name="subs_burn_hint">روی تصویر می‌نشیند و در هر پخش‌کننده‌ای دیده می‌شود</string>
+    <string name="no_language">زبانی تعیین نشده</string>
+    <string name="language_code">کد زبان، مثل fa یا fas</string>
+    <string name="file_details">برچسب‌ها</string>
+    <string name="keep_metadata">حفظ تاریخ، مکان و برچسب‌ها</string>
+    <string name="keep_metadata_hint">تا نتیجه در گالری درست مرتب شود</string>
+    <string name="remove_location">حذف مکان</string>
+    <string name="remove_location_hint">موقعیت GPS را پیش از هم‌رسانی پاک می‌کند</string>
+    <string name="remove_all_tags">حذف همه برچسب‌ها</string>
+    <string name="remove_all_tags_hint">تاریخ، مکان، دستگاه و عنوان‌ها</string>
+    <string name="tag_title">عنوان</string>
+    <string name="tag_artist">هنرمند</string>
+    <string name="tag_album">آلبوم</string>
+    <string name="tag_album_artist">هنرمند آلبوم</string>
+    <string name="tag_genre">سبک</string>
+    <string name="tag_year">سال</string>
+    <string name="tag_track">شماره قطعه</string>
+    <string name="tag_composer">آهنگساز</string>
+    <string name="tag_comment">توضیح</string>
+    <string name="tag_copyright">حق نشر</string>
+    <string name="cover">تصویر جلد</string>
+    <string name="choose_picture">انتخاب تصویر</string>
+
+    <!-- Output -->
+    <string name="output">خروجی</string>
+    <string name="file_name">نام فایل</string>
+    <string name="name_prefix">نام برای همه فایل‌ها</string>
+    <string name="name_auto">نام‌های اصلی</string>
+    <string name="keep_if_larger">حفظ فایل اصلی اگر کوچک‌تر است</string>
+    <string name="keep_if_larger_hint">از ویدیوهایی که از قبل خوب فشرده شده‌اند رد می‌شود</string>
+
+    <!-- Cutting -->
+    <string name="start">شروع</string>
+    <string name="end">پایان</string>
+    <string name="start_here">شروع از اینجا</string>
+    <string name="end_here">پایان در اینجا</string>
+    <string name="step_back">یک گام به عقب</string>
+    <string name="step_forward">یک گام به جلو</string>
+    <string name="result_length">نتیجه: %s</string>
+    <string name="add_part">افزودن بخش</string>
+    <string name="remove_part">حذف این بخش</string>
+    <string name="cutting">برش</string>
+    <string name="selected_parts">بخش‌های انتخاب‌شده</string>
+    <string name="keep_parts">نگه داشتن</string>
+    <string name="remove_parts">حذف</string>
+    <string name="lossless_cut">برش سریع بدون افت کیفیت</string>
+    <string name="lossless_cut_hint">در چند ثانیه تمام می‌شود. برش شاید لحظه‌ای زودتر بیفتد.</string>
+    <string name="separate_files">ذخیره بخش‌ها در فایل‌های جدا</string>
+    <string name="separate_files_hint">وگرنه در یک فایل ادغام می‌شوند</string>
+    <string name="timeline_desc">خط زمان. برای انتخاب بخش، دستگیره‌ها را بکشید.</string>
+    <string name="zoom_in">بزرگ‌نمایی</string>
+    <string name="zoom_out">کوچک‌نمایی</string>
+
+    <!-- Joining -->
+    <string name="joining">ادغام</string>
+    <string name="arrange">چیدمان</string>
+    <string name="merge_sequence">پشت سر هم</string>
+    <string name="merge_side">کنار هم</string>
+    <string name="merge_stack">بالا و پایین</string>
+    <string name="merge_grid">شبکه‌ای</string>
+    <string name="take_turns">پخش به نوبت</string>
+    <string name="take_turns_hint">هر کلیپ منتظر پایان کلیپ قبلی می‌ماند</string>
+    <string name="edit_clip">ویرایش کلیپ</string>
+    <string name="part_of">%1$s از %2$s</string>
+    <string name="muted">بی‌صدا</string>
+    <string name="mute_clip">قطع صدای این کلیپ</string>
+    <string name="use_whole_clip">استفاده از کل فایل</string>
+    <string name="lossless_join">ادغام سریع بدون افت کیفیت</string>
+    <string name="lossless_join_hint">این فایل‌ها با هم سازگارند و در چند ثانیه ادغام می‌شوند</string>
+    <string name="lossless_join_no">فقط برای فایل‌های کامل با اندازه و کدک یکسان</string>
+    <string name="crossfade">محو متقاطع</string>
+    <string name="different_shapes">ویدیوهایی با ابعاد متفاوت</string>
+    <string name="drag_to_reorder">برای تغییر ترتیب بکشید</string>
+
+    <!-- Other tools -->
+    <string name="exact_speed">سرعت دقیق</string>
+    <string name="keep_pitch">طبیعی ماندن صداها</string>
+    <string name="keep_pitch_hint">وگرنه زیر و بمی صدا با سرعت تغییر می‌کند</string>
+    <string name="smooth_slow">حرکت آهسته روان‌تر</string>
+    <string name="smooth_slow_hint">فریم‌های ترکیبی اضافه می‌کند</string>
+    <string name="reverse">پخش معکوس</string>
+    <string name="reverse_hint">از تغییرات دیگر بیشتر طول می‌کشد</string>
+    <string name="split_into">تقسیم به</string>
+    <string name="length_each">مدت هر بخش</string>
+    <string name="equal_parts">یا بخش‌های مساوی</string>
+    <string name="number_of_files">تعداد فایل‌ها</string>
+    <string name="webp_hint">WebP رنگ بهتر و حجم بسیار کمتری دارد. GIF همه‌جا کار می‌کند.</string>
+    <string name="colours">رنگ‌ها</string>
+    <string name="repeat_forever">تکرار بی‌پایان</string>
+    <string name="frames_many">چند تصویر</string>
+    <string name="frames_one">یک تصویر</string>
+    <string name="frame_at">تصویر در</string>
+    <string name="frame_at_hint">برای انتخاب، نوار موقعیت را حرکت دهید</string>
+    <string name="one_every">یکی در هر</string>
+    <string name="stabilize_hint">لرزش‌گیری قوی‌تر، تصویر را کمی بیشتر بزرگ می‌کند</string>
+    <string name="watermark">واترمارک</string>
+    <string name="opacity">میزان ماتی</string>
+    <string name="top_left">بالا چپ</string>
+    <string name="top_right">بالا راست</string>
+    <string name="centre">وسط</string>
+    <string name="bottom_left">پایین چپ</string>
+    <string name="bottom_right">پایین راست</string>
+    <string name="repair_note">نمایه و زمان‌بندی فایل را بدون رمزگذاری دوباره بازسازی می‌کند. اگر کافی نباشد، ویدیو دوباره رمزگذاری می‌شود. ضبطی که نمایه‌اش هرگز نوشته نشده باشد بازیابی نمی‌شود.</string>
+    <string name="ffmpeg_command">فرمان</string>
+    <string name="command_help">برای فایل اول {in}، برای فایل دوم {in2} و برای نتیجه {out} را با یک پسوند بنویسید، مثل \u200E{out}.mp4\u200E.</string>
+    <string name="examples">نمونه‌ها</string>
+    <string name="example_remux">فقط تغییر کانتینر</string>
+    <string name="example_faststart">شروع سریع‌تر پخش در وب</string>
+    <string name="example_av1">AV1 با Opus</string>
+    <string name="example_boomerang">تکرار بومرنگی</string>
+
+    <!-- Queue -->
+    <string name="preparing">در حال آماده‌سازی…</string>
+    <string name="phase_analysing">در حال یافتن بهترین تنظیمات…</string>
+    <string name="phase_finishing">در حال ذخیره…</string>
+    <string name="time_left">%s مانده</string>
+    <string name="eta_seconds">%d ثانیه</string>
+    <string name="eta_minutes">%d دقیقه</string>
+    <string name="eta_hours">%1$d ساعت و %2$d دقیقه</string>
+    <string name="state_queued">در انتظار</string>
+    <string name="state_running">در حال اجرا</string>
+    <string name="state_paused">مکث شده</string>
+    <string name="state_done">انجام شد</string>
+    <string name="state_kept">فایل اصلی حفظ شد</string>
+    <string name="state_failed">ناموفق</string>
+    <string name="state_cancelled">لغو شد</string>
+    <string name="up_next">بعدی</string>
+    <string name="finished">تمام‌شده</string>
+    <string name="move_up">انتقال به بالا</string>
+    <string name="remove_from_list">برداشتن از فهرست</string>
+    <string name="will_continue">از همان‌جا که متوقف شد ادامه می‌یابد</string>
+    <string name="queue_empty">صف خالی است</string>
+    <string name="queue_empty_text">فایل‌هایی که تبدیل می‌کنید اینجا می‌آیند. می‌توانید هنگام کار از برنامه خارج شوید.</string>
+    <string name="cancel_all">لغو همه</string>
+    <string name="cancel_all_title">همه لغو شوند؟</string>
+    <string name="cancel_all_text">فایل‌های تمام‌شده می‌مانند. بقیه تبدیل نمی‌شوند.</string>
+    <string name="keep_going">ادامهٔ تبدیل</string>
+    <string name="cancel_one_title">این تبدیل متوقف شود؟</string>
+    <string name="cancel_one_text">پیشرفت آن از بین می‌رود. فایل اصلی دست‌نخورده می‌ماند.</string>
+    <string name="clear_failed">پاک کردن</string>
+    <string name="battery_tip">شاید تلفن برای صرفه‌جویی در باتری تبدیل‌های طولانی را متوقف کند. برای جلوگیری، اجازه فعالیت در پس‌زمینه را بدهید.</string>
+    <string name="battery_allow">اجازه دادن</string>
+    <string name="kept_original_short">از قبل کوچک بود، فایل اصلی حفظ شد</string>
+    <string name="kept_original_text">حجم نتیجه حدود %1$s می‌شد، ولی فایل اصلی فقط %2$s است. فایل اصلی حفظ شد و چیزی ذخیره نشد.</string>
+    <string name="compress_anyway">به‌هرحال فشرده شود</string>
+    <string name="change_options">تغییر گزینه‌ها</string>
+    <string name="retry_software">امتحان نرم‌افزاری</string>
+    <string name="technical_details">جزئیات فنی</string>
+    <string name="err_unknown">هنگام تبدیل مشکلی پیش آمد.</string>
+    <string name="err_space">فضای خالی کافی نیست. چند فایل را حذف و دوباره امتحان کنید.</string>
+    <string name="err_no_video">این فایل ویدیو ندارد.</string>
+    <string name="err_no_audio">این فایل صدا ندارد.</string>
+    <string name="err_unreadable">فایل دیگر وجود ندارد یا برنامه دیگر اجازه خواندنش را ندارد. دوباره انتخابش کنید.</string>
+    <string name="err_corrupt">فایل خراب یا ناقص است.</string>
+    <string name="err_unsupported">کدک این فایل پشتیبانی نمی‌شود.</string>
+    <string name="err_target">این حجم برای ویدیویی به این طول خیلی کم است. حجم بیشتری انتخاب کنید.</string>
+    <string name="err_nothing">چیزی برای ذخیره نمی‌ماند. انتخاب را تغییر دهید.</string>
+    <string name="err_two_files">برای ادغام دست‌کم دو فایل لازم است.</string>
+    <string name="err_command">فرمان کامل نیست.</string>
+    <string name="err_save">نتیجه ذخیره نشد. پوشه را در تنظیمات بررسی کنید.</string>
+
+    <!-- Results -->
+    <string name="library_empty">هنوز نتیجه‌ای نیست</string>
+    <string name="library_empty_text">هر چیزی که بسازید اینجا می‌آید.</string>
+    <string name="open_with">باز کردن با</string>
+    <string name="use_in_tool">استفاده در ابزار دیگر</string>
+    <string name="delete_title">حذف شود؟</string>
+    <string name="delete_original">حذف فایل اصلی</string>
+    <string name="delete_original_hint">فضای فایل قدیمی را آزاد می‌کند</string>
+    <string name="delete_original_text">«%s» از تلفن شما حذف می‌شود. اول نتیجه را بررسی کنید، چون این کار برگشت‌پذیر نیست.</string>
+    <string name="delete_failed">Android اجازه حذف این فایل را نداد</string>
+    <string name="rename_failed">نام تغییر نکرد. شاید این نام قبلاً استفاده شده باشد.</string>
+    <string name="saved_in">محل ذخیره</string>
+    <string name="took">زمان صرف‌شده</string>
+    <string name="fell_back">تراشه ویدیو نتوانست این فایل را پردازش کند، پس تبدیل به‌صورت نرم‌افزاری انجام شد.</string>
+    <string name="no_app">هیچ برنامه‌ای نمی‌تواند این فایل را باز کند</string>
+
+    <!-- File details -->
+    <string name="container">کانتینر</string>
+    <string name="duration">مدت</string>
+    <string name="bitrate">نرخ بیت</string>
+    <string name="chapters">فصل‌ها</string>
+    <string name="tags">برچسب‌ها</string>
+    <string name="codec">کدک</string>
+    <string name="profile">پروفایل</string>
+    <string name="rotation">چرخش</string>
+    <string name="variable">متغیر</string>
+    <string name="colour_depth">عمق رنگ</string>
+    <string name="colour_space">فضای رنگ</string>
+    <string name="dynamic_range">دامنه دینامیکی</string>
+    <string name="scan">نوع اسکن</string>
+    <string name="interlaced">درهم‌تنیده</string>
+
+    <!-- Settings -->
+    <string name="saving">ذخیره‌سازی</string>
+    <string name="save_to">ذخیره در</string>
+    <string name="save_default">Movies و Music</string>
+    <string name="save_default_hint">در پوشه‌ای به نام Codeclyra</string>
+    <string name="save_next">کنار فایل اصلی</string>
+    <string name="save_next_hint">وقتی Android اجازه نوشتن در آنجا را بدهد</string>
+    <string name="save_folder">انتخاب پوشه…</string>
+    <string name="save_folder_hint">هر پوشه‌ای، از جمله در کارت SD</string>
+    <string name="name_pattern">نام فایل‌های جدید</string>
+    <string name="keep_dates">حفظ تاریخ اصلی</string>
+    <string name="keep_dates_hint">نتیجه در گالری کنار فایل اصلی دیده می‌شود</string>
+    <string name="converting">تبدیل</string>
+    <string name="profiles">پروفایل‌ها</string>
+    <string name="profile_name">نام پروفایل</string>
+    <string name="save_profile">ذخیره گزینه‌های فعلی</string>
+    <string name="manage_profiles">مدیریت پروفایل‌ها</string>
+    <string name="delete_profile">پروفایل حذف شود؟</string>
+    <string name="no_profiles">هنوز پروفایلی نیست</string>
+    <string name="no_profiles_text">یک تبدیل را تنظیم کنید و روی ستاره بزنید تا گزینه‌هایش برای دفعه بعد ذخیره شود.</string>
+    <string name="use_by_default">استفاده به‌طور پیش‌فرض</string>
+    <string name="use_by_default_hint">تبدیل‌های جدید با این گزینه‌ها شروع می‌شوند</string>
+    <string name="remember_options">به خاطر سپردن آخرین گزینه‌ها</string>
+    <string name="remember_options_hint">هر ابزار همان‌طور که رهایش کردید باز می‌شود</string>
+    <string name="keep_screen_on">روشن ماندن صفحه هنگام تبدیل</string>
+    <string name="result_sound">پخش صدا پس از پایان</string>
+    <string name="background_work">فعالیت در پس‌زمینه</string>
+    <string name="background_work_hint">تبدیل‌های طولانی با صفحه خاموش هم تمام می‌شوند</string>
+    <string name="allowed">مجاز</string>
+    <string name="restricted">محدودشده</string>
+    <string name="appearance">ظاهر</string>
+    <string name="theme">زمینه</string>
+    <string name="theme_system">مطابق تلفن</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تیره</string>
+    <string name="dynamic_colour">استفاده از رنگ‌های کاغذدیواری</string>
+    <string name="dynamic_colour_hint">هماهنگ با بقیه تلفن شما</string>
+    <string name="about">درباره</string>
+    <string name="share_app">معرفی به دوستان</string>
+    <string name="share_app_text">من با Codeclyra ویدیوهایم را روی تلفن فشرده و تبدیل می‌کنم. بدون اینترنت کار می‌کند.</string>
+    <string name="privacy">حریم خصوصی</string>
+    <string name="version">نسخه</string>
+    <string name="hw_codecs">تراشه ویدیو: %s</string>
+    <string name="no_hw">رمزگذار سخت‌افزاری ندارد</string>
+    <string name="licences">مجوزهای متن‌باز</string>
+    <string name="show_gpl">خواندن مجوز</string>
+
+    <!-- Notifications -->
+    <string name="channel_progress">پیشرفت تبدیل</string>
+    <string name="channel_results">تبدیل‌های تمام‌شده</string>
+    <string name="waiting_title">تبدیل‌هایی در انتظارند</string>
+    <string name="waiting_text">برنامه را باز کنید تا از همان‌جا ادامه یابد.</string>
+
+    <string-array name="help_questions">
+        <item>فشرده‌سازی هوشمند چطور کار می‌کند؟</item>
+        <item>چرا فایل اصلی حفظ شد؟</item>
+        <item>کدام قالب را انتخاب کنم؟</item>
+        <item>نتیجه پخش نمی‌شود. چه کنم؟</item>
+        <item>چطور تبدیل را سریع‌تر کنم؟</item>
+        <item>می‌توانم هنگام کار از برنامه خارج شوم؟</item>
+        <item>اگر تلفنم دوباره راه‌اندازی شود چه می‌شود؟</item>
+        <item>فایلی را در فهرست پیدا نمی‌کنم</item>
+        <item>چرا برش سریع لحظه‌ای زودتر شروع می‌شود؟</item>
+        <item>نتیجه‌ها کجا ذخیره می‌شوند؟</item>
+        <item>«خراب یا ناقص» یعنی چه؟</item>
+        <item>چه تنظیماتی برای تلویزیون یا دستگاه DVD مناسب است؟</item>
+    </string-array>
+    <string-array name="help_answers">
+        <item>چند نمونه کوتاه از ویدیو را رمزگذاری می‌کند، با مدلی از بینایی انسان با اصل مقایسه می‌کند و قوی‌ترین فشرده‌سازی‌ای را برمی‌گزیند که هنوز به کیفیت انتخابی شما می‌رسد. ویدیوهای ساده خیلی کوچک می‌شوند و ویدیوهای پیچیده جزئیات لازم را نگه می‌دارند.</item>
+        <item>بعضی ویدیوها، مثل آن‌هایی که از پیام‌رسان‌ها می‌آیند، از قبل به‌شدت فشرده شده‌اند. رمزگذاری دوباره آن‌ها را بزرگ‌تر یا آشکارا بدتر می‌کند، پس برنامه به آن‌ها دست نمی‌زند. می‌توانید این را در «گزینه‌های بیشتر» خاموش کنید.</item>
+        <item>MP4 با H.264 تقریباً همه‌جا پخش می‌شود. برای فایل‌های کوچک‌تر در دستگاه‌های جدیدتر HEVC و برای کوچک‌ترین فایل‌ها در جدیدترین دستگاه‌ها AV1 را انتخاب کنید. MKV برای چند تراک صوتی و زیرنویس بهترین است.</item>
+        <item>احتمالاً پخش‌کننده از این کدک پشتیبانی نمی‌کند. دوباره به MP4 با ویدیوی H.264 و صدای AAC تبدیل کنید که تقریباً هر دستگاهی پخشش می‌کند.</item>
+        <item>از رمزگذار سخت‌افزاری استفاده کنید، اگر فقط نوع فایل باید عوض شود «بدون تغییر» را انتخاب کنید، یا وضوح را کم کنید. برای برش و ادغام، گزینه سریع را به کار ببرید.</item>
+        <item>بله. تبدیل در پس‌زمینه ادامه می‌یابد و پیشرفت آن در یک اعلان دیده می‌شود. بعضی تلفن‌ها برای صرفه‌جویی در باتری برنامه‌های پس‌زمینه را متوقف می‌کنند. برای جلوگیری، در تنظیمات اجازه فعالیت در پس‌زمینه را بدهید.</item>
+        <item>ویدیوهای طولانی هنگام تبدیل در تکه‌های کوتاه ذخیره می‌شوند. وقتی دوباره برنامه را باز کنید، از بعد از آخرین تکه تمام‌شده ادامه می‌یابد.</item>
+        <item>Android فقط انواع فایلی را نشان می‌دهد که می‌شناسد. برای دسترسی به همه فایل‌ها، از جمله VOB، MTS، FLV و DAV، از «مرور» استفاده کنید.</item>
+        <item>بدون رمزگذاری دوباره، ویدیو فقط می‌تواند از یک تصویر کامل شروع شود که هر چند ثانیه یک بار می‌آید. برای شروع از فریم دقیق، برش سریع را خاموش کنید.</item>
+        <item>در پوشه‌ای به نام Codeclyra درون Movies، Music یا Pictures. در تنظیمات می‌توانید پوشه دیگری، حتی در کارت SD، انتخاب کنید.</item>
+        <item>احتمالاً ضبط پیش از پایان قطع شده، مثلاً چون باتری تمام شده است. نمایه فایل وجود ندارد و نمی‌توان آن را بازسازی کرد.</item>
+        <item>بسیاری از تلویزیون‌ها MP4 با H.264 و AAC را پخش می‌کنند. دستگاه‌های DVD و تلویزیون‌های قدیمی‌تر به MPG یا VOB با ویدیوی MPEG-2 و صدای AC-3 نیاز دارند.</item>
+    </string-array>
+    <!-- Added later -->
+    <string name="about_size">حدود %s</string>
+    <string name="priority">چه چیزی مهم‌تر است؟</string>
+    <string name="prio_fast">سرعت</string>
+    <string name="prio_fast_hint">از تراشهٔ ویدیو استفاده می‌کند. روی بیشتر دستگاه‌های بعد از ۲۰۱۶ پخش می‌شود.</string>
+    <string name="prio_small">کوچک‌ترین فایل</string>
+    <string name="prio_small_hint">اغلب نصف حجم، اما بسیار کندتر. پخش‌کنندهٔ جدید لازم دارد.</string>
+    <string name="prio_compatible">پخش در همه‌جا</string>
+    <string name="prio_compatible_hint">روی گوشی، تلویزیون و رایانهٔ قدیمی کار می‌کند. فایل‌ها بزرگ‌ترند.</string>
+    <string name="saved_elsewhere">ذخیره در محل انتخابی ممکن نشد. فایل در %s است.</string>
+    <string name="update_profile">به‌روزرسانی «%s»</string>
+    <string name="not_now">فعلاً نه</string>
+    <string name="move_down">انتقال به پایین</string>
+    <string name="sort_ascending">صعودی</string>
+    <string name="sort_descending">نزولی</string>
+    <string name="ready_setups">تنظیمات آماده</string>
+    <string name="ready_setups_hint">برای پیام‌رسان‌ها، تلویزیون، پخش‌کننده‌های قدیمی و…</string>
+    <string name="preset_chat">پیام‌رسان‌ها</string>
+    <string name="preset_chat_hint">حداکثر ۱۶ مگابایت، 720p</string>
+    <string name="preset_mail">ایمیل</string>
+    <string name="preset_mail_hint">حداکثر ۲۵ مگابایت، 720p</string>
+    <string name="preset_story">استوری یا ویدیوی کوتاه</string>
+    <string name="preset_story_hint">تمام صفحهٔ گوشی، 1080×1920</string>
+    <string name="preset_tv">تلویزیون و رایانه</string>
+    <string name="preset_tv_hint">تقریباً همه‌جا پخش می‌شود، تا 1080p</string>
+    <string name="preset_old_tv">تلویزیون یا DVD قدیمی</string>
+    <string name="preset_old_tv_hint">AVI با Xvid و MP3، ‏480p</string>
+    <string name="preset_old_phone">گوشی قدیمی</string>
+    <string name="preset_old_phone_hint">3GP، ‏240p</string>
+    <string name="preset_archive">بایگانی</string>
+    <string name="preset_archive_hint">کوچک‌ترین فایلی که مثل اصل است. کند.</string>
+    <string name="preset_editing">تدوین ویدیو</string>
+    <string name="preset_editing_hint">ProRes برای رایانه. بسیار بزرگ.</string>
+    <string name="preset_music">موسیقی</string>
+    <string name="preset_music_hint">MP3، ‏320 kbps</string>
+    <string name="preset_voice">ضبط صدا</string>
+    <string name="preset_voice_hint">کوچک و واضح، بلندی یکنواخت</string>
+    <string name="preset_lossless">بدون افت</string>
+    <string name="preset_lossless_hint">FLAC، بدون افت کیفیت</string>
+    <string name="delete_originals">حذف فایل‌های اصلی</string>
+    <string name="licences_text">Codeclyra فایل‌ها را با FFmpeg تبدیل می‌کند که به‌صورت برنامه‌ای جدا اجرا می‌شود. این نسخه از FFmpeg شامل x264، x265 و vid.stab است؛ بنابراین تحت مجوز عمومی همگانی گنو، نسخهٔ ۲ یا بالاتر، منتشر شده و می‌توانید کد منبع آن را درخواست کنید.</string>
+    <plurals name="originals_left"><item quantity="one">%1$d فایل اصلی هنوز روی گوشی است (%2$s).</item><item quantity="other">%1$d فایل اصلی هنوز روی گوشی است (%2$s).</item></plurals>
+    <plurals name="delete_originals_text"><item quantity="one">ویدیوی فشرده می‌ماند. %d فایل اصلی قابل بازیابی نیست.</item><item quantity="other">ویدیوهای فشرده می‌مانند. %d فایل اصلی قابل بازیابی نیستند.</item></plurals>
+
+    <!-- About and updates -->
+    <string name="about_hint">به‌روزرسانی، کد منبع و تماس</string>
+    <string name="about_text">ویدیو و موسیقی را روی گوشی شما تبدیل، فشرده و ویرایش می‌کند. رایگان، متن‌باز و بدون تبلیغ.</string>
+    <string name="updates">به‌روزرسانی‌ها</string>
+    <string name="update">به‌روزرسانی</string>
+    <string name="update_check">بررسی به‌روزرسانی</string>
+    <string name="update_checking">در حال بررسی…</string>
+    <string name="update_none">جدیدترین نسخه را دارید</string>
+    <string name="update_offline">بررسی نشد. به اینترنت وصل هستید؟</string>
+    <string name="update_auto">بررسی خودکار</string>
+    <string name="update_auto_hint">روزی یک بار. هیچ چیزی دربارهٔ شما یا فایل‌هایتان فرستاده نمی‌شود.</string>
+    <string name="update_available">نسخهٔ %s در دسترس است</string>
+    <string name="update_download">دانلود و نصب (%s)</string>
+    <string name="update_downloading">%1$s از %2$s</string>
+    <string name="update_download_failed">دانلود کامل نشد. دوباره امتحان کنید.</string>
+    <string name="update_install">نصب</string>
+    <string name="update_installing">در حال نصب. برنامه لحظه‌ای بسته می‌شود.</string>
+    <string name="update_allow">اجازهٔ نصب</string>
+    <string name="update_allow_hint">اندروید یک بار اجازهٔ شما را لازم دارد تا Codeclyra بتواند به‌روزرسانی‌هایش را نصب کند.</string>
+    <string name="update_busy">به‌روزرسانی تا پایان تبدیل‌ها صبر می‌کند.</string>
+    <string name="update_install_failed">اندروید نتوانست به‌روزرسانی را نصب کند. دوباره امتحان کنید.</string>
+    <string name="update_signature">این نسخه با کلید دیگری امضا شده و نمی‌تواند جای نسخهٔ شما را بگیرد. پس از حذف این برنامه، آن را از وب‌سایت دانلود و نصب کنید.</string>
+    <string name="open_website">باز کردن وب‌سایت</string>
+    <string name="update_done">به نسخهٔ %s به‌روز شد</string>
+    <string name="update_done_text">برای باز کردن Codeclyra ضربه بزنید</string>
+    <string name="whats_new">تازه‌ها</string>
+    <string name="source_code">کد منبع</string>
+    <string name="report_problem">گزارش مشکل</string>
+    <string name="report_problem_hint">یا پیشنهاد چیزی تازه</string>
+    <string name="developer">توسعه‌دهنده</string>
+    <string name="this_phone">این گوشی</string>
+    <string name="licences_own">خود Codeclyra نرم‌افزار آزاد با مجوز عمومی همگانی گنو، نسخهٔ ۳ است. کد منبع برنامه و FFmpeg آن در GitHub است.</string>
+    <string name="privacy_text">فایل‌های شما هرگز از این گوشی خارج نمی‌شوند. بدون تبلیغ، ردیابی یا حساب کاربری. اینترنت فقط برای یافتن نسخهٔ جدید استفاده می‌شود.</string>
+</resources>

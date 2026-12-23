@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation and common actions -->
+    <string name="tab_tools">Araçlar</string>
+    <string name="tab_queue">Sıra</string>
+    <string name="tab_library">Kitaplık</string>
+    <string name="back">Geri</string>
+    <string name="next">İleri</string>
+    <string name="cancel">İptal</string>
+    <string name="save">Kaydet</string>
+    <string name="set">Ayarla</string>
+    <string name="stop">Durdur</string>
+    <string name="pause">Duraklat</string>
+    <string name="resume">Devam et</string>
+    <string name="play">Oynat</string>
+    <string name="retry">Tekrar dene</string>
+    <string name="remove">Kaldır</string>
+    <string name="change">Değiştir</string>
+    <string name="clear">Temizle</string>
+    <string name="copy">Kopyala</string>
+    <string name="copied">Kopyalandı</string>
+    <string name="share">Paylaş</string>
+    <string name="delete">Sil</string>
+    <string name="rename">Yeniden adlandır</string>
+    <string name="search">Ara</string>
+    <string name="search_hint">Dosya adı</string>
+    <string name="sort">Sırala</string>
+    <string name="sort_date">Tarih</string>
+    <string name="sort_name">Ad</string>
+    <string name="sort_size">Boyut</string>
+    <string name="sort_duration">Süre</string>
+    <string name="change_view">Izgara ve liste arasında geçiş yap</string>
+    <string name="select_all">Tümünü seç</string>
+    <string name="clear_selection">Seçimi temizle</string>
+    <string name="settings">Ayarlar</string>
+    <string name="help">Yardım</string>
+    <string name="all">Tümü</string>
+    <string name="off">Kapalı</string>
+    <string name="light">Hafif</string>
+    <string name="medium">Orta</string>
+    <string name="strong">Güçlü</string>
+    <string name="free">Serbest</string>
+    <string name="custom">Özel</string>
+    <string name="original">Orijinal</string>
+    <string name="automatic">Otomatik</string>
+    <string name="recommended">Önerilen</string>
+    <string name="fastest">En hızlı</string>
+    <string name="text">Metin</string>
+    <string name="image">Resim</string>
+    <string name="seconds">Saniye</string>
+    <string name="name">Ad</string>
+    <string name="file">Dosya</string>
+    <string name="video">Video</string>
+    <string name="videos">Videolar</string>
+    <string name="audio">Ses</string>
+    <string name="pictures">Resimler</string>
+    <string name="subtitles">Altyazılar</string>
+    <string name="size">Boyut</string>
+    <string name="width">Genişlik</string>
+    <string name="height">Yükseklik</string>
+    <string name="speed">Hız</string>
+    <string name="quality">Kalite</string>
+    <string name="position">Konum</string>
+    <string name="strength">Etki düzeyi</string>
+    <string name="language">Dil</string>
+
+    <!-- Home -->
+    <string name="recent">Son sonuçlar</string>
+    <string name="group_video">Video düzenle</string>
+    <string name="group_audio">Ses</string>
+    <string name="group_files">Dosyalar</string>
+    <string name="choose_tool">Araç seçin</string>
+
+    <!-- Tools -->
+    <string name="tool_compress">Sıkıştır</string>
+    <string name="tool_compress_hint">Daha küçük dosya, aynı görüntü</string>
+    <string name="tool_convert">Dönüştür</string>
+    <string name="tool_convert_hint">MP4, MKV, MOV ve daha fazlası</string>
+    <string name="tool_extract_audio">Videodan sese</string>
+    <string name="tool_extract_audio_hint">Sesi MP3, M4A gibi biçimlerde kaydedin</string>
+    <string name="tool_trim_video">Video kes</string>
+    <string name="tool_trim_video_hint">Bölümleri tutun veya çıkarın</string>
+    <string name="tool_merge_video">Video birleştir</string>
+    <string name="tool_merge_video_hint">Art arda veya yan yana</string>
+    <string name="tool_crop">Kırp</string>
+    <string name="tool_crop_hint">Görüntünün kenarlarını atın</string>
+    <string name="tool_speed">Hızı değiştir</string>
+    <string name="tool_speed_hint">Ağır çekim, hızlandırma, geri oynatma</string>
+    <string name="tool_split">Parçalara böl</string>
+    <string name="tool_split_hint">Hikâyeler ve durumlar için</string>
+    <string name="tool_gif">GIF oluştur</string>
+    <string name="tool_gif_hint">Hareketli GIF veya WebP</string>
+    <string name="tool_frames">Resim kaydet</string>
+    <string name="tool_frames_hint">Kareleri fotoğrafa dönüştürün</string>
+    <string name="tool_stabilize">Titremeyi gider</string>
+    <string name="tool_stabilize_hint">Kamera sarsıntısını yumuşatın</string>
+    <string name="tool_subtitles">Altyazılar</string>
+    <string name="tool_subtitles_hint">Parça olarak veya görüntüye ekleyin</string>
+    <string name="tool_watermark">Filigran</string>
+    <string name="tool_watermark_hint">Metninizi veya logonuzu ekleyin</string>
+    <string name="tool_replace_audio">Müzik ekle</string>
+    <string name="tool_replace_audio_hint">Sesi değiştirin veya karıştırın</string>
+    <string name="tool_convert_audio">Ses dönüştür</string>
+    <string name="tool_convert_audio_hint">MP3, M4A, WAV, FLAC ve daha fazlası</string>
+    <string name="tool_trim_audio">Ses kes</string>
+    <string name="tool_trim_audio_hint">Zil sesi yapın veya bölümleri çıkarın</string>
+    <string name="tool_merge_audio">Ses birleştir</string>
+    <string name="tool_merge_audio_hint">Kayıtları tek dosyada toplayın</string>
+    <string name="tool_clean_audio">Gürültüyü gider</string>
+    <string name="tool_clean_audio_hint">Daha az hışırtı, dengeli ses düzeyi</string>
+    <string name="tool_tags">Etiketleri düzenle</string>
+    <string name="tool_tags_hint">Başlık, sanatçı, kapak resmi</string>
+    <string name="tool_repair">Dosyayı onar</string>
+    <string name="tool_repair_hint">Oynatılamayan veya sarılamayan videolar için</string>
+    <string name="tool_command">FFmpeg komutu</string>
+    <string name="tool_command_hint">Kendi komutunuzu çalıştırın</string>
+    <string name="tool_info">Dosya ayrıntıları</string>
+
+    <!-- Main button of each tool -->
+    <string name="action_extract">Sesi kaydet</string>
+    <string name="action_cut">Kes</string>
+    <string name="action_merge">Birleştir</string>
+    <string name="action_crop">Kırp</string>
+    <string name="action_split">Böl</string>
+    <string name="action_create">Oluştur</string>
+    <string name="action_save_pictures">Resimleri kaydet</string>
+    <string name="action_repair">Onar</string>
+    <string name="action_run">Çalıştır</string>
+
+    <!-- Picking files -->
+    <string name="recent_files">Son</string>
+    <string name="folders">Klasörler</string>
+    <string name="browse">Göz at</string>
+    <string name="browse_files">Dosyalara göz at</string>
+    <string name="system_picker">Galeriden seç</string>
+    <string name="allow_access">Erişime izin ver</string>
+    <string name="open_settings">Ayarları aç</string>
+    <string name="access_title_video">Videolarınızı burada görün</string>
+    <string name="access_title_audio">Seslerinizi burada görün</string>
+    <string name="access_text">Bu telefondaki dosyaları listelemek için erişime izin verin veya izin vermeden dosyaları tek tek seçin. Hiçbir şey internete yüklenmez.</string>
+    <string name="partial_access">Yalnızca seçtiğiniz videolar gösteriliyor.</string>
+    <string name="choose_more">Daha fazla seç</string>
+    <string name="nothing_found">Burada dosya yok</string>
+    <string name="nothing_found_text">Android, VOB veya MTS gibi bazı türleri gizler. Bunları Göz at ile bulabilirsiniz.</string>
+    <string name="no_match">Sonuç yok</string>
+    <string name="no_match_text">Daha kısa bir ad deneyin.</string>
+    <string name="add_files">Dosya ekle</string>
+    <plurals name="files"><item quantity="one">%d dosya</item><item quantity="other">%d dosya</item></plurals>
+    <plurals name="files_selected"><item quantity="one">%d seçildi</item><item quantity="other">%d seçildi</item></plurals>
+    <plurals name="skipping_files"><item quantity="one">%d dosya okunamıyor ve atlanacak.</item><item quantity="other">%d dosya okunamıyor ve atlanacak.</item></plurals>
+    <plurals name="start_many"><item quantity="one">%d dosyayı başlat</item><item quantity="other">%d dosyayı başlat</item></plurals>
+    <plurals name="more_waiting"><item quantity="one">%d dosya daha bekliyor</item><item quantity="other">%d dosya daha bekliyor</item></plurals>
+    <plurals name="delete_text"><item quantity="one">Bu dosya telefonunuzdan silinecek. Bu işlem geri alınamaz.</item><item quantity="other">%d dosya telefonunuzdan silinecek. Bu işlem geri alınamaz.</item></plurals>
+
+    <!-- Editor -->
+    <string name="reading_file">Dosya okunuyor…</string>
+    <string name="cannot_open">Bu dosya okunamıyor</string>
+    <string name="cannot_open_text">Bozuk veya eksik olabilir ya da bir video veya ses dosyası olmayabilir.</string>
+    <string name="more_options">Diğer seçenekler</string>
+    <string name="percent_smaller">%%%d daha küçük</string>
+    <string name="percent_larger">%%%d daha büyük</string>
+    <string name="smart_footer">Şu an %s. Son boyut analiz sırasında belirlenir.</string>
+    <string name="preview_unavailable">Android bu biçimi oynatamıyor ancak dönüştürme yine de çalışır.</string>
+    <string name="need_audio_file">Önce bir ses dosyası ekleyin</string>
+    <string name="need_subtitle_file">Önce altyazı ekleyin</string>
+    <string name="need_watermark">Önce metin veya resim ekleyin</string>
+    <string name="need_command">Komutta {in} ve {out} bulunmalı</string>
+    <string name="need_target">Önce bir boyut seçin</string>
+
+    <!-- Quality -->
+    <string name="how_small">Ne kadar küçülsün?</string>
+    <string name="rate_smart">Akıllı</string>
+    <string name="rate_target">Dosya boyutu</string>
+    <string name="rate_quality">Kalite</string>
+    <string name="rate_bitrate">Bit hızı</string>
+    <string name="smart_identical">Aynı görünür</string>
+    <string name="smart_identical_hint">Yakından bile fark göremezsiniz</string>
+    <string name="smart_great">Harika görünür</string>
+    <string name="smart_great_hint">Saklamak ve paylaşmak için en iyi denge</string>
+    <string name="smart_small">Daha küçük</string>
+    <string name="smart_small_hint">Büyük ekranda biraz daha az net</string>
+    <string name="smart_tiny">En küçük</string>
+    <string name="smart_tiny_hint">Gözle görülür kayıp, hızlı mesajlar için</string>
+    <string name="test_quality">Sonucu önizle</string>
+    <string name="testing">Kısa örnekler deneniyor…</string>
+    <string name="test_failed">Deneme bu videoda işe yaramadı. Yine de başlatabilirsiniz.</string>
+    <string name="test_result">Yaklaşık %%%1$d daha küçük. Kalite %2$d/100: %3$s.</string>
+    <string name="already_small">Bu video zaten iyi sıkıştırılmış. Daha da küçültmek kaliteyi gözle görülür şekilde düşürür.</string>
+    <string name="quality_score">Kalite %1$d/100: %2$s</string>
+    <string name="score_identical">aynı görünüyor</string>
+    <string name="score_great">harika görünüyor</string>
+    <string name="score_good">iyi görünüyor</string>
+    <string name="score_soft">biraz daha az net</string>
+    <string name="score_poor">kayıp göze çarpıyor</string>
+    <string name="smaller_file">Daha küçük dosya</string>
+    <string name="better_picture">Daha iyi görüntü</string>
+    <string name="better_sound">Daha iyi ses</string>
+    <string name="no_larger_than">En fazla</string>
+    <string name="target_hint">Yükleme sınırlarına uyması için iki kez kodlar ve sonucu denetler</string>
+    <string name="share_of_original">Orijinale oranı</string>
+    <string name="share_each_hint">Her dosyanın kendi sınırı olur</string>
+    <string name="video_bitrate">Video bit hızı</string>
+    <string name="before">Önce</string>
+    <string name="after">Sonra</string>
+    <string name="compare">Orijinalle karşılaştır</string>
+    <string name="compare_desc">Öncesi ve sonrası. Karşılaştırmak için sürükleyin.</string>
+    <string name="compare_failed">Görüntüler yüklenemedi</string>
+    <string name="show_video">Videoyu göster</string>
+
+    <!-- Formats and codecs -->
+    <string name="save_as">Farklı kaydet</string>
+    <string name="all_formats">Tüm biçimler</string>
+    <string name="keep_as_is">Olduğu gibi bırak</string>
+    <string name="video_codec">Video codec\'i</string>
+    <string name="audio_codec">Ses codec\'i</string>
+    <string name="codec_copy">Kalite kaybı olmadan kopyalanır</string>
+    <string name="codec_h264">Neredeyse her yerde oynatılır. Yeni codec\'lere göre daha büyük dosyalar.</string>
+    <string name="codec_hevc">H.264\'ten yaklaşık üçte bir daha küçük. 2016\'dan beri çoğu cihazda oynatılır.</string>
+    <string name="codec_av1">En küçük dosyalar. Yeni bir telefon, tarayıcı veya TV gerekir.</string>
+    <string name="codec_vp9">Web ve YouTube için iyi. Kodlaması yavaştır.</string>
+    <string name="codec_vp8">Eski web oynatıcıları için. Daha büyük dosyalar.</string>
+    <string name="codec_mpeg4">Eski telefonlar ve oynatıcılar için. Daha büyük dosyalar.</string>
+    <string name="codec_xvid">DivX ve eski medya oynatıcıları için.</string>
+    <string name="codec_mpeg2">DVD oynatıcılar ve TV\'ler için. Büyük dosyalar.</string>
+    <string name="codec_mpeg1">Çok eski oynatıcılar için. Büyük dosyalar.</string>
+    <string name="codec_h263">İlk cep telefonları için. Düşük kalite.</string>
+    <string name="codec_wmv">Eski Windows oynatıcıları için.</string>
+    <string name="codec_flv1">Eski Flash oynatıcıları için. Düşük kalite.</string>
+    <string name="codec_prores">Bilgisayarda düzenlemek için. Çok büyük dosyalar.</string>
+    <string name="acodec_aac">İyi kalite, her yerde çalar</string>
+    <string name="acodec_mp3">Eski oynatıcılar dâhil her yerde çalar</string>
+    <string name="acodec_opus">Küçük boyutta en iyi kalite. Daha yeni bir oynatıcı gerekir.</string>
+    <string name="acodec_vorbis">OGG ve WebM için açık biçim</string>
+    <string name="acodec_ac3">TV\'ler ve alıcılar için surround ses</string>
+    <string name="acodec_mp2">DVD ve yayıncılık için</string>
+    <string name="acodec_flac">Kayıpsız ve WAV\'ın yaklaşık yarısı kadar</string>
+    <string name="acodec_alac">Apple cihazları için kayıpsız</string>
+    <string name="acodec_pcm">Sıkıştırılmamış. Çok büyük dosyalar.</string>
+    <string name="acodec_wma">Eski Windows oynatıcıları için</string>
+    <string name="acodec_none">Videoyu sessiz kaydeder</string>
+    <string name="no_audio">Ses yok</string>
+    <string name="encoder">Kodlayıcı</string>
+    <string name="encoder_auto">Otomatik</string>
+    <string name="encoder_auto_hint">Mümkün olduğunda telefonun video çipini kullanır</string>
+    <string name="encoder_hw">Donanım</string>
+    <string name="encoder_hw_hint">Kat kat daha hızlıdır ve pili az tüketir</string>
+    <string name="encoder_sw">Yazılım</string>
+    <string name="encoder_sw_hint">Daha yavaştır, aynı kalitede daha küçük dosyalar verir</string>
+    <string name="effort">Kodlama yoğunluğu</string>
+    <string name="effort_hint">Yoğunluk arttıkça işlem uzar, dosya küçülür</string>
+    <string name="effort_ultrafast">En az</string>
+    <string name="effort_veryfast">Düşük</string>
+    <string name="effort_fast">Normal</string>
+    <string name="effort_medium">Yüksek</string>
+    <string name="effort_slow">Çok yüksek</string>
+    <string name="effort_veryslow">En yüksek</string>
+    <string name="h264_profile">H.264 profili</string>
+    <string name="h264_profile_hint">Düşük olanlar eski cihazlarda oynatılır</string>
+    <string name="h264_high_hint">En küçük dosyalar. Neredeyse her yerde oynatılır.</string>
+    <string name="h264_high42_hint">4.2 veya daha düşük seviye isteyen cihazlar için</string>
+    <string name="h264_main_hint">Eski televizyonlar ve tabletler için</string>
+    <string name="h264_baseline_hint">En eski telefonlar ve oynatıcılar için. En büyük dosyalar.</string>
+    <string name="ten_bit">10 bit renk</string>
+    <string name="ten_bit_hint">Daha yumuşak renk geçişleri. Bazı eski cihazlar oynatamaz.</string>
+    <string name="hdr_video">%s video</string>
+    <string name="hdr_hint">Standart renk her ekranda doğru görünür</string>
+    <string name="hdr_keep">HDR\'yi koru</string>
+    <string name="hdr_sdr">Standart renk</string>
+
+    <!-- Size and picture -->
+    <string name="resolution">Çözünürlük</string>
+    <string name="upscale_hint">Orijinalden büyük ama ek ayrıntı kazandırmaz</string>
+    <string name="frame_rate">Kare hızı</string>
+    <string name="custom_size">Özel boyut</string>
+    <string name="keep_shape">Oranı koru</string>
+    <string name="shape">Döndürme ve oran</string>
+    <string name="rotate_left">Sola döndür</string>
+    <string name="rotate_right">Sağa döndür</string>
+    <string name="flip_h">Yatay çevir</string>
+    <string name="flip_v">Dikey çevir</string>
+    <string name="aspect_ratio">En boy oranı</string>
+    <string name="fill_space">Boş alan</string>
+    <string name="fit_bars">Siyah şeritler</string>
+    <string name="fit_blur">Bulanık arka plan</string>
+    <string name="fit_crop">Yakınlaştırıp doldur</string>
+    <string name="fit_stretch">Uzat</string>
+    <string name="picture">Görüntü</string>
+    <string name="brightness">Parlaklık</string>
+    <string name="contrast">Kontrast</string>
+    <string name="saturation">Doygunluk</string>
+    <string name="reduce_noise">Kumlanmayı azalt</string>
+    <string name="reduce_noise_hint">Kumlu gece videolarını temizler, dosyayı da küçültür</string>
+    <string name="sharpen">Keskinleştir</string>
+    <string name="deinterlace">Tarak çizgilerini gider</string>
+    <string name="deinterlace_hint">TV kayıtları ve eski kameralar için</string>
+    <string name="deinterlace_needed">Bu video geçmeli taramalı, bu seçeneği açın</string>
+    <string name="fade_in">Yavaşça belirme</string>
+    <string name="fade_out">Yavaşça kaybolma</string>
+    <string name="crop_to">Kırpma oranı</string>
+    <string name="crop_desc">Kırpma çerçevesi. Köşeleri sürükleyin veya çerçeveyi taşıyın.</string>
+    <string name="result_size">Sonuç</string>
+
+    <!-- Audio -->
+    <string name="bitrate_mode">Bit hızı modu</string>
+    <string name="bitrate_mode_hint">Değişken mod aynı boyutta daha iyi ses verir</string>
+    <string name="cbr">Sabit</string>
+    <string name="vbr">Değişken</string>
+    <string name="audio_bitrate">Ses bit hızı</string>
+    <string name="sample_rate">Örnekleme hızı</string>
+    <string name="channels">Kanallar</string>
+    <string name="mono">Mono</string>
+    <string name="stereo">Stereo</string>
+    <string name="surround51">5.1 surround</string>
+    <string name="surround71">7.1 surround</string>
+    <string name="volume">Ses düzeyi</string>
+    <string name="volume_boost">Yüksek sesli yerler cızırdamasın diye sınırlanır</string>
+    <string name="sound">Ses</string>
+    <string name="clean_up">Temizleme</string>
+    <string name="audio_noise_hint">Sürekli hışırtı, uğultu ve fan sesini giderir</string>
+    <string name="even_loudness">Ses düzeyini eşitle</string>
+    <string name="even_loudness_hint">Kısık ve yüksek kayıtlar aynı düzeye gelir</string>
+    <string name="trim_silence">Sessizliği çıkar</string>
+    <string name="trim_silence_hint">Yarım saniyeden uzun boşlukları keser</string>
+    <string name="music">Müzik</string>
+    <string name="music_hint">Herhangi bir ses dosyası veya başka bir videonun sesi</string>
+    <string name="original_sound">Orijinal ses</string>
+    <string name="new_sound">Eklenen ses</string>
+    <string name="loop_music">Sonuna kadar tekrarla</string>
+    <string name="loop_music_hint">Müzik videodan kısaysa</string>
+
+    <!-- Tracks and tags -->
+    <string name="audio_track">Ses parçası</string>
+    <string name="audio_tracks">Ses parçaları</string>
+    <string name="track_n">Parça %d</string>
+    <string name="add_audio_file">Ses dosyası ekle</string>
+    <string name="add_subtitle_file">Altyazı dosyası ekle</string>
+    <string name="one_audio_only">%s dosyalarında yalnızca bir ses parçası olabilir</string>
+    <string name="no_subs_in_format">%s dosyaları altyazı içeremez</string>
+    <string name="use_mkv">MKV kullan</string>
+    <string name="subs_need_mkv">Resim tabanlı altyazılar için MKV dosyası gerekir</string>
+    <string name="no_text_subs">%s dosyaları yalnızca DVD\'lerin resim tabanlı altyazılarını içerebilir</string>
+    <string name="tracks">Parçalar</string>
+    <string name="all_audio">Tüm ses parçalarını koru</string>
+    <string name="all_audio_hint">Yoksa her dosyanın yalnızca ana parçası kalır</string>
+    <string name="all_subtitles">Tüm altyazıları koru</string>
+    <string name="all_subtitles_hint">%s dosyalarına sığanların tümü</string>
+    <string name="track_tags">Ad ve dil</string>
+    <string name="how_shown">Gösterim şekli</string>
+    <string name="subs_track">Kapatılabilir</string>
+    <string name="subs_track_hint">Parça olarak kaydedilir. Video yeniden kodlanmaz.</string>
+    <string name="subs_burn">Her zaman görünür</string>
+    <string name="subs_burn_hint">Görüntüye işlenir, her oynatıcıda görünür</string>
+    <string name="no_language">Dil belirtilmemiş</string>
+    <string name="language_code">Kod, örneğin tr veya tur</string>
+    <string name="file_details">Etiketler</string>
+    <string name="keep_metadata">Tarih, yer ve etiketleri koru</string>
+    <string name="keep_metadata_hint">Sonuç, galerinizde doğru sırada görünür</string>
+    <string name="remove_location">Konumu kaldır</string>
+    <string name="remove_location_hint">Paylaşmadan önce GPS konumunu siler</string>
+    <string name="remove_all_tags">Tüm etiketleri kaldır</string>
+    <string name="remove_all_tags_hint">Tarih, yer, cihaz ve başlıklar</string>
+    <string name="tag_title">Başlık</string>
+    <string name="tag_artist">Sanatçı</string>
+    <string name="tag_album">Albüm</string>
+    <string name="tag_album_artist">Albüm sanatçısı</string>
+    <string name="tag_genre">Tür</string>
+    <string name="tag_year">Yıl</string>
+    <string name="tag_track">Parça numarası</string>
+    <string name="tag_composer">Besteci</string>
+    <string name="tag_comment">Yorum</string>
+    <string name="tag_copyright">Telif hakkı</string>
+    <string name="cover">Kapak resmi</string>
+    <string name="choose_picture">Resim seç</string>
+
+    <!-- Output -->
+    <string name="output">Çıktı</string>
+    <string name="file_name">Dosya adı</string>
+    <string name="name_prefix">Tüm dosyalar için ad</string>
+    <string name="name_auto">Orijinal adlar</string>
+    <string name="keep_if_larger">Orijinal daha küçükse onu tut</string>
+    <string name="keep_if_larger_hint">Zaten iyi sıkıştırılmış videoları atlar</string>
+
+    <!-- Cutting -->
+    <string name="start">Başlangıç</string>
+    <string name="end">Bitiş</string>
+    <string name="start_here">Burada başlat</string>
+    <string name="end_here">Burada bitir</string>
+    <string name="step_back">Bir adım geri</string>
+    <string name="step_forward">Bir adım ileri</string>
+    <string name="result_length">Sonuç: %s</string>
+    <string name="add_part">Bölüm ekle</string>
+    <string name="remove_part">Bu bölümü kaldır</string>
+    <string name="cutting">Kesme</string>
+    <string name="selected_parts">Seçili bölümler</string>
+    <string name="keep_parts">Tut</string>
+    <string name="remove_parts">Çıkar</string>
+    <string name="lossless_cut">Kalite kaybı olmadan hızlı kesme</string>
+    <string name="lossless_cut_hint">Saniyeler içinde biter. Kesim biraz erken başlayabilir.</string>
+    <string name="separate_files">Bölümleri ayrı dosyalara kaydet</string>
+    <string name="separate_files_hint">Kapalıysa tek dosyada birleştirilir</string>
+    <string name="timeline_desc">Zaman çizelgesi. Bölüm seçmek için tutamaçları sürükleyin.</string>
+    <string name="zoom_in">Yakınlaştır</string>
+    <string name="zoom_out">Uzaklaştır</string>
+
+    <!-- Joining -->
+    <string name="joining">Birleştirme</string>
+    <string name="arrange">Yerleşim</string>
+    <string name="merge_sequence">Art arda</string>
+    <string name="merge_side">Yan yana</string>
+    <string name="merge_stack">Alt alta</string>
+    <string name="merge_grid">Izgara</string>
+    <string name="take_turns">Sırayla oynat</string>
+    <string name="take_turns_hint">Her klip bir öncekinin bitmesini bekler</string>
+    <string name="edit_clip">Klibi düzenle</string>
+    <string name="part_of">%1$s / %2$s</string>
+    <string name="muted">ses yok</string>
+    <string name="mute_clip">Bu klibin sesini kapat</string>
+    <string name="use_whole_clip">Dosyanın tamamını kullan</string>
+    <string name="lossless_join">Kalite kaybı olmadan hızlı birleştirme</string>
+    <string name="lossless_join_hint">Bu dosyalar uyumlu, saniyeler içinde birleştirilebilir</string>
+    <string name="lossless_join_no">Yalnızca boyutu ve codec\'i aynı olan tam dosyalar için</string>
+    <string name="crossfade">Çapraz geçiş</string>
+    <string name="different_shapes">Farklı orandaki videolar</string>
+    <string name="drag_to_reorder">Sırayı değiştirmek için sürükleyin</string>
+
+    <!-- Other tools -->
+    <string name="exact_speed">Kesin hız</string>
+    <string name="keep_pitch">Sesleri doğal tut</string>
+    <string name="keep_pitch_hint">Kapalıysa ses perdesi hızla birlikte değişir</string>
+    <string name="smooth_slow">Daha akıcı ağır çekim</string>
+    <string name="smooth_slow_hint">Araya ek kareler katar</string>
+    <string name="reverse">Geriye doğru oynat</string>
+    <string name="reverse_hint">Diğer değişikliklerden uzun sürer</string>
+    <string name="split_into">Bölme şekli</string>
+    <string name="length_each">Her parçanın süresi</string>
+    <string name="equal_parts">Veya eşit parçalar</string>
+    <string name="number_of_files">Dosya sayısı</string>
+    <string name="webp_hint">WebP\'nin renkleri daha iyidir ve çok daha küçüktür. GIF her yerde çalışır.</string>
+    <string name="colours">Renkler</string>
+    <string name="repeat_forever">Sürekli tekrarla</string>
+    <string name="frames_many">Çok sayıda resim</string>
+    <string name="frames_one">Tek resim</string>
+    <string name="frame_at">Resmin zamanı</string>
+    <string name="frame_at_hint">Seçmek için konum çubuğunu kaydırın</string>
+    <string name="one_every">Resim aralığı</string>
+    <string name="stabilize_hint">Güçlü yumuşatma görüntüyü biraz daha yakınlaştırır</string>
+    <string name="watermark">Filigran</string>
+    <string name="opacity">Opaklık</string>
+    <string name="top_left">Sol üst</string>
+    <string name="top_right">Sağ üst</string>
+    <string name="centre">Orta</string>
+    <string name="bottom_left">Sol alt</string>
+    <string name="bottom_right">Sağ alt</string>
+    <string name="repair_note">Dosyanın dizinini ve zamanlamasını yeniden kodlamadan onarır. Bu yetmezse video yeniden kodlanır. Dizini hiç yazılmamış bir kayıt kurtarılamaz.</string>
+    <string name="ffmpeg_command">Komut</string>
+    <string name="command_help">İlk dosya için {in}, ikincisi için {in2}, sonuç için de uzantısıyla birlikte {out} yazın. Örneğin {out}.mp4.</string>
+    <string name="examples">Örnekler</string>
+    <string name="example_remux">Yalnızca kapsayıcıyı değiştir</string>
+    <string name="example_faststart">Web\'de daha çabuk başlat</string>
+    <string name="example_av1">Opus sesli AV1</string>
+    <string name="example_boomerang">Bumerang döngüsü</string>
+
+    <!-- Queue -->
+    <string name="preparing">Hazırlanıyor…</string>
+    <string name="phase_analysing">En iyi ayarlar bulunuyor…</string>
+    <string name="phase_finishing">Kaydediliyor…</string>
+    <string name="time_left">%s kaldı</string>
+    <string name="eta_seconds">%d sn</string>
+    <string name="eta_minutes">%d dk</string>
+    <string name="eta_hours">%1$d sa %2$d dk</string>
+    <string name="state_queued">Bekliyor</string>
+    <string name="state_running">Sürüyor</string>
+    <string name="state_paused">Duraklatıldı</string>
+    <string name="state_done">Bitti</string>
+    <string name="state_kept">Orijinal tutuldu</string>
+    <string name="state_failed">Başarısız</string>
+    <string name="state_cancelled">İptal edildi</string>
+    <string name="up_next">Sıradakiler</string>
+    <string name="finished">Bitenler</string>
+    <string name="move_up">Yukarı taşı</string>
+    <string name="remove_from_list">Listeden kaldır</string>
+    <string name="will_continue">Kaldığı yerden devam eder</string>
+    <string name="queue_empty">Sırada bir şey yok</string>
+    <string name="queue_empty_text">Dönüştürdüğünüz dosyalar burada görünür. İşlem sürerken uygulamadan çıkabilirsiniz.</string>
+    <string name="cancel_all">Tümünü iptal et</string>
+    <string name="cancel_all_title">Tümü iptal edilsin mi?</string>
+    <string name="cancel_all_text">Biten dosyalar korunur. Kalanlar dönüştürülmez.</string>
+    <string name="keep_going">Devam et</string>
+    <string name="cancel_one_title">Bu dönüştürme durdurulsun mu?</string>
+    <string name="cancel_one_text">İlerleme kaybolur. Orijinal dosya değişmez.</string>
+    <string name="clear_failed">Temizle</string>
+    <string name="battery_tip">Telefonunuz pil tasarrufu için uzun dönüştürmeleri durdurabilir. Bunu önlemek için arka planda çalışmaya izin verin.</string>
+    <string name="battery_allow">İzin ver</string>
+    <string name="kept_original_short">Zaten küçük, orijinal tutuldu</string>
+    <string name="kept_original_text">Sonuç yaklaşık %1$s olacaktı, orijinal ise yalnızca %2$s. Orijinal tutuldu ve hiçbir şey kaydedilmedi.</string>
+    <string name="compress_anyway">Yine de sıkıştır</string>
+    <string name="change_options">Seçenekleri değiştir</string>
+    <string name="retry_software">Yazılımla dene</string>
+    <string name="technical_details">Teknik ayrıntılar</string>
+    <string name="err_unknown">Dönüştürme sırasında bir sorun oluştu.</string>
+    <string name="err_space">Yeterli boş alan yok. Birkaç dosya silip tekrar deneyin.</string>
+    <string name="err_no_video">Bu dosyada video yok.</string>
+    <string name="err_no_audio">Bu dosyada ses yok.</string>
+    <string name="err_unreadable">Dosya artık yok veya uygulamanın okuma izni kalmadı. Dosyayı yeniden seçin.</string>
+    <string name="err_corrupt">Dosya bozuk veya eksik.</string>
+    <string name="err_unsupported">Bu dosyanın codec\'i desteklenmiyor.</string>
+    <string name="err_target">Bu boyut, bu uzunlukta bir video için çok küçük. Daha büyük bir boyut seçin.</string>
+    <string name="err_nothing">Kaydedilecek bir şey kalmıyor. Seçimi değiştirin.</string>
+    <string name="err_two_files">Birleştirmek için en az iki dosya gerekir.</string>
+    <string name="err_command">Komut eksik.</string>
+    <string name="err_save">Sonuç kaydedilemedi. Ayarlar\'dan klasörü denetleyin.</string>
+
+    <!-- Results -->
+    <string name="library_empty">Henüz sonuç yok</string>
+    <string name="library_empty_text">Oluşturduğunuz her şey burada listelenir.</string>
+    <string name="open_with">Birlikte aç</string>
+    <string name="use_in_tool">Başka bir araçta kullan</string>
+    <string name="delete_title">Silinsin mi?</string>
+    <string name="delete_original">Orijinali sil</string>
+    <string name="delete_original_hint">Eski dosyanın kapladığı alanı boşaltır</string>
+    <string name="delete_original_text">“%s” telefonunuzdan silinecek. Bu işlem geri alınamayacağı için önce sonucu kontrol edin.</string>
+    <string name="delete_failed">Android bu dosyanın silinmesine izin vermedi</string>
+    <string name="rename_failed">Yeniden adlandırılamadı. Bu ad kullanılıyor olabilir.</string>
+    <string name="saved_in">Kaydedildiği yer</string>
+    <string name="took">Geçen süre</string>
+    <string name="fell_back">Video çipi bu dosyayı işleyemediği için dönüştürme yazılımla yapıldı.</string>
+    <string name="no_app">Bunu açabilecek uygulama yok</string>
+
+    <!-- File details -->
+    <string name="container">Kapsayıcı</string>
+    <string name="duration">Süre</string>
+    <string name="bitrate">Bit hızı</string>
+    <string name="chapters">Bölümler</string>
+    <string name="tags">Etiketler</string>
+    <string name="codec">Codec</string>
+    <string name="profile">Profil</string>
+    <string name="rotation">Döndürme</string>
+    <string name="variable">değişken</string>
+    <string name="colour_depth">Renk derinliği</string>
+    <string name="colour_space">Renk uzayı</string>
+    <string name="dynamic_range">Dinamik aralık</string>
+    <string name="scan">Tarama</string>
+    <string name="interlaced">Geçmeli</string>
+
+    <!-- Settings -->
+    <string name="saving">Kaydetme</string>
+    <string name="save_to">Kayıt yeri</string>
+    <string name="save_default">Movies ve Music</string>
+    <string name="save_default_hint">Codeclyra adlı bir klasörde</string>
+    <string name="save_next">Orijinalin yanı</string>
+    <string name="save_next_hint">Android oraya yazmaya izin verdiğinde</string>
+    <string name="save_folder">Klasör seç…</string>
+    <string name="save_folder_hint">SD kart dâhil herhangi bir klasör</string>
+    <string name="name_pattern">Yeni dosyaların adı</string>
+    <string name="keep_dates">Orijinal tarihi koru</string>
+    <string name="keep_dates_hint">Sonuçlar galerinizde orijinalin yanında durur</string>
+    <string name="converting">Dönüştürme</string>
+    <string name="profiles">Profiller</string>
+    <string name="profile_name">Profil adı</string>
+    <string name="save_profile">Geçerli seçenekleri kaydet</string>
+    <string name="manage_profiles">Profilleri yönet</string>
+    <string name="delete_profile">Profil silinsin mi?</string>
+    <string name="no_profiles">Henüz profil yok</string>
+    <string name="no_profiles_text">Bir dönüştürme ayarlayın, ardından seçenekleri sonraki sefere kaydetmek için yıldıza dokunun.</string>
+    <string name="use_by_default">Varsayılan olarak kullan</string>
+    <string name="use_by_default_hint">Yeni dönüştürmeler bu seçeneklerle başlar</string>
+    <string name="remember_options">Son seçenekleri hatırla</string>
+    <string name="remember_options_hint">Her araç bıraktığınız gibi açılır</string>
+    <string name="keep_screen_on">Dönüştürürken ekranı açık tut</string>
+    <string name="result_sound">Bitince ses çal</string>
+    <string name="background_work">Arka planda çalışma</string>
+    <string name="background_work_hint">Uzun dönüştürmeler ekran kapalıyken de tamamlanır</string>
+    <string name="allowed">İzin verildi</string>
+    <string name="restricted">Kısıtlı</string>
+    <string name="appearance">Görünüm</string>
+    <string name="theme">Tema</string>
+    <string name="theme_system">Telefonla aynı</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="dynamic_colour">Duvar kâğıdı renklerini kullan</string>
+    <string name="dynamic_colour_hint">Telefonunuzun geri kalanıyla uyumlu olur</string>
+    <string name="about">Hakkında</string>
+    <string name="share_app">Arkadaşına öner</string>
+    <string name="share_app_text">Telefonumda video sıkıştırmak ve dönüştürmek için Codeclyra kullanıyorum. İnternetsiz çalışıyor.</string>
+    <string name="privacy">Gizlilik</string>
+    <string name="version">Sürüm</string>
+    <string name="hw_codecs">Video çipi: %s</string>
+    <string name="no_hw">Donanım kodlayıcısı yok</string>
+    <string name="licences">Açık kaynak lisansları</string>
+    <string name="show_gpl">Lisansı oku</string>
+
+    <!-- Notifications -->
+    <string name="channel_progress">Dönüştürme ilerlemesi</string>
+    <string name="channel_results">Biten dönüştürmeler</string>
+    <string name="waiting_title">Bekleyen dönüştürmeler var</string>
+    <string name="waiting_text">Kaldığı yerden devam etmek için uygulamayı açın.</string>
+
+    <string-array name="help_questions">
+        <item>Akıllı sıkıştırma nasıl çalışır?</item>
+        <item>Orijinal dosyam neden tutuldu?</item>
+        <item>Hangi biçimi seçmeliyim?</item>
+        <item>Sonuç oynatılmıyor. Ne yapabilirim?</item>
+        <item>Dönüştürmeyi nasıl hızlandırırım?</item>
+        <item>Çalışırken uygulamadan çıkabilir miyim?</item>
+        <item>Telefonum yeniden başlarsa ne olur?</item>
+        <item>Listede bir dosyayı bulamıyorum</item>
+        <item>Hızlı kesimler neden biraz erken başlıyor?</item>
+        <item>Sonuçlarım nereye kaydediliyor?</item>
+        <item>“Bozuk veya eksik” ne demek?</item>
+        <item>TV veya DVD oynatıcı için hangi ayarlar uygun?</item>
+    </string-array>
+    <string-array name="help_answers">
+        <item>Videonuzdan birkaç kısa örnek kodlar, bunları insan görüşünü taklit eden bir modelle orijinalle karşılaştırır ve seçtiğiniz kaliteye hâlâ ulaşan en güçlü sıkıştırmayı seçer. Kolay videolar çok küçülür, zor olanlar ise gereken ayrıntıyı korur.</item>
+        <item>Mesajlaşma uygulamalarından gelenler gibi bazı videolar zaten çok sıkıştırılmıştır. Yeniden kodlamak onları büyütür veya gözle görülür şekilde bozar, bu yüzden uygulama onlara dokunmaz. Bunu Diğer seçenekler altından kapatabilirsiniz.</item>
+        <item>H.264\'lü MP4 neredeyse her yerde oynatılır. Yeni cihazlarda daha küçük dosyalar için HEVC\'yi, en yeni cihazlarda en küçük dosyalar için AV1\'i seçin. Birden fazla ses parçası ve altyazı için en iyisi MKV\'dir.</item>
+        <item>Oynatıcı büyük olasılıkla codec\'i desteklemiyor. H.264 video ve AAC ses ile yeniden MP4\'e dönüştürün. Bunu neredeyse her cihaz oynatabilir.</item>
+        <item>Donanım kodlayıcısını kullanın, yalnızca dosya türü değişecekse “Olduğu gibi bırak” seçeneğini seçin veya çözünürlüğü düşürün. Kesme ve birleştirme için hızlı seçeneği kullanın.</item>
+        <item>Evet. Dönüştürme arka planda sürer ve ilerlemesi bir bildirimde gösterilir. Bazı telefonlar pil tasarrufu için arka plandaki uygulamaları durdurur. Bunu önlemek için Ayarlar\'dan arka planda çalışmaya izin verin.</item>
+        <item>Uzun videolar dönüştürülürken kısa parçalar hâlinde kaydedilir. Uygulamayı yeniden açtığınızda son biten parçadan devam eder.</item>
+        <item>Android yalnızca tanıdığı dosya türlerini listeler. VOB, MTS, FLV ve DAV dâhil her dosyaya ulaşmak için Göz at\'ı kullanın.</item>
+        <item>Yeniden kodlama olmadan bir video yalnızca tam bir görüntüden başlayabilir ve bunlar birkaç saniyede bir gelir. Tam istediğiniz kareden başlamak için hızlı kesmeyi kapatın.</item>
+        <item>Movies, Music veya Pictures içindeki Codeclyra adlı klasöre. Ayarlar\'dan SD karttakiler dâhil başka bir klasör seçebilirsiniz.</item>
+        <item>Kayıt büyük olasılıkla tamamlanmadan durdu, örneğin pil bittiği için. Dosyanın dizini eksik ve yeniden oluşturulamaz.</item>
+        <item>Çoğu TV, H.264 ve AAC içeren MP4 dosyalarını oynatır. DVD oynatıcılar ve eski TV\'ler, MPEG-2 video ve AC-3 ses içeren MPG veya VOB ister.</item>
+    </string-array>
+    <!-- Added later -->
+    <string name="about_size">Yaklaşık %s</string>
+    <string name="priority">En önemlisi ne?</string>
+    <string name="prio_fast">Hız</string>
+    <string name="prio_fast_hint">Video yongasını kullanır. 2016’dan beri çoğu cihazda oynar.</string>
+    <string name="prio_small">En küçük dosya</string>
+    <string name="prio_small_hint">Çoğu zaman yarı boyutta, ama çok daha uzun sürer. Yeni bir oynatıcı gerekir.</string>
+    <string name="prio_compatible">Her yerde oynar</string>
+    <string name="prio_compatible_hint">Eski telefon, TV ve bilgisayarlar için. Dosyalar daha büyük.</string>
+    <string name="saved_elsewhere">Seçilen yere kaydedilemedi. Dosya şurada: %s.</string>
+    <string name="update_profile">“%s” profilini güncelle</string>
+    <string name="not_now">Şimdi değil</string>
+    <string name="move_down">Aşağı taşı</string>
+    <string name="sort_ascending">Artan</string>
+    <string name="sort_descending">Azalan</string>
+    <string name="ready_setups">Hazır ayarlar</string>
+    <string name="ready_setups_hint">Sohbet uygulamaları, TV, eski oynatıcılar ve dahası için</string>
+    <string name="preset_chat">Sohbet uygulamaları</string>
+    <string name="preset_chat_hint">En fazla 16 MB, 720p</string>
+    <string name="preset_mail">E-posta</string>
+    <string name="preset_mail_hint">En fazla 25 MB, 720p</string>
+    <string name="preset_story">Hikâye veya kısa video</string>
+    <string name="preset_story_hint">Telefon ekranını kaplar, 1080×1920</string>
+    <string name="preset_tv">TV ve bilgisayar</string>
+    <string name="preset_tv_hint">Neredeyse her yerde oynar, 1080p’ye kadar</string>
+    <string name="preset_old_tv">Eski TV veya DVD oynatıcı</string>
+    <string name="preset_old_tv_hint">Xvid ve MP3 ile AVI, 480p</string>
+    <string name="preset_old_phone">Eski telefon</string>
+    <string name="preset_old_phone_hint">3GP, 240p</string>
+    <string name="preset_archive">Arşiv</string>
+    <string name="preset_archive_hint">Aynı görünen en küçük dosya. Yavaş.</string>
+    <string name="preset_editing">Video düzenleme</string>
+    <string name="preset_editing_hint">Bilgisayar için ProRes. Çok büyük.</string>
+    <string name="preset_music">Müzik</string>
+    <string name="preset_music_hint">MP3, 320 kbps</string>
+    <string name="preset_voice">Ses kaydı</string>
+    <string name="preset_voice_hint">Küçük ve net, eşit ses düzeyi</string>
+    <string name="preset_lossless">Kayıpsız</string>
+    <string name="preset_lossless_hint">FLAC, kalite kaybı yok</string>
+    <string name="delete_originals">Orijinalleri sil</string>
+    <string name="licences_text">Codeclyra dosyaları, ayrı bir program olarak çalışan FFmpeg ile dönüştürür. Bu FFmpeg sürümü x264, x265 ve vid.stab içerir; bu nedenle GNU Genel Kamu Lisansı sürüm 2 veya sonrası ile lisanslanmıştır ve kaynak kodunu isteyebilirsiniz.</string>
+    <plurals name="originals_left"><item quantity="one">%1$d orijinal hâlâ telefonunuzda (%2$s).</item><item quantity="other">%1$d orijinal hâlâ telefonunuzda (%2$s).</item></plurals>
+    <plurals name="delete_originals_text"><item quantity="one">Sıkıştırılmış video kalır. Orijinal geri getirilemez.</item><item quantity="other">Sıkıştırılmış videolar kalır. %d orijinal geri getirilemez.</item></plurals>
+
+    <!-- About and updates -->
+    <string name="about_hint">Güncellemeler, kaynak kodu ve iletişim</string>
+    <string name="about_text">Videoları ve müzikleri telefonunuzda dönüştürür, sıkıştırır ve düzenler. Ücretsiz, açık kaynaklı ve reklamsız.</string>
+    <string name="updates">Güncellemeler</string>
+    <string name="update">Güncelle</string>
+    <string name="update_check">Güncellemeleri denetle</string>
+    <string name="update_checking">Denetleniyor…</string>
+    <string name="update_none">En yeni sürümü kullanıyorsunuz</string>
+    <string name="update_offline">Denetlenemedi. İnternete bağlı mısınız?</string>
+    <string name="update_auto">Otomatik denetle</string>
+    <string name="update_auto_hint">Günde bir kez. Siz veya dosyalarınız hakkında hiçbir şey gönderilmez.</string>
+    <string name="update_available">%s sürümü hazır</string>
+    <string name="update_download">İndir ve yükle (%s)</string>
+    <string name="update_downloading">%1$s / %2$s</string>
+    <string name="update_download_failed">İndirme tamamlanmadı. Yeniden deneyin.</string>
+    <string name="update_install">Yükle</string>
+    <string name="update_installing">Yükleniyor. Uygulama kısa süre kapanacak.</string>
+    <string name="update_allow">Yüklemeye izin ver</string>
+    <string name="update_allow_hint">Codeclyra’nın kendi güncellemelerini yükleyebilmesi için Android bir kez izninizi ister.</string>
+    <string name="update_busy">Güncelleme, dönüştürmeleriniz bitene kadar bekler.</string>
+    <string name="update_install_failed">Android güncellemeyi yükleyemedi. Yeniden deneyin.</string>
+    <string name="update_signature">Bu sürüm başka bir anahtarla imzalanmış, bu yüzden sizinkinin yerini alamaz. Bunu kaldırdıktan sonra web sitesinden indirip yükleyin.</string>
+    <string name="open_website">Web sitesini aç</string>
+    <string name="update_done">%s sürümüne güncellendi</string>
+    <string name="update_done_text">Codeclyra’yı açmak için dokunun</string>
+    <string name="whats_new">Yenilikler</string>
+    <string name="source_code">Kaynak kodu</string>
+    <string name="report_problem">Sorun bildir</string>
+    <string name="report_problem_hint">Ya da yeni bir şey önerin</string>
+    <string name="developer">Geliştirici</string>
+    <string name="this_phone">Bu telefon</string>
+    <string name="licences_own">Codeclyra, GNU Genel Kamu Lisansı sürüm 3 altında özgür yazılımdır. Uygulamanın ve FFmpeg’inin kaynak kodu GitHub’da.</string>
+    <string name="privacy_text">Dosyalarınız bu telefondan asla çıkmaz. Reklam, izleme ve hesap yok. İnternet yalnızca yeni sürüm aramak için kullanılır.</string>
+</resources>

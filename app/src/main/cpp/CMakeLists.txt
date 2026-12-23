@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.22)
+project(clyra C)
+add_library(clyra SHARED spawn.c)
+target_compile_options(clyra PRIVATE -O2 -Wall -Wextra -Werror -fvisibility=hidden)
+target_link_options(clyra PRIVATE -Wl,-z,max-page-size=16384 -Wl,--gc-sections)
+target_link_libraries(clyra log)

@@ -1,0 +1,59 @@
+diff --git a/fftools/ffmpeg_demux.c b/fftools/ffmpeg_demux.c
+index 5409dcd..859548e 100644
+--- a/fftools/ffmpeg_demux.c
++++ b/fftools/ffmpeg_demux.c
+@@ -2315,6 +2315,45 @@ static Demuxer *demux_alloc(void)
+     return d;
+ }
+ 
++/* MPEG transport and program streams have no index. Seeking in them stops at any
++ * packet, and the decoder then drops everything up to the next keyframe. This finds
++ * the last keyframe that is not later than the wanted position. */
++static int64_t keyframe_before(AVFormatContext *ic, int64_t wanted, int64_t fallback)
++{
++    int idx = av_find_best_stream(ic, AVMEDIA_TYPE_VIDEO, -1, -1, NULL, 0);
++    int64_t best = AV_NOPTS_VALUE;
++    AVPacket *pkt;
++
++    if (idx < 0 || !(pkt = av_packet_alloc()))
++        return fallback;
++
++    for (int back = 2; back <= 32 && best == AV_NOPTS_VALUE; back *= 4) {
++        const int64_t from = wanted - back * (int64_t)AV_TIME_BASE;
++        const AVRational tb = ic->streams[idx]->time_base;
++
++        if (avformat_seek_file(ic, -1, INT64_MIN, from, from, 0) < 0 &&
++            avformat_seek_file(ic, -1, INT64_MIN, ic->start_time, INT64_MAX, 0) < 0)
++            break;
++        while (av_read_frame(ic, pkt) >= 0) {
++            int done = 0;
++            if (pkt->stream_index == idx && pkt->pts != AV_NOPTS_VALUE) {
++                const int64_t dts = pkt->dts != AV_NOPTS_VALUE ? pkt->dts : pkt->pts;
++                if (av_compare_ts(dts, tb, wanted, AV_TIME_BASE_Q) > 0)
++                    done = 1;
++                else if ((pkt->flags & AV_PKT_FLAG_KEY) && av_compare_ts(pkt->pts, tb, wanted, AV_TIME_BASE_Q) <= 0)
++                    best = av_rescale_q_rnd(dts, tb, AV_TIME_BASE_Q, AV_ROUND_UP);
++            }
++            av_packet_unref(pkt);
++            if (done)
++                break;
++        }
++        if (from <= ic->start_time)
++            break;
++    }
++    av_packet_free(&pkt);
++    return best == AV_NOPTS_VALUE ? fallback : best;
++}
++
+ int ifile_open(const OptionsContext *o, const char *filename, Scheduler *sch)
+ {
+     Demuxer   *d;
+@@ -2558,6 +2597,8 @@ int ifile_open(const OptionsContext *o, const char *filename, Scheduler *sch)
+                 seek_timestamp -= 3*AV_TIME_BASE / 23;
+             }
+         }
++        if (!strcmp(ic->iformat->name, "mpegts") || !strcmp(ic->iformat->name, "mpeg"))
++            seek_timestamp = keyframe_before(ic, timestamp, seek_timestamp);
+         ret = avformat_seek_file(ic, -1, INT64_MIN, seek_timestamp, seek_timestamp, 0);
+         if (ret < 0) {
+             av_log(d, AV_LOG_WARNING, "could not seek to position %0.3f\n",

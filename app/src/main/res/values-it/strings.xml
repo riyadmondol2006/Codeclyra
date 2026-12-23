@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation and common actions -->
+    <string name="tab_tools">Strumenti</string>
+    <string name="tab_queue">Coda</string>
+    <string name="tab_library">Raccolta</string>
+    <string name="back">Indietro</string>
+    <string name="next">Avanti</string>
+    <string name="cancel">Annulla</string>
+    <string name="save">Salva</string>
+    <string name="set">Imposta</string>
+    <string name="stop">Interrompi</string>
+    <string name="pause">Pausa</string>
+    <string name="resume">Riprendi</string>
+    <string name="play">Riproduci</string>
+    <string name="retry">Riprova</string>
+    <string name="remove">Rimuovi</string>
+    <string name="change">Cambia</string>
+    <string name="clear">Cancella</string>
+    <string name="copy">Copia</string>
+    <string name="copied">Copiato</string>
+    <string name="share">Condividi</string>
+    <string name="delete">Elimina</string>
+    <string name="rename">Rinomina</string>
+    <string name="search">Cerca</string>
+    <string name="search_hint">Nome del file</string>
+    <string name="sort">Ordina</string>
+    <string name="sort_date">Data</string>
+    <string name="sort_name">Nome</string>
+    <string name="sort_size">Dimensioni</string>
+    <string name="sort_duration">Durata</string>
+    <string name="change_view">Passa dalla griglia all\'elenco e viceversa</string>
+    <string name="select_all">Seleziona tutto</string>
+    <string name="clear_selection">Annulla selezione</string>
+    <string name="settings">Impostazioni</string>
+    <string name="help">Guida</string>
+    <string name="all">Tutti</string>
+    <string name="off">Off</string>
+    <string name="light">Leggera</string>
+    <string name="medium">Media</string>
+    <string name="strong">Forte</string>
+    <string name="free">Libero</string>
+    <string name="custom">Personalizza</string>
+    <string name="original">Originale</string>
+    <string name="automatic">Automatico</string>
+    <string name="recommended">Consigliato</string>
+    <string name="fastest">Il più veloce</string>
+    <string name="text">Testo</string>
+    <string name="image">Immagine</string>
+    <string name="seconds">Secondi</string>
+    <string name="name">Nome</string>
+    <string name="file">File</string>
+    <string name="video">Video</string>
+    <string name="videos">Video</string>
+    <string name="audio">Audio</string>
+    <string name="pictures">Immagini</string>
+    <string name="subtitles">Sottotitoli</string>
+    <string name="size">Dimensioni</string>
+    <string name="width">Larghezza</string>
+    <string name="height">Altezza</string>
+    <string name="speed">Velocità</string>
+    <string name="quality">Qualità</string>
+    <string name="position">Posizione</string>
+    <string name="strength">Intensità</string>
+    <string name="language">Lingua</string>
+
+    <!-- Home -->
+    <string name="recent">Risultati recenti</string>
+    <string name="group_video">Modifica video</string>
+    <string name="group_audio">Audio</string>
+    <string name="group_files">File</string>
+    <string name="choose_tool">Scegli uno strumento</string>
+
+    <!-- Tools -->
+    <string name="tool_compress">Comprimi</string>
+    <string name="tool_compress_hint">File più piccolo, stesso aspetto</string>
+    <string name="tool_convert">Converti</string>
+    <string name="tool_convert_hint">MP4, MKV, MOV e altri</string>
+    <string name="tool_extract_audio">Da video ad audio</string>
+    <string name="tool_extract_audio_hint">Salva l\'audio in MP3, M4A e altri</string>
+    <string name="tool_trim_video">Taglia video</string>
+    <string name="tool_trim_video_hint">Tieni o rimuovi delle parti</string>
+    <string name="tool_merge_video">Unisci video</string>
+    <string name="tool_merge_video_hint">Uno dopo l\'altro o affiancati</string>
+    <string name="tool_crop">Ritaglia</string>
+    <string name="tool_crop_hint">Elimina i bordi dell\'immagine</string>
+    <string name="tool_speed">Cambia velocità</string>
+    <string name="tool_speed_hint">Rallenta, accelera, inverti</string>
+    <string name="tool_split">Dividi in parti</string>
+    <string name="tool_split_hint">Per storie e aggiornamenti di stato</string>
+    <string name="tool_gif">Crea una GIF</string>
+    <string name="tool_gif_hint">GIF o WebP animati</string>
+    <string name="tool_frames">Salva immagini</string>
+    <string name="tool_frames_hint">Trasforma i fotogrammi in foto</string>
+    <string name="tool_stabilize">Stabilizza video</string>
+    <string name="tool_stabilize_hint">Riduci le vibrazioni della fotocamera</string>
+    <string name="tool_subtitles">Sottotitoli</string>
+    <string name="tool_subtitles_hint">Aggiungili come traccia o sull\'immagine</string>
+    <string name="tool_watermark">Filigrana</string>
+    <string name="tool_watermark_hint">Aggiungi il tuo testo o logo</string>
+    <string name="tool_replace_audio">Aggiungi musica</string>
+    <string name="tool_replace_audio_hint">Sostituisci o mixa l\'audio</string>
+    <string name="tool_convert_audio">Converti audio</string>
+    <string name="tool_convert_audio_hint">MP3, M4A, WAV, FLAC e altri</string>
+    <string name="tool_trim_audio">Taglia audio</string>
+    <string name="tool_trim_audio_hint">Crea una suoneria o rimuovi delle parti</string>
+    <string name="tool_merge_audio">Unisci audio</string>
+    <string name="tool_merge_audio_hint">Combina le registrazioni in un solo file</string>
+    <string name="tool_clean_audio">Rimuovi rumore</string>
+    <string name="tool_clean_audio_hint">Meno fruscio, volume uniforme</string>
+    <string name="tool_tags">Modifica tag</string>
+    <string name="tool_tags_hint">Titolo, artista, copertina</string>
+    <string name="tool_repair">Ripara file</string>
+    <string name="tool_repair_hint">Per video che non si aprono o non scorrono</string>
+    <string name="tool_command">Comando FFmpeg</string>
+    <string name="tool_command_hint">Esegui un tuo comando</string>
+    <string name="tool_info">Dettagli file</string>
+
+    <!-- Main button of each tool -->
+    <string name="action_extract">Salva audio</string>
+    <string name="action_cut">Taglia</string>
+    <string name="action_merge">Unisci</string>
+    <string name="action_crop">Ritaglia</string>
+    <string name="action_split">Dividi</string>
+    <string name="action_create">Crea</string>
+    <string name="action_save_pictures">Salva immagini</string>
+    <string name="action_repair">Ripara</string>
+    <string name="action_run">Esegui</string>
+
+    <!-- Picking files -->
+    <string name="recent_files">Recenti</string>
+    <string name="folders">Cartelle</string>
+    <string name="browse">Sfoglia</string>
+    <string name="browse_files">Sfoglia file</string>
+    <string name="system_picker">Scegli dalla galleria</string>
+    <string name="allow_access">Consenti accesso</string>
+    <string name="open_settings">Apri impostazioni</string>
+    <string name="access_title_video">Qui vedrai i tuoi video</string>
+    <string name="access_title_audio">Qui vedrai i tuoi file audio</string>
+    <string name="access_text">Consenti l\'accesso per vedere l\'elenco dei file sul telefono, oppure scegli singoli file senza concederlo. Non viene caricato nulla online.</string>
+    <string name="partial_access">Sono visibili solo i video che hai selezionato.</string>
+    <string name="choose_more">Scegline altri</string>
+    <string name="nothing_found">Nessun file qui</string>
+    <string name="nothing_found_text">Android nasconde alcuni tipi di file, come VOB o MTS. Usa Sfoglia per trovarli.</string>
+    <string name="no_match">Nessun risultato</string>
+    <string name="no_match_text">Prova con un nome più breve.</string>
+    <string name="add_files">Aggiungi file</string>
+    <plurals name="files"><item quantity="one">%d file</item><item quantity="many">%d di file</item><item quantity="other">%d file</item></plurals>
+    <plurals name="files_selected"><item quantity="one">%d selezionato</item><item quantity="many">%d selezionati</item><item quantity="other">%d selezionati</item></plurals>
+    <plurals name="skipping_files"><item quantity="one">%d file non è leggibile e verrà saltato.</item><item quantity="many">%d di file non sono leggibili e verranno saltati.</item><item quantity="other">%d file non sono leggibili e verranno saltati.</item></plurals>
+    <plurals name="start_many"><item quantity="one">Avvia %d file</item><item quantity="many">Avvia %d di file</item><item quantity="other">Avvia %d file</item></plurals>
+    <plurals name="more_waiting"><item quantity="one">Ancora %d in attesa</item><item quantity="many">Ancora %d in attesa</item><item quantity="other">Ancora %d in attesa</item></plurals>
+    <plurals name="delete_text"><item quantity="one">Il file verrà rimosso dal telefono. L\'operazione non può essere annullata.</item><item quantity="many">%d di file verranno rimossi dal telefono. L\'operazione non può essere annullata.</item><item quantity="other">%d file verranno rimossi dal telefono. L\'operazione non può essere annullata.</item></plurals>
+
+    <!-- Editor -->
+    <string name="reading_file">Lettura del file…</string>
+    <string name="cannot_open">Impossibile leggere il file</string>
+    <string name="cannot_open_text">Potrebbe essere danneggiato, incompleto o non essere un file video o audio.</string>
+    <string name="more_options">Altre opzioni</string>
+    <string name="percent_smaller">%d%% in meno</string>
+    <string name="percent_larger">%d%% in più</string>
+    <string name="smart_footer">Ora %s. Le dimensioni finali si sapranno durante l\'analisi.</string>
+    <string name="preview_unavailable">Android non può riprodurre questo formato, ma puoi convertirlo.</string>
+    <string name="need_audio_file">Prima aggiungi un file audio</string>
+    <string name="need_subtitle_file">Prima aggiungi i sottotitoli</string>
+    <string name="need_watermark">Prima aggiungi un testo o un\'immagine</string>
+    <string name="need_command">Il comando deve contenere {in} e {out}</string>
+    <string name="need_target">Prima scegli le dimensioni</string>
+
+    <!-- Quality -->
+    <string name="how_small">Quanto comprimere?</string>
+    <string name="rate_smart">Smart</string>
+    <string name="rate_target">Dimensioni file</string>
+    <string name="rate_quality">Qualità</string>
+    <string name="rate_bitrate">Bitrate</string>
+    <string name="smart_identical">Sembra identico</string>
+    <string name="smart_identical_hint">Nessuna differenza visibile, nemmeno da vicino</string>
+    <string name="smart_great">Ottimo aspetto</string>
+    <string name="smart_great_hint">L\'equilibrio migliore per conservare e condividere</string>
+    <string name="smart_small">Più piccolo</string>
+    <string name="smart_small_hint">Un po\' meno nitido su uno schermo grande</string>
+    <string name="smart_tiny">Il più piccolo</string>
+    <string name="smart_tiny_hint">Perdita visibile, per messaggi veloci</string>
+    <string name="test_quality">Anteprima del risultato</string>
+    <string name="testing">Prova su brevi campioni…</string>
+    <string name="test_failed">La prova non è riuscita con questo video. Puoi comunque iniziare.</string>
+    <string name="test_result">Circa %1$d%% in meno. Qualità %2$d su 100: %3$s.</string>
+    <string name="already_small">Questo video è già ben compresso. Ridurlo ancora comporterebbe una perdita di qualità visibile.</string>
+    <string name="quality_score">Qualità %1$d su 100: %2$s</string>
+    <string name="score_identical">sembra identico</string>
+    <string name="score_great">ottimo aspetto</string>
+    <string name="score_good">buon aspetto</string>
+    <string name="score_soft">un po\' meno nitido</string>
+    <string name="score_poor">perdita visibile</string>
+    <string name="smaller_file">File più piccolo</string>
+    <string name="better_picture">Immagine migliore</string>
+    <string name="better_sound">Audio migliore</string>
+    <string name="no_larger_than">Al massimo</string>
+    <string name="target_hint">Codifica due volte e controlla il risultato, così rientra nei limiti di caricamento</string>
+    <string name="share_of_original">Rispetto all\'originale</string>
+    <string name="share_each_hint">Ogni file ha il proprio limite</string>
+    <string name="video_bitrate">Bitrate video</string>
+    <string name="before">Prima</string>
+    <string name="after">Dopo</string>
+    <string name="compare">Confronta con l\'originale</string>
+    <string name="compare_desc">Prima e dopo. Trascina per confrontare.</string>
+    <string name="compare_failed">Impossibile caricare entrambe le immagini</string>
+    <string name="show_video">Mostra video</string>
+
+    <!-- Formats and codecs -->
+    <string name="save_as">Salva come</string>
+    <string name="all_formats">Tutti i formati</string>
+    <string name="keep_as_is">Lascia com\'è</string>
+    <string name="video_codec">Codec video</string>
+    <string name="audio_codec">Codec audio</string>
+    <string name="codec_copy">Copiato senza perdita di qualità</string>
+    <string name="codec_h264">Si riproduce quasi ovunque. File più grandi rispetto ai codec più recenti.</string>
+    <string name="codec_hevc">Circa un terzo più piccolo di H.264. Compatibile con la maggior parte dei dispositivi dal 2016.</string>
+    <string name="codec_av1">I file più piccoli. Richiede un telefono, un browser o una TV recente.</string>
+    <string name="codec_vp9">Adatto al web e a YouTube. Codifica lenta.</string>
+    <string name="codec_vp8">Per vecchi player web. File più grandi.</string>
+    <string name="codec_mpeg4">Per vecchi telefoni e lettori. File più grandi.</string>
+    <string name="codec_xvid">Per DivX e vecchi lettori multimediali.</string>
+    <string name="codec_mpeg2">Per lettori DVD e TV. File grandi.</string>
+    <string name="codec_mpeg1">Per lettori molto vecchi. File grandi.</string>
+    <string name="codec_h263">Per i primi cellulari. Bassa qualità.</string>
+    <string name="codec_wmv">Per vecchi lettori Windows.</string>
+    <string name="codec_flv1">Per vecchi player Flash. Bassa qualità.</string>
+    <string name="codec_prores">Per il montaggio al computer. File molto grandi.</string>
+    <string name="acodec_aac">Buona qualità, si riproduce ovunque</string>
+    <string name="acodec_mp3">Si riproduce ovunque, anche sui vecchi lettori</string>
+    <string name="acodec_opus">La qualità migliore con file piccoli. Richiede un lettore recente.</string>
+    <string name="acodec_vorbis">Formato aperto per OGG e WebM</string>
+    <string name="acodec_ac3">Audio surround per TV e ricevitori</string>
+    <string name="acodec_mp2">Per DVD e trasmissioni TV</string>
+    <string name="acodec_flac">Senza perdita, circa metà delle dimensioni di WAV</string>
+    <string name="acodec_alac">Senza perdita, per dispositivi Apple</string>
+    <string name="acodec_pcm">Non compresso. File molto grandi.</string>
+    <string name="acodec_wma">Per vecchi lettori Windows</string>
+    <string name="acodec_none">Salva il video senza audio</string>
+    <string name="no_audio">Nessun audio</string>
+    <string name="encoder">Codificatore</string>
+    <string name="encoder_auto">Automatico</string>
+    <string name="encoder_auto_hint">Usa il chip video del telefono quando possibile</string>
+    <string name="encoder_hw">Hardware</string>
+    <string name="encoder_hw_hint">Molto più veloce e consuma poca batteria</string>
+    <string name="encoder_sw">Software</string>
+    <string name="encoder_sw_hint">Più lento, ma con file più piccoli a parità di qualità</string>
+    <string name="effort">Accuratezza codifica</string>
+    <string name="effort_hint">Più è alta, più tempo serve e più il file è piccolo</string>
+    <string name="effort_ultrafast">Minima</string>
+    <string name="effort_veryfast">Bassa</string>
+    <string name="effort_fast">Normale</string>
+    <string name="effort_medium">Alta</string>
+    <string name="effort_slow">Molto alta</string>
+    <string name="effort_veryslow">Massima</string>
+    <string name="h264_profile">Profilo H.264</string>
+    <string name="h264_profile_hint">Quelli più bassi funzionano sui dispositivi più vecchi</string>
+    <string name="h264_high_hint">File più piccoli. Si riproduce quasi ovunque.</string>
+    <string name="h264_high42_hint">Per dispositivi che richiedono il livello 4.2 o inferiore</string>
+    <string name="h264_main_hint">Per TV e tablet meno recenti</string>
+    <string name="h264_baseline_hint">Per i telefoni e i lettori più vecchi. File più grandi.</string>
+    <string name="ten_bit">Colore a 10 bit</string>
+    <string name="ten_bit_hint">Sfumature più uniformi. Alcuni vecchi dispositivi non lo supportano.</string>
+    <string name="hdr_video">Video %s</string>
+    <string name="hdr_hint">Il colore standard è corretto su ogni schermo</string>
+    <string name="hdr_keep">Mantieni HDR</string>
+    <string name="hdr_sdr">Colore standard</string>
+
+    <!-- Size and picture -->
+    <string name="resolution">Risoluzione</string>
+    <string name="upscale_hint">Più grande dell\'originale, ma senza dettagli in più</string>
+    <string name="frame_rate">Frequenza fotogrammi</string>
+    <string name="custom_size">Dimensioni personalizzate</string>
+    <string name="keep_shape">Mantieni proporzioni</string>
+    <string name="shape">Rotazione e formato</string>
+    <string name="rotate_left">Ruota a sinistra</string>
+    <string name="rotate_right">Ruota a destra</string>
+    <string name="flip_h">Rifletti in orizzontale</string>
+    <string name="flip_v">Rifletti in verticale</string>
+    <string name="aspect_ratio">Proporzioni</string>
+    <string name="fill_space">Spazio vuoto</string>
+    <string name="fit_bars">Bande nere</string>
+    <string name="fit_blur">Sfondo sfocato</string>
+    <string name="fit_crop">Riempi con zoom</string>
+    <string name="fit_stretch">Allunga</string>
+    <string name="picture">Immagine</string>
+    <string name="brightness">Luminosità</string>
+    <string name="contrast">Contrasto</string>
+    <string name="saturation">Saturazione</string>
+    <string name="reduce_noise">Riduzione rumore</string>
+    <string name="reduce_noise_hint">Pulisce i video notturni sgranati e li rende anche più piccoli</string>
+    <string name="sharpen">Aumenta nitidezza</string>
+    <string name="deinterlace">Rimuovi effetto pettine</string>
+    <string name="deinterlace_hint">Per registrazioni TV e vecchie videocamere</string>
+    <string name="deinterlace_needed">Questo video è interlacciato: attiva l\'opzione</string>
+    <string name="fade_in">Dissolvenza iniziale</string>
+    <string name="fade_out">Dissolvenza finale</string>
+    <string name="crop_to">Formato ritaglio</string>
+    <string name="crop_desc">Riquadro di ritaglio. Trascina gli angoli o spostalo.</string>
+    <string name="result_size">Risultato</string>
+
+    <!-- Audio -->
+    <string name="bitrate_mode">Modalità bitrate</string>
+    <string name="bitrate_mode_hint">Variabile suona meglio a parità di dimensioni</string>
+    <string name="cbr">Costante</string>
+    <string name="vbr">Variabile</string>
+    <string name="audio_bitrate">Bitrate audio</string>
+    <string name="sample_rate">Campionamento</string>
+    <string name="channels">Canali</string>
+    <string name="mono">Mono</string>
+    <string name="stereo">Stereo</string>
+    <string name="surround51">Surround 5.1</string>
+    <string name="surround71">Surround 7.1</string>
+    <string name="volume">Volume</string>
+    <string name="volume_boost">I passaggi forti vengono limitati per evitare distorsioni</string>
+    <string name="sound">Suono</string>
+    <string name="clean_up">Pulizia</string>
+    <string name="audio_noise_hint">Rimuove fruscii, ronzii e rumori di ventole costanti</string>
+    <string name="even_loudness">Volume uniforme</string>
+    <string name="even_loudness_hint">Porta registrazioni basse e alte allo stesso volume</string>
+    <string name="trim_silence">Rimuovi silenzi</string>
+    <string name="trim_silence_hint">Taglia le pause più lunghe di mezzo secondo</string>
+    <string name="music">Musica</string>
+    <string name="music_hint">Un file audio qualsiasi o l\'audio di un altro video</string>
+    <string name="original_sound">Audio originale</string>
+    <string name="new_sound">Audio aggiunto</string>
+    <string name="loop_music">Ripeti fino alla fine</string>
+    <string name="loop_music_hint">Se la musica è più breve del video</string>
+
+    <!-- Tracks and tags -->
+    <string name="audio_track">Traccia audio</string>
+    <string name="audio_tracks">Tracce audio</string>
+    <string name="track_n">Traccia %d</string>
+    <string name="add_audio_file">Aggiungi file audio</string>
+    <string name="add_subtitle_file">Aggiungi file di sottotitoli</string>
+    <string name="one_audio_only">I file %s contengono una sola traccia audio</string>
+    <string name="no_subs_in_format">I file %s non possono contenere sottotitoli</string>
+    <string name="use_mkv">Usa MKV</string>
+    <string name="subs_need_mkv">I sottotitoli grafici richiedono un file MKV</string>
+    <string name="no_text_subs">I file %s possono contenere solo i sottotitoli grafici dei DVD</string>
+    <string name="tracks">Tracce</string>
+    <string name="all_audio">Mantieni tutte le tracce audio</string>
+    <string name="all_audio_hint">Altrimenti solo quella principale di ogni file</string>
+    <string name="all_subtitles">Mantieni tutti i sottotitoli</string>
+    <string name="all_subtitles_hint">Tutti quelli che i file %s possono contenere</string>
+    <string name="track_tags">Nome e lingua</string>
+    <string name="how_shown">Visualizzazione</string>
+    <string name="subs_track">Disattivabili</string>
+    <string name="subs_track_hint">Salvati come traccia. Il video non viene ricodificato.</string>
+    <string name="subs_burn">Sempre visibili</string>
+    <string name="subs_burn_hint">Impressi sull\'immagine, visibili in ogni lettore</string>
+    <string name="no_language">Lingua non impostata</string>
+    <string name="language_code">Codice, ad esempio it o ita</string>
+    <string name="file_details">Tag</string>
+    <string name="keep_metadata">Mantieni data, luogo e tag</string>
+    <string name="keep_metadata_hint">Così il risultato è nell\'ordine giusto nella galleria</string>
+    <string name="remove_location">Rimuovi posizione</string>
+    <string name="remove_location_hint">Elimina le coordinate GPS prima di condividere</string>
+    <string name="remove_all_tags">Rimuovi tutti i tag</string>
+    <string name="remove_all_tags_hint">Data, luogo, dispositivo e titoli</string>
+    <string name="tag_title">Titolo</string>
+    <string name="tag_artist">Artista</string>
+    <string name="tag_album">Album</string>
+    <string name="tag_album_artist">Artista dell\'album</string>
+    <string name="tag_genre">Genere</string>
+    <string name="tag_year">Anno</string>
+    <string name="tag_track">Numero traccia</string>
+    <string name="tag_composer">Compositore</string>
+    <string name="tag_comment">Commento</string>
+    <string name="tag_copyright">Copyright</string>
+    <string name="cover">Copertina</string>
+    <string name="choose_picture">Scegli immagine</string>
+
+    <!-- Output -->
+    <string name="output">Risultato</string>
+    <string name="file_name">Nome del file</string>
+    <string name="name_prefix">Nome per tutti i file</string>
+    <string name="name_auto">Nomi originali</string>
+    <string name="keep_if_larger">Tieni l\'originale se è più piccolo</string>
+    <string name="keep_if_larger_hint">Salta i video già ben compressi</string>
+
+    <!-- Cutting -->
+    <string name="start">Inizio</string>
+    <string name="end">Fine</string>
+    <string name="start_here">Inizia qui</string>
+    <string name="end_here">Termina qui</string>
+    <string name="step_back">Un passo indietro</string>
+    <string name="step_forward">Un passo avanti</string>
+    <string name="result_length">Risultato: %s</string>
+    <string name="add_part">Aggiungi parte</string>
+    <string name="remove_part">Rimuovi questa parte</string>
+    <string name="cutting">Taglio</string>
+    <string name="selected_parts">Parti selezionate</string>
+    <string name="keep_parts">Tieni</string>
+    <string name="remove_parts">Elimina</string>
+    <string name="lossless_cut">Taglio veloce senza perdita di qualità</string>
+    <string name="lossless_cut_hint">Richiede pochi secondi. I tagli possono cadere un attimo prima.</string>
+    <string name="separate_files">Salva le parti in file separati</string>
+    <string name="separate_files_hint">Altrimenti vengono unite in un solo file</string>
+    <string name="timeline_desc">Sequenza temporale. Trascina le maniglie per scegliere una parte.</string>
+    <string name="zoom_in">Aumenta zoom</string>
+    <string name="zoom_out">Riduci zoom</string>
+
+    <!-- Joining -->
+    <string name="joining">Unione</string>
+    <string name="arrange">Disposizione</string>
+    <string name="merge_sequence">Uno dopo l\'altro</string>
+    <string name="merge_side">Affiancati</string>
+    <string name="merge_stack">Sopra e sotto</string>
+    <string name="merge_grid">Griglia</string>
+    <string name="take_turns">Riproduci a turno</string>
+    <string name="take_turns_hint">Ogni clip aspetta la fine della precedente</string>
+    <string name="edit_clip">Modifica clip</string>
+    <string name="part_of">%1$s di %2$s</string>
+    <string name="muted">senza audio</string>
+    <string name="mute_clip">Disattiva l\'audio di questa clip</string>
+    <string name="use_whole_clip">Usa tutto il file</string>
+    <string name="lossless_join">Unione veloce senza perdita di qualità</string>
+    <string name="lossless_join_hint">Questi file sono compatibili: bastano pochi secondi</string>
+    <string name="lossless_join_no">Solo per file interi con stesse dimensioni e stesso codec</string>
+    <string name="crossfade">Dissolvenza incrociata</string>
+    <string name="different_shapes">Video con altre proporzioni</string>
+    <string name="drag_to_reorder">Trascina per cambiare l\'ordine</string>
+
+    <!-- Other tools -->
+    <string name="exact_speed">Velocità esatta</string>
+    <string name="keep_pitch">Voci naturali</string>
+    <string name="keep_pitch_hint">Altrimenti la tonalità cambia con la velocità</string>
+    <string name="smooth_slow">Rallentatore più fluido</string>
+    <string name="smooth_slow_hint">Aggiunge fotogrammi intermedi</string>
+    <string name="reverse">Riproduci al contrario</string>
+    <string name="reverse_hint">Richiede più tempo delle altre modifiche</string>
+    <string name="split_into">Come dividere</string>
+    <string name="length_each">Durata di ogni parte</string>
+    <string name="equal_parts">Oppure in parti uguali</string>
+    <string name="number_of_files">Numero di file</string>
+    <string name="webp_hint">WebP ha colori migliori ed è molto più piccolo. GIF funziona ovunque.</string>
+    <string name="colours">Colori</string>
+    <string name="repeat_forever">Ripeti all\'infinito</string>
+    <string name="frames_many">Più immagini</string>
+    <string name="frames_one">Una sola immagine</string>
+    <string name="frame_at">Immagine a</string>
+    <string name="frame_at_hint">Sposta la barra di avanzamento per scegliere</string>
+    <string name="one_every">Una ogni</string>
+    <string name="stabilize_hint">Una stabilizzazione più forte ingrandisce un po\' l\'immagine</string>
+    <string name="watermark">Filigrana</string>
+    <string name="opacity">Opacità</string>
+    <string name="top_left">In alto a sinistra</string>
+    <string name="top_right">In alto a destra</string>
+    <string name="centre">Al centro</string>
+    <string name="bottom_left">In basso a sinistra</string>
+    <string name="bottom_right">In basso a destra</string>
+    <string name="repair_note">Ricostruisce l\'indice e i tempi del file senza ricodificarlo. Se non basta, il video viene codificato di nuovo. Una registrazione il cui indice non è mai stato scritto non può essere recuperata.</string>
+    <string name="ffmpeg_command">Comando</string>
+    <string name="command_help">Scrivi {in} per il primo file, {in2} per il secondo e {out} con un\'estensione per il risultato, ad esempio {out}.mp4.</string>
+    <string name="examples">Esempi</string>
+    <string name="example_remux">Cambia solo il contenitore</string>
+    <string name="example_faststart">Avvio più rapido sul web</string>
+    <string name="example_av1">AV1 con Opus</string>
+    <string name="example_boomerang">Effetto boomerang</string>
+
+    <!-- Queue -->
+    <string name="preparing">Preparazione…</string>
+    <string name="phase_analysing">Ricerca delle impostazioni migliori…</string>
+    <string name="phase_finishing">Salvataggio…</string>
+    <string name="time_left">%s rimanenti</string>
+    <string name="eta_seconds">%d s</string>
+    <string name="eta_minutes">%d min</string>
+    <string name="eta_hours">%1$d h %2$d min</string>
+    <string name="state_queued">In attesa</string>
+    <string name="state_running">In corso</string>
+    <string name="state_paused">In pausa</string>
+    <string name="state_done">Completato</string>
+    <string name="state_kept">Originale mantenuto</string>
+    <string name="state_failed">Non riuscito</string>
+    <string name="state_cancelled">Annullato</string>
+    <string name="up_next">Prossimi</string>
+    <string name="finished">Completati</string>
+    <string name="move_up">Sposta su</string>
+    <string name="remove_from_list">Rimuovi dall\'elenco</string>
+    <string name="will_continue">Riprende da dove si era fermato</string>
+    <string name="queue_empty">La coda è vuota</string>
+    <string name="queue_empty_text">Qui compaiono i file che converti. Nel frattempo puoi uscire dall\'app.</string>
+    <string name="cancel_all">Annulla tutto</string>
+    <string name="cancel_all_title">Annullare tutto?</string>
+    <string name="cancel_all_text">I file completati vengono mantenuti. Gli altri non verranno convertiti.</string>
+    <string name="keep_going">Continua</string>
+    <string name="cancel_one_title">Interrompere la conversione?</string>
+    <string name="cancel_one_text">I progressi andranno persi. L\'originale resta intatto.</string>
+    <string name="clear_failed">Svuota</string>
+    <string name="battery_tip">Il telefono potrebbe interrompere le conversioni lunghe per risparmiare batteria. Per evitarlo, consenti l\'attività in background.</string>
+    <string name="battery_allow">Consenti</string>
+    <string name="kept_original_short">Già piccolo, originale mantenuto</string>
+    <string name="kept_original_text">Il risultato sarebbe di circa %1$s, mentre l\'originale è di soli %2$s. L\'originale è stato mantenuto e non è stato salvato nulla.</string>
+    <string name="compress_anyway">Comprimi comunque</string>
+    <string name="change_options">Modifica opzioni</string>
+    <string name="retry_software">Prova via software</string>
+    <string name="technical_details">Dettagli tecnici</string>
+    <string name="err_unknown">Si è verificato un errore durante la conversione.</string>
+    <string name="err_space">Spazio insufficiente. Elimina qualche file e riprova.</string>
+    <string name="err_no_video">Questo file non contiene video.</string>
+    <string name="err_no_audio">Questo file non contiene audio.</string>
+    <string name="err_unreadable">Il file non c\'è più o l\'app non può più leggerlo. Sceglilo di nuovo.</string>
+    <string name="err_corrupt">Il file è danneggiato o incompleto.</string>
+    <string name="err_unsupported">Questo file usa un codec non supportato.</string>
+    <string name="err_target">Queste dimensioni sono troppo piccole per un video così lungo. Aumentale.</string>
+    <string name="err_nothing">Non resterebbe nulla da salvare. Cambia la selezione.</string>
+    <string name="err_two_files">Per l\'unione servono almeno due file.</string>
+    <string name="err_command">Il comando non è completo.</string>
+    <string name="err_save">Impossibile salvare il risultato. Controlla la cartella nelle Impostazioni.</string>
+
+    <!-- Results -->
+    <string name="library_empty">Ancora nessun risultato</string>
+    <string name="library_empty_text">Qui trovi tutto ciò che crei.</string>
+    <string name="open_with">Apri con</string>
+    <string name="use_in_tool">Usa in un altro strumento</string>
+    <string name="delete_title">Eliminare?</string>
+    <string name="delete_original">Elimina originale</string>
+    <string name="delete_original_hint">Libera lo spazio del vecchio file</string>
+    <string name="delete_original_text">“%s” verrà eliminato dal telefono. Prima controlla il risultato, perché l\'operazione non può essere annullata.</string>
+    <string name="delete_failed">Android non ha consentito di eliminare il file</string>
+    <string name="rename_failed">Impossibile rinominare. Il nome potrebbe essere già in uso.</string>
+    <string name="saved_in">Salvato in</string>
+    <string name="took">Tempo impiegato</string>
+    <string name="fell_back">Il chip video non è riuscito a elaborare il file, quindi è stato convertito via software.</string>
+    <string name="no_app">Nessuna app può aprire questo file</string>
+
+    <!-- File details -->
+    <string name="container">Contenitore</string>
+    <string name="duration">Durata</string>
+    <string name="bitrate">Bitrate</string>
+    <string name="chapters">Capitoli</string>
+    <string name="tags">Tag</string>
+    <string name="codec">Codec</string>
+    <string name="profile">Profilo</string>
+    <string name="rotation">Rotazione</string>
+    <string name="variable">variabile</string>
+    <string name="colour_depth">Profondità colore</string>
+    <string name="colour_space">Spazio colore</string>
+    <string name="dynamic_range">Gamma dinamica</string>
+    <string name="scan">Scansione</string>
+    <string name="interlaced">Interlacciata</string>
+
+    <!-- Settings -->
+    <string name="saving">Salvataggio</string>
+    <string name="save_to">Salva in</string>
+    <string name="save_default">Movies e Music</string>
+    <string name="save_default_hint">In una cartella chiamata Codeclyra</string>
+    <string name="save_next">Accanto all\'originale</string>
+    <string name="save_next_hint">Quando Android consente di scrivere lì</string>
+    <string name="save_folder">Scegli una cartella…</string>
+    <string name="save_folder_hint">Qualsiasi cartella, anche sulla scheda SD</string>
+    <string name="name_pattern">Nome dei nuovi file</string>
+    <string name="keep_dates">Mantieni la data originale</string>
+    <string name="keep_dates_hint">I risultati restano accanto all\'originale nella galleria</string>
+    <string name="converting">Conversione</string>
+    <string name="profiles">Profili</string>
+    <string name="profile_name">Nome del profilo</string>
+    <string name="save_profile">Salva opzioni attuali</string>
+    <string name="manage_profiles">Gestisci profili</string>
+    <string name="delete_profile">Eliminare il profilo?</string>
+    <string name="no_profiles">Ancora nessun profilo</string>
+    <string name="no_profiles_text">Configura una conversione, poi tocca la stella per salvare le opzioni per la prossima volta.</string>
+    <string name="use_by_default">Usa come predefinito</string>
+    <string name="use_by_default_hint">Le nuove conversioni partono con queste opzioni</string>
+    <string name="remember_options">Ricorda le ultime opzioni</string>
+    <string name="remember_options_hint">Ogni strumento si apre come l\'hai lasciato</string>
+    <string name="keep_screen_on">Schermo acceso durante la conversione</string>
+    <string name="result_sound">Suono al termine</string>
+    <string name="background_work">Attività in background</string>
+    <string name="background_work_hint">Completa le conversioni lunghe anche a schermo spento</string>
+    <string name="allowed">Consentita</string>
+    <string name="restricted">Limitata</string>
+    <string name="appearance">Aspetto</string>
+    <string name="theme">Tema</string>
+    <string name="theme_system">Come il telefono</string>
+    <string name="theme_light">Chiaro</string>
+    <string name="theme_dark">Scuro</string>
+    <string name="dynamic_colour">Usa i colori dello sfondo</string>
+    <string name="dynamic_colour_hint">In tinta con il resto del telefono</string>
+    <string name="about">Informazioni</string>
+    <string name="share_app">Dillo a un amico</string>
+    <string name="share_app_text">Uso Codeclyra per comprimere e convertire video sul telefono. Funziona offline.</string>
+    <string name="privacy">Privacy</string>
+    <string name="version">Versione</string>
+    <string name="hw_codecs">Chip video: %s</string>
+    <string name="no_hw">Nessun codificatore hardware</string>
+    <string name="licences">Licenze open source</string>
+    <string name="show_gpl">Leggi la licenza</string>
+
+    <!-- Notifications -->
+    <string name="channel_progress">Avanzamento conversione</string>
+    <string name="channel_results">Conversioni completate</string>
+    <string name="waiting_title">Conversioni in attesa</string>
+    <string name="waiting_text">Apri l\'app per riprendere da dove si era fermata.</string>
+
+    <string-array name="help_questions">
+        <item>Come funziona la compressione Smart?</item>
+        <item>Perché è stato mantenuto l\'originale?</item>
+        <item>Quale formato devo scegliere?</item>
+        <item>Il risultato non si riproduce. Che cosa posso fare?</item>
+        <item>Come posso velocizzare le conversioni?</item>
+        <item>Posso uscire dall\'app mentre lavora?</item>
+        <item>Che cosa succede se il telefono si riavvia?</item>
+        <item>Non trovo un file nell\'elenco</item>
+        <item>Perché i tagli veloci iniziano un attimo prima?</item>
+        <item>Dove vengono salvati i risultati?</item>
+        <item>Che cosa significa “danneggiato o incompleto”?</item>
+        <item>Quali impostazioni vanno bene per una TV o un lettore DVD?</item>
+    </string-array>
+    <string-array name="help_answers">
+        <item>Codifica alcuni brevi campioni del video, li confronta con l\'originale usando un modello della vista umana e sceglie la compressione più forte che garantisce ancora la qualità impostata. I video semplici si riducono molto, mentre quelli difficili mantengono i dettagli necessari.</item>
+        <item>Alcuni video, come quelli ricevuti dalle app di messaggistica, sono già molto compressi. Codificandoli di nuovo diventerebbero più grandi o visibilmente peggiori, quindi l\'app non li tocca. Puoi disattivare questo comportamento in Altre opzioni.</item>
+        <item>MP4 con H.264 si riproduce quasi ovunque. Scegli HEVC per file più piccoli sui dispositivi più nuovi e AV1 per i file più piccoli in assoluto su quelli recenti. MKV è l\'ideale per più tracce audio e sottotitoli.</item>
+        <item>Probabilmente il lettore non supporta il codec. Converti di nuovo in MP4 con video H.264 e audio AAC, che quasi tutti i dispositivi possono riprodurre.</item>
+        <item>Usa il codificatore hardware, scegli “Lascia com\'è” quando deve cambiare solo il tipo di file, oppure abbassa la risoluzione. Per tagliare e unire, usa l\'opzione veloce.</item>
+        <item>Sì. Le conversioni continuano in background e una notifica ne mostra l\'avanzamento. Alcuni telefoni chiudono le app in background per risparmiare batteria. Per evitarlo, consenti l\'attività in background nelle Impostazioni.</item>
+        <item>I video lunghi vengono salvati in brevi segmenti durante la conversione. Quando riapri l\'app, riprende dall\'ultimo segmento completato.</item>
+        <item>Android elenca solo i tipi di file che conosce. Usa Sfoglia per raggiungere qualsiasi file, inclusi VOB, MTS, FLV e DAV.</item>
+        <item>Senza ricodifica, un video può iniziare solo da un\'immagine completa, che compare ogni pochi secondi. Disattiva il taglio veloce per iniziare dal fotogramma esatto.</item>
+        <item>In una cartella chiamata Codeclyra dentro Movies, Music o Pictures. Nelle Impostazioni puoi scegliere un\'altra cartella, anche su una scheda SD.</item>
+        <item>Probabilmente la registrazione si è interrotta prima della fine, ad esempio perché la batteria si è scaricata. L\'indice del file manca e non può essere ricostruito.</item>
+        <item>Molte TV riproducono MP4 con H.264 e AAC. I lettori DVD e le TV più vecchie richiedono MPG o VOB con video MPEG-2 e audio AC-3.</item>
+    </string-array>
+    <!-- Added later -->
+    <string name="about_size">Circa %s</string>
+    <string name="priority">Cosa conta di più?</string>
+    <string name="prio_fast">Velocità</string>
+    <string name="prio_fast_hint">Usa il chip video. Funziona sulla maggior parte dei dispositivi dal 2016.</string>
+    <string name="prio_small">File più piccolo</string>
+    <string name="prio_small_hint">Spesso la metà, ma richiede molto più tempo. Serve un lettore recente.</string>
+    <string name="prio_compatible">Funziona ovunque</string>
+    <string name="prio_compatible_hint">Per vecchi telefoni, TV e computer. File più grandi.</string>
+    <string name="saved_elsewhere">Impossibile salvare nel luogo scelto. Il file è in %s.</string>
+    <string name="update_profile">Aggiorna “%s”</string>
+    <string name="not_now">Non ora</string>
+    <string name="move_down">Sposta giù</string>
+    <string name="sort_ascending">Crescente</string>
+    <string name="sort_descending">Decrescente</string>
+    <string name="ready_setups">Preimpostazioni</string>
+    <string name="ready_setups_hint">Per chat, TV, vecchi lettori e altro</string>
+    <string name="preset_chat">App di chat</string>
+    <string name="preset_chat_hint">Fino a 16 MB, 720p</string>
+    <string name="preset_mail">Email</string>
+    <string name="preset_mail_hint">Fino a 25 MB, 720p</string>
+    <string name="preset_story">Storia o video breve</string>
+    <string name="preset_story_hint">Riempie lo schermo del telefono, 1080×1920</string>
+    <string name="preset_tv">TV e computer</string>
+    <string name="preset_tv_hint">Funziona quasi ovunque, fino a 1080p</string>
+    <string name="preset_old_tv">Vecchia TV o lettore DVD</string>
+    <string name="preset_old_tv_hint">AVI con Xvid e MP3, 480p</string>
+    <string name="preset_old_phone">Vecchio telefono</string>
+    <string name="preset_old_phone_hint">3GP, 240p</string>
+    <string name="preset_archive">Archivio</string>
+    <string name="preset_archive_hint">Il file più piccolo che sembra identico. Lento.</string>
+    <string name="preset_editing">Montaggio video</string>
+    <string name="preset_editing_hint">ProRes per computer. Molto grande.</string>
+    <string name="preset_music">Musica</string>
+    <string name="preset_music_hint">MP3, 320 kbps</string>
+    <string name="preset_voice">Registrazione vocale</string>
+    <string name="preset_voice_hint">Piccolo e chiaro, volume uniforme</string>
+    <string name="preset_lossless">Senza perdita</string>
+    <string name="preset_lossless_hint">FLAC, nessuna perdita di qualità</string>
+    <string name="delete_originals">Elimina originali</string>
+    <string name="licences_text">Codeclyra converte i file con FFmpeg, eseguito come programma separato. Questa versione di FFmpeg include x264, x265 e vid.stab, quindi è distribuita con licenza GNU General Public License, versione 2 o successiva, e puoi richiederne il codice sorgente.</string>
+    <plurals name="originals_left"><item quantity="one">%1$d originale è ancora sul telefono (%2$s).</item><item quantity="many">%1$d di originali sono ancora sul telefono (%2$s).</item><item quantity="other">%1$d originali sono ancora sul telefono (%2$s).</item></plurals>
+    <plurals name="delete_originals_text"><item quantity="one">Il video compresso resta. L’originale non può essere recuperato.</item><item quantity="many">I video compressi restano. I %d di originali non possono essere recuperati.</item><item quantity="other">I video compressi restano. I %d originali non possono essere recuperati.</item></plurals>
+
+    <!-- About and updates -->
+    <string name="about_hint">Aggiornamenti, codice sorgente e contatti</string>
+    <string name="about_text">Converte, comprime e modifica video e musica sul telefono. Gratis, open source e senza pubblicità.</string>
+    <string name="updates">Aggiornamenti</string>
+    <string name="update">Aggiorna</string>
+    <string name="update_check">Cerca aggiornamenti</string>
+    <string name="update_checking">Ricerca in corso…</string>
+    <string name="update_none">Hai la versione più recente</string>
+    <string name="update_offline">Controllo non riuscito. Sei online?</string>
+    <string name="update_auto">Cerca automaticamente</string>
+    <string name="update_auto_hint">Una volta al giorno. Non viene inviato nulla su di te o sui tuoi file.</string>
+    <string name="update_available">È disponibile la versione %s</string>
+    <string name="update_download">Scarica e installa (%s)</string>
+    <string name="update_downloading">%1$s di %2$s</string>
+    <string name="update_download_failed">Il download non è terminato. Riprova.</string>
+    <string name="update_install">Installa</string>
+    <string name="update_installing">Installazione in corso. L’app si chiude per un momento.</string>
+    <string name="update_allow">Consenti l’installazione</string>
+    <string name="update_allow_hint">Android ha bisogno del tuo permesso una volta perché Codeclyra possa installare i propri aggiornamenti.</string>
+    <string name="update_busy">L’aggiornamento attende la fine delle conversioni.</string>
+    <string name="update_install_failed">Android non è riuscito a installare l’aggiornamento. Riprova.</string>
+    <string name="update_signature">Questa versione è firmata con un’altra chiave e non può sostituire la tua. Scaricala dal sito e installala dopo aver rimosso questa.</string>
+    <string name="open_website">Apri il sito</string>
+    <string name="update_done">Aggiornato alla versione %s</string>
+    <string name="update_done_text">Tocca per aprire Codeclyra</string>
+    <string name="whats_new">Novità</string>
+    <string name="source_code">Codice sorgente</string>
+    <string name="report_problem">Segnala un problema</string>
+    <string name="report_problem_hint">O proponi qualcosa di nuovo</string>
+    <string name="developer">Sviluppatore</string>
+    <string name="this_phone">Questo telefono</string>
+    <string name="licences_own">Codeclyra è software libero con licenza GNU General Public License, versione 3. Il codice sorgente dell’app e del suo FFmpeg è su GitHub.</string>
+    <string name="privacy_text">I tuoi file non lasciano mai questo telefono. Niente pubblicità, tracciamento o account. Internet serve solo a cercare nuove versioni.</string>
+</resources>

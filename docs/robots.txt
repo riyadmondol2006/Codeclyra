@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://riyadmondol2006.github.io/Codeclyra/sitemap.xml

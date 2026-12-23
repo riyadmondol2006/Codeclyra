@@ -1,0 +1,93 @@
+# Builds FFmpeg and its codecs from source and keeps the result as a pre-release "native-<hash>".
+# The hash covers everything in native/, so the libraries are rebuilt only when something there changes.
+name: Native libraries
+
+on:
+  workflow_call:
+    outputs:
+      tag:
+        description: Release that holds the libraries
+        value: ${{ jobs.look.outputs.tag }}
+  workflow_dispatch:
+    inputs:
+      rebuild:
+        description: Build again even if the libraries exist
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  look:
+    name: Look for finished libraries
+    runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.look.outputs.tag }}
+      ready: ${{ steps.look.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: look
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HASH: ${{ hashFiles('native/**') }}
+        run: |
+          tag="native-${HASH:0:12}"
+          names=$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' 2>/dev/null || true)
+          ready=true
+          for abi in arm64-v8a armeabi-v7a x86_64; do grep -qx "$abi.tar.xz" <<< "$names" || ready=false; done
+          [ "${{ inputs.rebuild }}" = "true" ] && ready=false
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"; echo "ready=$ready" >> "$GITHUB_OUTPUT"
+          echo "$tag ready: $ready"
+
+  build:
+    name: Build ${{ matrix.abi }}
+    needs: look
+    if: needs.look.outputs.ready != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        abi: [arm64-v8a, armeabi-v7a, x86_64]
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install build tools
+        run: |
+          echo "CODECLYRA_NATIVE_WORK=$HOME/native-work" >> "$GITHUB_ENV"
+          sudo apt-get update -q
+          sudo apt-get install -yq meson ninja-build autoconf automake libtool pkg-config gperf gettext autopoint nasm
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;30.0.16248370" "cmake;4.1.2" > /dev/null
+      - name: Download the sources
+        run: for attempt in 1 2 3; do native/fetch.sh && exit 0; sleep $((attempt * 30)); done; exit 1
+      - name: Build
+        run: native/build.sh ${{ matrix.abi }}
+      - name: Show the log of a failed step
+        if: failure()
+        run: |
+          log=$(ls -t "$CODECLYRA_NATIVE_WORK/log/${{ matrix.abi }}"/*.log | head -1); echo "$log"; tail -150 "$log"
+      - name: Pack
+        run: tar -C app/src/main/jniLibs -cJf "${{ matrix.abi }}.tar.xz" "${{ matrix.abi }}"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: native-${{ matrix.abi }}
+          path: ${{ matrix.abi }}.tar.xz
+          retention-days: 3
+
+  publish:
+    name: Keep the libraries
+    needs: [look, build]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          merge-multiple: true
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.look.outputs.tag }}
+        run: |
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1 || gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
+            --title "FFmpeg libraries ${TAG#native-}" \
+            --notes "Libraries built from the sources, patches and options in \`native/\` at commit $GITHUB_SHA. The app builds use them. **To install the app, take the [latest release](https://github.com/$GITHUB_REPOSITORY/releases/latest) instead.**"
+          gh release upload "$TAG" ./*.tar.xz --repo "$GITHUB_REPOSITORY" --clobber

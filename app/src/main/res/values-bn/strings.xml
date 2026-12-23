@@ -1,0 +1,722 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation and common actions -->
+    <string name="tab_tools">টুল</string>
+    <string name="tab_queue">সারি</string>
+    <string name="tab_library">লাইব্রেরি</string>
+    <string name="back">ফিরে যান</string>
+    <string name="next">পরবর্তী</string>
+    <string name="cancel">বাতিল করুন</string>
+    <string name="save">সেভ করুন</string>
+    <string name="set">প্রয়োগ করুন</string>
+    <string name="stop">থামান</string>
+    <string name="pause">পজ করুন</string>
+    <string name="resume">আবার চালু করুন</string>
+    <string name="play">চালান</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+    <string name="remove">সরান</string>
+    <string name="change">পরিবর্তন করুন</string>
+    <string name="clear">মুছুন</string>
+    <string name="copy">কপি করুন</string>
+    <string name="copied">কপি করা হয়েছে</string>
+    <string name="share">শেয়ার করুন</string>
+    <string name="delete">মুছুন</string>
+    <string name="rename">নাম বদলান</string>
+    <string name="search">খুঁজুন</string>
+    <string name="search_hint">ফাইলের নাম</string>
+    <string name="sort">সাজান</string>
+    <string name="sort_date">তারিখ</string>
+    <string name="sort_name">নাম</string>
+    <string name="sort_size">সাইজ</string>
+    <string name="sort_duration">দৈর্ঘ্য</string>
+    <string name="change_view">গ্রিড ও তালিকার মধ্যে বদলান</string>
+    <string name="select_all">সব বেছে নিন</string>
+    <string name="clear_selection">বাছাই বাতিল করুন</string>
+    <string name="settings">সেটিংস</string>
+    <string name="help">সহায়তা</string>
+    <string name="all">সব</string>
+    <string name="off">বন্ধ</string>
+    <string name="light">হালকা</string>
+    <string name="medium">মাঝারি</string>
+    <string name="strong">জোরালো</string>
+    <string name="free">ইচ্ছামতো</string>
+    <string name="custom">কাস্টম</string>
+    <string name="original">আসল</string>
+    <string name="automatic">অটোমেটিক</string>
+    <string name="recommended">প্রস্তাবিত</string>
+    <string name="fastest">সবচেয়ে দ্রুত</string>
+    <string name="text">টেক্সট</string>
+    <string name="image">ছবি</string>
+    <string name="seconds">সেকেন্ড</string>
+    <string name="name">নাম</string>
+    <string name="file">ফাইল</string>
+    <string name="video">ভিডিও</string>
+    <string name="videos">ভিডিও</string>
+    <string name="audio">অডিও</string>
+    <string name="pictures">ছবি</string>
+    <string name="subtitles">সাবটাইটেল</string>
+    <string name="size">সাইজ</string>
+    <string name="width">প্রস্থ</string>
+    <string name="height">উচ্চতা</string>
+    <string name="speed">গতি</string>
+    <string name="quality">কোয়ালিটি</string>
+    <string name="position">অবস্থান</string>
+    <string name="strength">মাত্রা</string>
+    <string name="language">ভাষা</string>
+
+    <!-- Home -->
+    <string name="recent">সাম্প্রতিক ফলাফল</string>
+    <string name="group_video">ভিডিও এডিট</string>
+    <string name="group_audio">অডিও</string>
+    <string name="group_files">ফাইল</string>
+    <string name="choose_tool">টুল বেছে নিন</string>
+
+    <!-- Tools -->
+    <string name="tool_compress">কমপ্রেস</string>
+    <string name="tool_compress_hint">ফাইল ছোট, দেখতে একই</string>
+    <string name="tool_convert">কনভার্ট</string>
+    <string name="tool_convert_hint">MP4, MKV, MOV ও আরও অনেক</string>
+    <string name="tool_extract_audio">ভিডিও থেকে অডিও</string>
+    <string name="tool_extract_audio_hint">MP3, M4A বা অন্য ফরম্যাটে সাউন্ড সেভ করুন</string>
+    <string name="tool_trim_video">ভিডিও কাটুন</string>
+    <string name="tool_trim_video_hint">অংশ রাখুন বা বাদ দিন</string>
+    <string name="tool_merge_video">ভিডিও জুড়ুন</string>
+    <string name="tool_merge_video_hint">একটির পর একটি বা পাশাপাশি</string>
+    <string name="tool_crop">ক্রপ</string>
+    <string name="tool_crop_hint">ছবির কিনারা ছেঁটে ফেলুন</string>
+    <string name="tool_speed">গতি বদলান</string>
+    <string name="tool_speed_hint">স্লো মোশন, দ্রুত, উল্টো</string>
+    <string name="tool_split">ভাগ করুন</string>
+    <string name="tool_split_hint">স্টোরি ও স্ট্যাটাসের জন্য</string>
+    <string name="tool_gif">GIF বানান</string>
+    <string name="tool_gif_hint">অ্যানিমেটেড GIF বা WebP</string>
+    <string name="tool_frames">ছবি সেভ করুন</string>
+    <string name="tool_frames_hint">ফ্রেম থেকে ফটো বানান</string>
+    <string name="tool_stabilize">কাঁপা ভিডিও ঠিক করুন</string>
+    <string name="tool_stabilize_hint">ক্যামেরার কাঁপুনি কমান</string>
+    <string name="tool_subtitles">সাবটাইটেল</string>
+    <string name="tool_subtitles_hint">ট্র্যাক হিসেবে বা ছবির উপরে বসান</string>
+    <string name="tool_watermark">ওয়াটারমার্ক</string>
+    <string name="tool_watermark_hint">নিজের টেক্সট বা লোগো যোগ করুন</string>
+    <string name="tool_replace_audio">মিউজিক যোগ করুন</string>
+    <string name="tool_replace_audio_hint">সাউন্ড বদলান বা মেশান</string>
+    <string name="tool_convert_audio">অডিও কনভার্ট</string>
+    <string name="tool_convert_audio_hint">MP3, M4A, WAV, FLAC ও আরও অনেক</string>
+    <string name="tool_trim_audio">অডিও কাটুন</string>
+    <string name="tool_trim_audio_hint">রিংটোন বানান বা অংশ বাদ দিন</string>
+    <string name="tool_merge_audio">অডিও জুড়ুন</string>
+    <string name="tool_merge_audio_hint">একাধিক রেকর্ডিং এক ফাইলে আনুন</string>
+    <string name="tool_clean_audio">নয়েজ কমান</string>
+    <string name="tool_clean_audio_hint">হিস শব্দ কম, সমান ভলিউম</string>
+    <string name="tool_tags">ট্যাগ এডিট করুন</string>
+    <string name="tool_tags_hint">শিরোনাম, শিল্পী, কভারের ছবি</string>
+    <string name="tool_repair">ফাইল মেরামত</string>
+    <string name="tool_repair_hint">যে ভিডিও চলে না বা আগে-পিছে করা যায় না, তা ঠিক করুন</string>
+    <string name="tool_command">FFmpeg কমান্ড</string>
+    <string name="tool_command_hint">নিজের কমান্ড চালান</string>
+    <string name="tool_info">ফাইলের বিবরণ</string>
+
+    <!-- Main button of each tool -->
+    <string name="action_extract">অডিও সেভ করুন</string>
+    <string name="action_cut">কাটুন</string>
+    <string name="action_merge">জুড়ুন</string>
+    <string name="action_crop">ক্রপ করুন</string>
+    <string name="action_split">ভাগ করুন</string>
+    <string name="action_create">তৈরি করুন</string>
+    <string name="action_save_pictures">ছবি সেভ করুন</string>
+    <string name="action_repair">মেরামত করুন</string>
+    <string name="action_run">চালান</string>
+
+    <!-- Picking files -->
+    <string name="recent_files">সাম্প্রতিক</string>
+    <string name="folders">ফোল্ডার</string>
+    <string name="browse">ব্রাউজ করুন</string>
+    <string name="browse_files">ফাইল ব্রাউজ করুন</string>
+    <string name="system_picker">গ্যালারি থেকে নিন</string>
+    <string name="allow_access">অ্যাক্সেস দিন</string>
+    <string name="open_settings">সেটিংস খুলুন</string>
+    <string name="access_title_video">আপনার ভিডিও এখানে দেখুন</string>
+    <string name="access_title_audio">আপনার অডিও এখানে দেখুন</string>
+    <string name="access_text">এই ফোনের ফাইলের তালিকা দেখতে অ্যাক্সেস দিন, অথবা অ্যাক্সেস না দিয়ে আলাদা করে ফাইল বেছে নিন। কিছুই আপলোড করা হয় না।</string>
+    <string name="partial_access">শুধু আপনার বেছে নেওয়া ভিডিও দেখানো হচ্ছে।</string>
+    <string name="choose_more">আরও বেছে নিন</string>
+    <string name="nothing_found">এখানে কোনো ফাইল নেই</string>
+    <string name="nothing_found_text">VOB বা MTS-এর মতো কিছু ফাইল Android লুকিয়ে রাখে। সেগুলি পেতে ব্রাউজ করুন।</string>
+    <string name="no_match">কিছু পাওয়া যায়নি</string>
+    <string name="no_match_text">আরও ছোট নাম দিয়ে খুঁজুন।</string>
+    <string name="add_files">ফাইল যোগ করুন</string>
+    <plurals name="files">
+        <item quantity="one">%dটি ফাইল</item>
+        <item quantity="other">%dটি ফাইল</item>
+    </plurals>
+    <plurals name="files_selected">
+        <item quantity="one">%dটি বাছা হয়েছে</item>
+        <item quantity="other">%dটি বাছা হয়েছে</item>
+    </plurals>
+    <plurals name="skipping_files">
+        <item quantity="one">%dটি ফাইল পড়া যাচ্ছে না, তাই বাদ দেওয়া হবে।</item>
+        <item quantity="other">%dটি ফাইল পড়া যাচ্ছে না, তাই বাদ দেওয়া হবে।</item>
+    </plurals>
+    <plurals name="start_many">
+        <item quantity="one">%dটি ফাইল শুরু করুন</item>
+        <item quantity="other">%dটি ফাইল শুরু করুন</item>
+    </plurals>
+    <plurals name="more_waiting">
+        <item quantity="one">আরও %dটি অপেক্ষায়</item>
+        <item quantity="other">আরও %dটি অপেক্ষায়</item>
+    </plurals>
+    <plurals name="delete_text">
+        <item quantity="one">আপনার ফোন থেকে %dটি ফাইল মুছে যাবে। এটি আর ফেরানো যাবে না।</item>
+        <item quantity="other">আপনার ফোন থেকে %dটি ফাইল মুছে যাবে। এগুলি আর ফেরানো যাবে না।</item>
+    </plurals>
+
+    <!-- Editor -->
+    <string name="reading_file">ফাইল পড়া হচ্ছে…</string>
+    <string name="cannot_open">এই ফাইল পড়া যাচ্ছে না</string>
+    <string name="cannot_open_text">ফাইলটি নষ্ট বা অসম্পূর্ণ হতে পারে, অথবা এটি ভিডিও বা অডিও ফাইল নয়।</string>
+    <string name="more_options">আরও বিকল্প</string>
+    <string name="percent_smaller">%d%% ছোট</string>
+    <string name="percent_larger">%d%% বড়</string>
+    <string name="smart_footer">এখন %s। চূড়ান্ত সাইজ বিশ্লেষণের সময় ঠিক হবে।</string>
+    <string name="preview_unavailable">Android এই ফরম্যাট চালাতে পারে না। তবে কনভার্ট করা যাবে।</string>
+    <string name="need_audio_file">আগে একটি অডিও ফাইল যোগ করুন</string>
+    <string name="need_subtitle_file">আগে সাবটাইটেল যোগ করুন</string>
+    <string name="need_watermark">আগে টেক্সট বা ছবি যোগ করুন</string>
+    <string name="need_command">কমান্ডে {in} ও {out} থাকতে হবে</string>
+    <string name="need_target">আগে একটি সাইজ বেছে নিন</string>
+
+    <!-- Quality -->
+    <string name="how_small">কতটা ছোট?</string>
+    <string name="rate_smart">স্মার্ট</string>
+    <string name="rate_target">ফাইলের সাইজ</string>
+    <string name="rate_quality">কোয়ালিটি</string>
+    <string name="rate_bitrate">বিটরেট</string>
+    <string name="smart_identical">দেখতে হুবহু এক</string>
+    <string name="smart_identical_hint">কাছ থেকে দেখলেও পার্থক্য চোখে পড়বে না</string>
+    <string name="smart_great">দেখতে দারুণ</string>
+    <string name="smart_great_hint">রাখা ও শেয়ার করার জন্য সবচেয়ে উপযুক্ত</string>
+    <string name="smart_small">আরও ছোট</string>
+    <string name="smart_small_hint">বড় স্ক্রিনে সামান্য ঝাপসা</string>
+    <string name="smart_tiny">সবচেয়ে ছোট</string>
+    <string name="smart_tiny_hint">মান কমা চোখে পড়ে, চটজলদি মেসেজের জন্য</string>
+    <string name="test_quality">ফলাফলের প্রিভিউ দেখুন</string>
+    <string name="testing">ছোট নমুনা পরীক্ষা করা হচ্ছে…</string>
+    <string name="test_failed">এই ভিডিওতে পরীক্ষা কাজ করেনি। তবু শুরু করতে পারেন।</string>
+    <string name="test_result">প্রায় %1$d%% ছোট। কোয়ালিটি ১০০-এর মধ্যে %2$d: %3$s।</string>
+    <string name="already_small">এই ভিডিও আগে থেকেই ভালোভাবে কমপ্রেস করা। আরও ছোট করলে কোয়ালিটি চোখে পড়ার মতো কমবে।</string>
+    <string name="quality_score">কোয়ালিটি ১০০-এর মধ্যে %1$d: %2$s</string>
+    <string name="score_identical">দেখতে হুবহু এক</string>
+    <string name="score_great">দেখতে দারুণ</string>
+    <string name="score_good">দেখতে ভালো</string>
+    <string name="score_soft">সামান্য ঝাপসা</string>
+    <string name="score_poor">মান স্পষ্টভাবে কম</string>
+    <string name="smaller_file">ছোট ফাইল</string>
+    <string name="better_picture">আরও ভালো ছবি</string>
+    <string name="better_sound">আরও ভালো সাউন্ড</string>
+    <string name="no_larger_than">সর্বোচ্চ সাইজ</string>
+    <string name="target_hint">দুবার এনকোড করে ফলাফল যাচাই করে, যাতে আপলোডের সীমার মধ্যে থাকে</string>
+    <string name="share_of_original">আসলের তুলনায়</string>
+    <string name="share_each_hint">প্রতিটি ফাইলের আলাদা সীমা</string>
+    <string name="video_bitrate">ভিডিও বিটরেট</string>
+    <string name="before">আগে</string>
+    <string name="after">পরে</string>
+    <string name="compare">আসলের সাথে তুলনা করুন</string>
+    <string name="compare_desc">আগে ও পরে। তুলনা করতে টেনে আনুন।</string>
+    <string name="compare_failed">দুটি ছবি লোড করা যায়নি</string>
+    <string name="show_video">ভিডিও দেখান</string>
+
+    <!-- Formats and codecs -->
+    <string name="save_as">সেভের ফরম্যাট</string>
+    <string name="all_formats">সব ফরম্যাট</string>
+    <string name="keep_as_is">যেমন আছে তেমন রাখুন</string>
+    <string name="video_codec">ভিডিও কোডেক</string>
+    <string name="audio_codec">অডিও কোডেক</string>
+    <string name="codec_copy">কোয়ালিটি একটুও না কমিয়ে কপি করা হয়</string>
+    <string name="codec_h264">প্রায় সব কিছুতে চলে। নতুন কোডেকের চেয়ে ফাইল বড়।</string>
+    <string name="codec_hevc">H.264-এর চেয়ে প্রায় এক-তৃতীয়াংশ ছোট। ২০১৬ সালের পরের বেশিরভাগ ডিভাইসে চলে।</string>
+    <string name="codec_av1">সবচেয়ে ছোট ফাইল। নতুন ফোন, ব্রাউজার বা টিভি দরকার।</string>
+    <string name="codec_vp9">ওয়েব ও YouTube-এর জন্য ভালো। এনকোড হতে সময় লাগে।</string>
+    <string name="codec_vp8">পুরনো ওয়েব প্লেয়ারের জন্য। ফাইল বড়।</string>
+    <string name="codec_mpeg4">পুরনো ফোন ও প্লেয়ারের জন্য। ফাইল বড়।</string>
+    <string name="codec_xvid">DivX ও পুরনো মিডিয়া প্লেয়ারের জন্য।</string>
+    <string name="codec_mpeg2">DVD প্লেয়ার ও টিভির জন্য। বড় ফাইল।</string>
+    <string name="codec_mpeg1">খুব পুরনো প্লেয়ারের জন্য। বড় ফাইল।</string>
+    <string name="codec_h263">প্রথম দিকের মোবাইল ফোনের জন্য। কোয়ালিটি কম।</string>
+    <string name="codec_wmv">পুরনো Windows প্লেয়ারের জন্য।</string>
+    <string name="codec_flv1">পুরনো Flash প্লেয়ারের জন্য। কোয়ালিটি কম।</string>
+    <string name="codec_prores">কম্পিউটারে এডিট করার জন্য। খুব বড় ফাইল।</string>
+    <string name="acodec_aac">কোয়ালিটি ভালো, সবখানে চলে</string>
+    <string name="acodec_mp3">পুরনো প্লেয়ার সহ সব কিছুতে চলে</string>
+    <string name="acodec_opus">ছোট সাইজে সেরা কোয়ালিটি। নতুন প্লেয়ার দরকার।</string>
+    <string name="acodec_vorbis">OGG ও WebM-এর জন্য ওপেন ফরম্যাট</string>
+    <string name="acodec_ac3">টিভি ও রিসিভারের জন্য সারাউন্ড সাউন্ড</string>
+    <string name="acodec_mp2">DVD ও সম্প্রচারের জন্য</string>
+    <string name="acodec_flac">লসলেস, সাইজ WAV-এর প্রায় অর্ধেক</string>
+    <string name="acodec_alac">Apple ডিভাইসের জন্য লসলেস</string>
+    <string name="acodec_pcm">কমপ্রেস করা নয়। খুব বড় ফাইল।</string>
+    <string name="acodec_wma">পুরনো Windows প্লেয়ারের জন্য</string>
+    <string name="acodec_none">সাউন্ড ছাড়া ভিডিও সেভ করে</string>
+    <string name="no_audio">অডিও ছাড়া</string>
+    <string name="encoder">এনকোডার</string>
+    <string name="encoder_auto">অটোমেটিক</string>
+    <string name="encoder_auto_hint">সম্ভব হলে ফোনের ভিডিও চিপ ব্যবহার করে</string>
+    <string name="encoder_hw">হার্ডওয়্যার</string>
+    <string name="encoder_hw_hint">বহুগুণ দ্রুত, ব্যাটারিও কম খরচ হয়</string>
+    <string name="encoder_sw">সফ্টওয়্যার</string>
+    <string name="encoder_sw_hint">ধীর, তবে একই কোয়ালিটিতে ফাইল ছোট হয়</string>
+    <string name="effort">এনকোডিংয়ের মাত্রা</string>
+    <string name="effort_hint">মাত্রা বাড়ালে সময় বেশি লাগে, ফাইল ছোট হয়</string>
+    <string name="effort_ultrafast">ন্যূনতম</string>
+    <string name="effort_veryfast">কম</string>
+    <string name="effort_fast">সাধারণ</string>
+    <string name="effort_medium">বেশি</string>
+    <string name="effort_slow">খুব বেশি</string>
+    <string name="effort_veryslow">সর্বোচ্চ</string>
+    <string name="h264_profile">H.264 প্রোফাইল</string>
+    <string name="h264_profile_hint">নিচের প্রোফাইল পুরনো ডিভাইসে চলে</string>
+    <string name="h264_high_hint">সবচেয়ে ছোট ফাইল। প্রায় সব কিছুতে চলে।</string>
+    <string name="h264_high42_hint">যেসব ডিভাইস লেভেল 4.2 বা তার কম চায়</string>
+    <string name="h264_main_hint">পুরনো টিভি ও ট্যাবলেটের জন্য</string>
+    <string name="h264_baseline_hint">সবচেয়ে পুরনো ফোন ও প্লেয়ারের জন্য। সবচেয়ে বড় ফাইল।</string>
+    <string name="ten_bit">১০-বিট রঙ</string>
+    <string name="ten_bit_hint">রঙের ধাপ আরও মসৃণ। কিছু পুরনো ডিভাইসে চলে না।</string>
+    <string name="hdr_video">%s ভিডিও</string>
+    <string name="hdr_hint">স্ট্যান্ডার্ড রঙ সব স্ক্রিনে ঠিকঠাক দেখায়</string>
+    <string name="hdr_keep">HDR রাখুন</string>
+    <string name="hdr_sdr">স্ট্যান্ডার্ড রঙ</string>
+
+    <!-- Size and picture -->
+    <string name="resolution">রেজোলিউশন</string>
+    <string name="upscale_hint">আসলের চেয়ে বড়, তাই বাড়তি ডিটেল আসবে না</string>
+    <string name="frame_rate">ফ্রেম রেট</string>
+    <string name="custom_size">কাস্টম সাইজ</string>
+    <string name="keep_shape">অনুপাত ঠিক রাখুন</string>
+    <string name="shape">ঘোরানো ও অনুপাত</string>
+    <string name="rotate_left">বাঁদিকে ঘোরান</string>
+    <string name="rotate_right">ডানদিকে ঘোরান</string>
+    <string name="flip_h">ডানে-বাঁয়ে উল্টান</string>
+    <string name="flip_v">উপরে-নিচে উল্টান</string>
+    <string name="aspect_ratio">ছবির অনুপাত</string>
+    <string name="fill_space">খালি জায়গা</string>
+    <string name="fit_bars">কালো বার</string>
+    <string name="fit_blur">ঝাপসা ব্যাকগ্রাউন্ড</string>
+    <string name="fit_crop">জুম করে ভরাট</string>
+    <string name="fit_stretch">টেনে বড় করা</string>
+    <string name="picture">ছবি</string>
+    <string name="brightness">উজ্জ্বলতা</string>
+    <string name="contrast">কনট্রাস্ট</string>
+    <string name="saturation">রঙের গাঢ়তা</string>
+    <string name="reduce_noise">নয়েজ কমান</string>
+    <string name="reduce_noise_hint">রাতের দানাদার ভিডিও পরিষ্কার করে, ফলে ফাইলও ছোট হয়</string>
+    <string name="sharpen">শার্প করুন</string>
+    <string name="deinterlace">চিরুনির মতো দাগ সরান</string>
+    <string name="deinterlace_hint">টিভি রেকর্ডিং ও পুরনো ক্যামকর্ডারের জন্য</string>
+    <string name="deinterlace_needed">এই ভিডিও ইন্টারলেসড, তাই এটি চালু করুন</string>
+    <string name="fade_in">ফেড ইন</string>
+    <string name="fade_out">ফেড আউট</string>
+    <string name="crop_to">ক্রপের অনুপাত</string>
+    <string name="crop_desc">ক্রপ ফ্রেম। কোণ ধরে টানুন বা ফ্রেমটি সরান।</string>
+    <string name="result_size">ফলাফল</string>
+
+    <!-- Audio -->
+    <string name="bitrate_mode">বিটরেট মোড</string>
+    <string name="bitrate_mode_hint">ভেরিয়েবল একই সাইজে আরও ভালো সাউন্ড দেয়</string>
+    <string name="cbr">কনস্ট্যান্ট</string>
+    <string name="vbr">ভেরিয়েবল</string>
+    <string name="audio_bitrate">অডিও বিটরেট</string>
+    <string name="sample_rate">স্যাম্পল রেট</string>
+    <string name="channels">চ্যানেল</string>
+    <string name="mono">মোনো</string>
+    <string name="stereo">স্টেরিও</string>
+    <string name="surround51">5.1 সারাউন্ড</string>
+    <string name="surround71">7.1 সারাউন্ড</string>
+    <string name="volume">ভলিউম</string>
+    <string name="volume_boost">জোরালো অংশ সীমিত রাখা হয়, যাতে সাউন্ড ফেটে না যায়</string>
+    <string name="sound">সাউন্ড</string>
+    <string name="clean_up">পরিষ্কার করুন</string>
+    <string name="audio_noise_hint">একটানা হিস, গুঞ্জন ও ফ্যানের শব্দ সরায়</string>
+    <string name="even_loudness">ভলিউম সমান করুন</string>
+    <string name="even_loudness_hint">আস্তে ও জোরে রেকর্ড করা অডিও সমান জোরে শোনাবে</string>
+    <string name="trim_silence">নীরবতা বাদ দিন</string>
+    <string name="trim_silence_hint">আধ সেকেন্ডের বেশি বিরতি কেটে দেয়</string>
+    <string name="music">মিউজিক</string>
+    <string name="music_hint">যেকোনো অডিও ফাইল বা অন্য ভিডিওর সাউন্ড</string>
+    <string name="original_sound">আসল সাউন্ড</string>
+    <string name="new_sound">যোগ করা সাউন্ড</string>
+    <string name="loop_music">শেষ পর্যন্ত বারবার চালান</string>
+    <string name="loop_music_hint">মিউজিক ভিডিওর চেয়ে ছোট হলে</string>
+
+    <!-- Tracks and tags -->
+    <string name="audio_track">অডিও ট্র্যাক</string>
+    <string name="audio_tracks">অডিও ট্র্যাক</string>
+    <string name="track_n">ট্র্যাক %d</string>
+    <string name="add_audio_file">অডিও ফাইল যোগ করুন</string>
+    <string name="add_subtitle_file">সাবটাইটেল ফাইল যোগ করুন</string>
+    <string name="one_audio_only">%s ফাইলে শুধু একটি অডিও ট্র্যাক থাকে</string>
+    <string name="no_subs_in_format">%s ফাইলে সাবটাইটেল রাখা যায় না</string>
+    <string name="use_mkv">বদলে MKV নিন</string>
+    <string name="subs_need_mkv">ছবি-ভিত্তিক সাবটাইটেলের জন্য MKV ফাইল দরকার</string>
+    <string name="no_text_subs">%s ফাইলে শুধু DVD-র ছবি-ভিত্তিক সাবটাইটেল রাখা যায়</string>
+    <string name="tracks">ট্র্যাক</string>
+    <string name="all_audio">সব অডিও ট্র্যাক রাখুন</string>
+    <string name="all_audio_hint">না হলে প্রতিটি ফাইলের শুধু প্রধানটি থাকে</string>
+    <string name="all_subtitles">সব সাবটাইটেল রাখুন</string>
+    <string name="all_subtitles_hint">%s ফাইলে যেগুলো রাখা যায়</string>
+    <string name="track_tags">নাম ও ভাষা</string>
+    <string name="how_shown">যেভাবে দেখানো হবে</string>
+    <string name="subs_track">বন্ধ করা যায়</string>
+    <string name="subs_track_hint">ট্র্যাক হিসেবে সেভ হয়। ভিডিও আবার এনকোড হয় না।</string>
+    <string name="subs_burn">সবসময় দেখা যায়</string>
+    <string name="subs_burn_hint">ছবির উপরেই বসানো থাকে, তাই সব প্লেয়ারে দেখা যায়</string>
+    <string name="no_language">ভাষা সেট করা নেই</string>
+    <string name="language_code">কোড, যেমন bn বা ben</string>
+    <string name="file_details">ট্যাগ</string>
+    <string name="keep_metadata">তারিখ, স্থান ও ট্যাগ রাখুন</string>
+    <string name="keep_metadata_hint">যাতে গ্যালারিতে ফলাফল ঠিক জায়গায় থাকে</string>
+    <string name="remove_location">লোকেশন সরান</string>
+    <string name="remove_location_hint">শেয়ার করার আগে GPS অবস্থান মুছে দেয়</string>
+    <string name="remove_all_tags">সব ট্যাগ সরান</string>
+    <string name="remove_all_tags_hint">তারিখ, স্থান, ডিভাইস ও শিরোনাম</string>
+    <string name="tag_title">শিরোনাম</string>
+    <string name="tag_artist">শিল্পী</string>
+    <string name="tag_album">অ্যালবাম</string>
+    <string name="tag_album_artist">অ্যালবামের শিল্পী</string>
+    <string name="tag_genre">ঘরানা</string>
+    <string name="tag_year">বছর</string>
+    <string name="tag_track">ট্র্যাক নম্বর</string>
+    <string name="tag_composer">সুরকার</string>
+    <string name="tag_comment">মন্তব্য</string>
+    <string name="tag_copyright">কপিরাইট</string>
+    <string name="cover">কভারের ছবি</string>
+    <string name="choose_picture">ছবি বেছে নিন</string>
+
+    <!-- Output -->
+    <string name="output">আউটপুট</string>
+    <string name="file_name">ফাইলের নাম</string>
+    <string name="name_prefix">সব ফাইলের নাম</string>
+    <string name="name_auto">আসল নাম</string>
+    <string name="keep_if_larger">আসলটি ছোট হলে সেটিই রাখুন</string>
+    <string name="keep_if_larger_hint">আগে থেকে ভালোভাবে কমপ্রেস করা ভিডিও বাদ দেয়</string>
+
+    <!-- Cutting -->
+    <string name="start">শুরু</string>
+    <string name="end">শেষ</string>
+    <string name="start_here">এখানে শুরু</string>
+    <string name="end_here">এখানে শেষ</string>
+    <string name="step_back">এক ধাপ পিছনে</string>
+    <string name="step_forward">এক ধাপ সামনে</string>
+    <string name="result_length">ফলাফল: %s</string>
+    <string name="add_part">অংশ যোগ করুন</string>
+    <string name="remove_part">এই অংশ সরান</string>
+    <string name="cutting">কাটা</string>
+    <string name="selected_parts">বেছে নেওয়া অংশ</string>
+    <string name="keep_parts">রাখুন</string>
+    <string name="remove_parts">কেটে বাদ দিন</string>
+    <string name="lossless_cut">কোয়ালিটি না কমিয়ে দ্রুত কাটুন</string>
+    <string name="lossless_cut_hint">কয়েক সেকেন্ডে শেষ হয়। কাটা একটু আগে থেকে শুরু হতে পারে।</string>
+    <string name="separate_files">অংশগুলি আলাদা ফাইলে সেভ করুন</string>
+    <string name="separate_files_hint">না হলে সব জুড়ে একটি ফাইল হবে</string>
+    <string name="timeline_desc">টাইমলাইন। অংশ বেছে নিতে হ্যান্ডেল টানুন।</string>
+    <string name="zoom_in">জুম ইন</string>
+    <string name="zoom_out">জুম আউট</string>
+
+    <!-- Joining -->
+    <string name="joining">জোড়া</string>
+    <string name="arrange">বিন্যাস</string>
+    <string name="merge_sequence">একটির পর একটি</string>
+    <string name="merge_side">পাশাপাশি</string>
+    <string name="merge_stack">উপরে-নিচে</string>
+    <string name="merge_grid">গ্রিড</string>
+    <string name="take_turns">পালা করে চালান</string>
+    <string name="take_turns_hint">প্রতিটি ক্লিপ আগেরটি শেষ হওয়ার অপেক্ষা করে</string>
+    <string name="edit_clip">ক্লিপ এডিট করুন</string>
+    <string name="part_of">%2$s-এর মধ্যে %1$s</string>
+    <string name="muted">শব্দ ছাড়া</string>
+    <string name="mute_clip">এই ক্লিপের শব্দ বন্ধ করুন</string>
+    <string name="use_whole_clip">পুরো ফাইল ব্যবহার করুন</string>
+    <string name="lossless_join">কোয়ালিটি না কমিয়ে দ্রুত জুড়ুন</string>
+    <string name="lossless_join_hint">ফাইলগুলি একই ধরনের, তাই কয়েক সেকেন্ডেই জোড়া যাবে</string>
+    <string name="lossless_join_no">শুধু একই সাইজ ও কোডেকের পুরো ফাইলের জন্য</string>
+    <string name="crossfade">ক্রসফেড</string>
+    <string name="different_shapes">অন্য অনুপাতের ভিডিও</string>
+    <string name="drag_to_reorder">ক্রম বদলাতে টানুন</string>
+
+    <!-- Other tools -->
+    <string name="exact_speed">নির্দিষ্ট গতি</string>
+    <string name="keep_pitch">গলার স্বর স্বাভাবিক রাখুন</string>
+    <string name="keep_pitch_hint">না হলে গতির সাথে স্বর সরু বা মোটা হবে</string>
+    <string name="smooth_slow">আরও মসৃণ স্লো মোশন</string>
+    <string name="smooth_slow_hint">মাঝে বাড়তি ফ্রেম মিশিয়ে দেয়</string>
+    <string name="reverse">উল্টো চালান</string>
+    <string name="reverse_hint">অন্য পরিবর্তনের চেয়ে বেশি সময় লাগে</string>
+    <string name="split_into">যেভাবে ভাগ হবে</string>
+    <string name="length_each">প্রতি অংশের দৈর্ঘ্য</string>
+    <string name="equal_parts">অথবা সমান অংশে</string>
+    <string name="number_of_files">ফাইলের সংখ্যা</string>
+    <string name="webp_hint">WebP-তে রঙ ভালো, ফাইলও অনেক ছোট। GIF সবখানে চলে।</string>
+    <string name="colours">রঙ</string>
+    <string name="repeat_forever">অবিরাম চালান</string>
+    <string name="frames_many">অনেক ছবি</string>
+    <string name="frames_one">একটি ছবি</string>
+    <string name="frame_at">ছবির সময়</string>
+    <string name="frame_at_hint">বেছে নিতে অবস্থানের বার সরান</string>
+    <string name="one_every">কতক্ষণ পর পর একটি</string>
+    <string name="stabilize_hint">মাত্রা বেশি হলে ছবি একটু বেশি জুম হয়</string>
+    <string name="watermark">ওয়াটারমার্ক</string>
+    <string name="opacity">অস্বচ্ছতা</string>
+    <string name="top_left">উপরে বাঁয়ে</string>
+    <string name="top_right">উপরে ডানে</string>
+    <string name="centre">মাঝে</string>
+    <string name="bottom_left">নিচে বাঁয়ে</string>
+    <string name="bottom_right">নিচে ডানে</string>
+    <string name="repair_note">আবার এনকোড না করেই ফাইলের ইনডেক্স ও সময়ক্রম নতুন করে তৈরি করে। তাতে কাজ না হলে ভিডিও আবার এনকোড করা হয়। যে রেকর্ডিংয়ের ইনডেক্স কখনও লেখাই হয়নি, তা ফেরানো যায় না।</string>
+    <string name="ffmpeg_command">কমান্ড</string>
+    <string name="command_help">প্রথম ফাইলের জন্য {in}, দ্বিতীয়টির জন্য {in2} এবং ফলাফলের জন্য এক্সটেনশন সহ {out} লিখুন, যেমন {out}.mp4।</string>
+    <string name="examples">উদাহরণ</string>
+    <string name="example_remux">শুধু কন্টেইনার বদলান</string>
+    <string name="example_faststart">ওয়েবে আরও দ্রুত চালু হবে</string>
+    <string name="example_av1">Opus সহ AV1</string>
+    <string name="example_boomerang">বুমেরাং লুপ</string>
+
+    <!-- Queue -->
+    <string name="preparing">প্রস্তুত করা হচ্ছে…</string>
+    <string name="phase_analysing">সেরা সেটিংস খোঁজা হচ্ছে…</string>
+    <string name="phase_finishing">সেভ করা হচ্ছে…</string>
+    <string name="time_left">%s বাকি</string>
+    <string name="eta_seconds">%d সেকেন্ড</string>
+    <string name="eta_minutes">%d মিনিট</string>
+    <string name="eta_hours">%1$d ঘণ্টা %2$d মিনিট</string>
+    <string name="state_queued">অপেক্ষায়</string>
+    <string name="state_running">চলছে</string>
+    <string name="state_paused">পজ করা আছে</string>
+    <string name="state_done">হয়ে গেছে</string>
+    <string name="state_kept">আসলটি রাখা হয়েছে</string>
+    <string name="state_failed">ব্যর্থ হয়েছে</string>
+    <string name="state_cancelled">বাতিল হয়েছে</string>
+    <string name="up_next">এরপর</string>
+    <string name="finished">শেষ হয়েছে</string>
+    <string name="move_up">উপরে তুলুন</string>
+    <string name="remove_from_list">তালিকা থেকে সরান</string>
+    <string name="will_continue">যেখানে থেমেছিল সেখান থেকে চলবে</string>
+    <string name="queue_empty">সারিতে কিছু নেই</string>
+    <string name="queue_empty_text">যে ফাইল কনভার্ট করবেন তা এখানে দেখা যাবে। কাজ চলার সময় অ্যাপ ছেড়ে যেতে পারেন।</string>
+    <string name="cancel_all">সব বাতিল করুন</string>
+    <string name="cancel_all_title">সব বাতিল করবেন?</string>
+    <string name="cancel_all_text">শেষ হওয়া ফাইল থেকে যাবে। বাকিগুলি কনভার্ট হবে না।</string>
+    <string name="keep_going">কনভার্ট চলুক</string>
+    <string name="cancel_one_title">এই কনভার্ট থামাবেন?</string>
+    <string name="cancel_one_text">এ পর্যন্ত হওয়া কাজ হারিয়ে যাবে। আসল ফাইলে কোনো পরিবর্তন হবে না।</string>
+    <string name="clear_failed">সরান</string>
+    <string name="battery_tip">ব্যাটারি বাঁচাতে ফোন লম্বা কনভার্ট থামিয়ে দিতে পারে। তা এড়াতে ব্যাকগ্রাউন্ডে কাজের অনুমতি দিন।</string>
+    <string name="battery_allow">অনুমতি দিন</string>
+    <string name="kept_original_short">আগেই ছোট, আসলটি রাখা হয়েছে</string>
+    <string name="kept_original_text">ফলাফল প্রায় %1$s হতো, অথচ আসলটি মাত্র %2$s। আসলটি রাখা হয়েছে, নতুন কিছু সেভ করা হয়নি।</string>
+    <string name="compress_anyway">তবু কমপ্রেস করুন</string>
+    <string name="change_options">বিকল্প বদলান</string>
+    <string name="retry_software">সফ্টওয়্যারে চেষ্টা করুন</string>
+    <string name="technical_details">প্রযুক্তিগত বিবরণ</string>
+    <string name="err_unknown">কনভার্ট করার সময় সমস্যা হয়েছে।</string>
+    <string name="err_space">যথেষ্ট খালি জায়গা নেই। কিছু ফাইল মুছে আবার চেষ্টা করুন।</string>
+    <string name="err_no_video">এই ফাইলে কোনো ভিডিও নেই।</string>
+    <string name="err_no_audio">এই ফাইলে কোনো অডিও নেই।</string>
+    <string name="err_unreadable">ফাইলটি আর নেই, অথবা অ্যাপের আর এটি পড়ার অনুমতি নেই। আবার বেছে নিন।</string>
+    <string name="err_corrupt">ফাইলটি নষ্ট বা অসম্পূর্ণ।</string>
+    <string name="err_unsupported">এই ফাইলের কোডেক এখানে কাজ করে না।</string>
+    <string name="err_target">এত লম্বা ভিডিওর জন্য এই সাইজ খুব ছোট। আরও বড় সাইজ বেছে নিন।</string>
+    <string name="err_nothing">সেভ করার মতো কিছু থাকবে না। বাছাই বদলান।</string>
+    <string name="err_two_files">জুড়তে অন্তত দুটি ফাইল লাগবে।</string>
+    <string name="err_command">কমান্ডটি অসম্পূর্ণ।</string>
+    <string name="err_save">ফলাফল সেভ করা যায়নি। সেটিংসে ফোল্ডারটি দেখে নিন।</string>
+
+    <!-- Results -->
+    <string name="library_empty">এখনও কোনো ফলাফল নেই</string>
+    <string name="library_empty_text">আপনি যা তৈরি করবেন, সব এখানে থাকবে।</string>
+    <string name="open_with">এর মাধ্যমে খুলুন</string>
+    <string name="use_in_tool">অন্য টুলে ব্যবহার করুন</string>
+    <string name="delete_title">মুছবেন?</string>
+    <string name="delete_original">আসলটি মুছুন</string>
+    <string name="delete_original_hint">পুরনো ফাইলের জায়গা খালি করে</string>
+    <string name="delete_original_text">“%s” আপনার ফোন থেকে মুছে যাবে। আগে ফলাফল দেখে নিন, কারণ এটি আর ফেরানো যাবে না।</string>
+    <string name="delete_failed">Android এই ফাইল মুছতে দেয়নি</string>
+    <string name="rename_failed">নাম বদলানো যায়নি। এই নাম হয়তো আগেই ব্যবহার হয়েছে।</string>
+    <string name="saved_in">যেখানে সেভ হয়েছে</string>
+    <string name="took">সময় লেগেছে</string>
+    <string name="fell_back">ভিডিও চিপ এই ফাইলে কাজ করতে পারেনি, তাই সফ্টওয়্যারে কনভার্ট করা হয়েছে।</string>
+    <string name="no_app">এটি খোলার মতো কোনো অ্যাপ নেই</string>
+
+    <!-- File details -->
+    <string name="container">কন্টেইনার</string>
+    <string name="duration">দৈর্ঘ্য</string>
+    <string name="bitrate">বিটরেট</string>
+    <string name="chapters">চ্যাপ্টার</string>
+    <string name="tags">ট্যাগ</string>
+    <string name="codec">কোডেক</string>
+    <string name="profile">প্রোফাইল</string>
+    <string name="rotation">ঘূর্ণন</string>
+    <string name="variable">ভেরিয়েবল</string>
+    <string name="colour_depth">রঙের গভীরতা</string>
+    <string name="colour_space">কালার স্পেস</string>
+    <string name="dynamic_range">ডায়নামিক রেঞ্জ</string>
+    <string name="scan">স্ক্যান</string>
+    <string name="interlaced">ইন্টারলেসড</string>
+
+    <!-- Settings -->
+    <string name="saving">সেভ করা</string>
+    <string name="save_to">যেখানে সেভ হবে</string>
+    <string name="save_default">Movies ও Music</string>
+    <string name="save_default_hint">Codeclyra নামের ফোল্ডারে</string>
+    <string name="save_next">আসল ফাইলের পাশে</string>
+    <string name="save_next_hint">Android সেখানে লিখতে দিলে</string>
+    <string name="save_folder">ফোল্ডার বেছে নিন…</string>
+    <string name="save_folder_hint">SD কার্ড সহ যেকোনো ফোল্ডার</string>
+    <string name="name_pattern">নতুন ফাইলের নাম</string>
+    <string name="keep_dates">আসল তারিখ রাখুন</string>
+    <string name="keep_dates_hint">গ্যালারিতে ফলাফল আসল ফাইলের পাশে থাকে</string>
+    <string name="converting">কনভার্ট করা</string>
+    <string name="profiles">প্রোফাইল</string>
+    <string name="profile_name">প্রোফাইলের নাম</string>
+    <string name="save_profile">বর্তমান বিকল্প সেভ করুন</string>
+    <string name="manage_profiles">প্রোফাইল ম্যানেজ করুন</string>
+    <string name="delete_profile">প্রোফাইল মুছবেন?</string>
+    <string name="no_profiles">এখনও কোনো প্রোফাইল নেই</string>
+    <string name="no_profiles_text">কনভার্টের বিকল্প ঠিক করে স্টারে ট্যাপ করুন, তাহলে সেগুলি পরের বারের জন্য সেভ থাকবে।</string>
+    <string name="use_by_default">ডিফল্ট হিসেবে ব্যবহার করুন</string>
+    <string name="use_by_default_hint">নতুন কনভার্ট এই বিকল্প দিয়ে শুরু হবে</string>
+    <string name="remember_options">শেষ বিকল্প মনে রাখুন</string>
+    <string name="remember_options_hint">প্রতিটি টুল আগের মতো করেই খুলবে</string>
+    <string name="keep_screen_on">কনভার্টের সময় স্ক্রিন চালু রাখুন</string>
+    <string name="result_sound">শেষ হলে সাউন্ড বাজান</string>
+    <string name="background_work">ব্যাকগ্রাউন্ডে কাজ</string>
+    <string name="background_work_hint">স্ক্রিন বন্ধ থাকলেও লম্বা কনভার্ট শেষ হতে পারে</string>
+    <string name="allowed">অনুমতি আছে</string>
+    <string name="restricted">সীমিত</string>
+    <string name="appearance">চেহারা</string>
+    <string name="theme">থিম</string>
+    <string name="theme_system">ফোনের মতো</string>
+    <string name="theme_light">হালকা</string>
+    <string name="theme_dark">গাঢ়</string>
+    <string name="dynamic_colour">ওয়ালপেপারের রঙ ব্যবহার করুন</string>
+    <string name="dynamic_colour_hint">ফোনের বাকি অংশের সাথে মেলে</string>
+    <string name="about">অ্যাপ সম্পর্কে</string>
+    <string name="share_app">বন্ধুকে জানান</string>
+    <string name="share_app_text">আমি ফোনে ভিডিও কমপ্রেস ও কনভার্ট করতে Codeclyra ব্যবহার করি। এটি ইন্টারনেট ছাড়াই চলে।</string>
+    <string name="privacy">গোপনীয়তা</string>
+    <string name="version">ভার্সন</string>
+    <string name="hw_codecs">ভিডিও চিপ: %s</string>
+    <string name="no_hw">হার্ডওয়্যার এনকোডার নেই</string>
+    <string name="licences">ওপেন সোর্স লাইসেন্স</string>
+    <string name="show_gpl">লাইসেন্স পড়ুন</string>
+
+    <!-- Notifications -->
+    <string name="channel_progress">কনভার্টের অগ্রগতি</string>
+    <string name="channel_results">শেষ হওয়া কনভার্ট</string>
+    <string name="waiting_title">কিছু কনভার্ট অপেক্ষায় আছে</string>
+    <string name="waiting_text">যেখানে থেমেছিল সেখান থেকে চালাতে অ্যাপ খুলুন।</string>
+
+    <string-array name="help_questions">
+        <item>স্মার্ট কমপ্রেশন কীভাবে কাজ করে?</item>
+        <item>আমার আসল ফাইলটি কেন রাখা হলো?</item>
+        <item>কোন ফরম্যাট বেছে নেব?</item>
+        <item>ফলাফল চলছে না। কী করব?</item>
+        <item>কনভার্ট দ্রুত করব কীভাবে?</item>
+        <item>কাজ চলার সময় কি অ্যাপ ছেড়ে যেতে পারি?</item>
+        <item>ফোন রিস্টার্ট হলে কী হয়?</item>
+        <item>তালিকায় একটি ফাইল খুঁজে পাচ্ছি না</item>
+        <item>দ্রুত কাটলে একটু আগে থেকে শুরু হয় কেন?</item>
+        <item>আমার ফলাফল কোথায় সেভ হয়?</item>
+        <item>“নষ্ট বা অসম্পূর্ণ” মানে কী?</item>
+        <item>টিভি বা DVD প্লেয়ারের জন্য কোন সেটিংস ঠিক?</item>
+    </string-array>
+    <string-array name="help_answers">
+        <item>এটি আপনার ভিডিওর কয়েকটি ছোট নমুনা এনকোড করে, মানুষের দৃষ্টির একটি মডেল দিয়ে আসলের সাথে মেলায় এবং আপনার বেছে নেওয়া কোয়ালিটি বজায় রেখে যতটা সম্ভব জোরালো কমপ্রেশন বেছে নেয়। সহজ ভিডিও অনেক ছোট হয়, আর জটিল ভিডিও তার দরকারি ডিটেল ধরে রাখে।</item>
+        <item>কিছু ভিডিও, যেমন মেসেজিং অ্যাপ থেকে পাওয়া ভিডিও, আগে থেকেই খুব বেশি কমপ্রেস করা থাকে। আবার এনকোড করলে সেগুলি আরও বড় বা দেখতে খারাপ হতো, তাই অ্যাপ সেগুলি বদলায় না। “আরও বিকল্প” থেকে এটি বন্ধ করতে পারেন।</item>
+        <item>H.264 সহ MP4 প্রায় সব কিছুতে চলে। নতুন ডিভাইসে ছোট ফাইলের জন্য HEVC এবং একেবারে সাম্প্রতিক ডিভাইসে সবচেয়ে ছোট ফাইলের জন্য AV1 বেছে নিন। একাধিক অডিও ট্র্যাক ও সাবটাইটেলের জন্য MKV সেরা।</item>
+        <item>প্লেয়ারটিতে সম্ভবত এই কোডেক চলে না। H.264 ভিডিও ও AAC অডিও সহ MP4-এ আবার কনভার্ট করুন, এটি প্রায় সব ডিভাইসে চলে।</item>
+        <item>হার্ডওয়্যার এনকোডার ব্যবহার করুন, শুধু ফাইলের ধরন বদলাতে হলে “যেমন আছে তেমন রাখুন” বেছে নিন, অথবা রেজোলিউশন কমান। কাটা ও জোড়ার জন্য দ্রুত বিকল্পটি ব্যবহার করুন।</item>
+        <item>হ্যাঁ। কনভার্ট ব্যাকগ্রাউন্ডে চলতে থাকে এবং নোটিফিকেশনে অগ্রগতি দেখায়। ব্যাটারি বাঁচাতে কিছু ফোন ব্যাকগ্রাউন্ডের অ্যাপ থামিয়ে দেয়। তা এড়াতে সেটিংসে ব্যাকগ্রাউন্ডে কাজের অনুমতি দিন।</item>
+        <item>লম্বা ভিডিও কনভার্টের সময় ছোট ছোট অংশে সেভ হয়। অ্যাপ আবার খুললে শেষ সম্পূর্ণ অংশের পর থেকে কাজ চলতে থাকে।</item>
+        <item>Android শুধু চেনা ধরনের ফাইল দেখায়। VOB, MTS, FLV ও DAV সহ সব ফাইল পেতে “ব্রাউজ করুন” ব্যবহার করুন।</item>
+        <item>আবার এনকোড না করলে ভিডিও শুধু একটি সম্পূর্ণ ছবি থেকেই শুরু হতে পারে, যা কয়েক সেকেন্ড পর পর আসে। ঠিক নির্দিষ্ট ফ্রেম থেকে শুরু করতে দ্রুত কাটা বন্ধ করুন।</item>
+        <item>Movies, Music বা Pictures-এর ভেতরে Codeclyra নামের ফোল্ডারে। সেটিংসে অন্য ফোল্ডার বেছে নিতে পারেন, SD কার্ডের ফোল্ডারও।</item>
+        <item>রেকর্ডিং সম্ভবত শেষ হওয়ার আগেই থেমে গিয়েছিল, যেমন ব্যাটারি ফুরিয়ে যাওয়ায়। ফাইলের ইনডেক্স নেই এবং তা নতুন করে তৈরি করা যায় না।</item>
+        <item>অনেক টিভিতে H.264 ও AAC সহ MP4 চলে। DVD প্লেয়ার ও পুরনো টিভির জন্য MPEG-2 ভিডিও ও AC-3 অডিও সহ MPG বা VOB লাগে।</item>
+    </string-array>
+    <!-- Added later -->
+    <string name="about_size">প্রায় %s</string>
+    <string name="priority">কোনটি সবচেয়ে জরুরি?</string>
+    <string name="prio_fast">গতি</string>
+    <string name="prio_fast_hint">ভিডিও চিপ ব্যবহার করে। ২০১৬ সালের পরের বেশিরভাগ ডিভাইসে চলে।</string>
+    <string name="prio_small">সবচেয়ে ছোট ফাইল</string>
+    <string name="prio_small_hint">প্রায়ই অর্ধেক সাইজ, তবে অনেক বেশি সময় লাগে। নতুন প্লেয়ার দরকার।</string>
+    <string name="prio_compatible">সবখানে চলে</string>
+    <string name="prio_compatible_hint">পুরনো ফোন, টিভি ও কম্পিউটারে চলে। ফাইল বড় হয়।</string>
+    <string name="saved_elsewhere">বেছে নেওয়া জায়গায় সেভ করা যায়নি। ফাইলটি আছে %s-এ।</string>
+    <string name="update_profile">“%s” আপডেট করুন</string>
+    <string name="not_now">এখন নয়</string>
+    <string name="move_down">নিচে নামান</string>
+    <string name="sort_ascending">ছোট থেকে বড়</string>
+    <string name="sort_descending">বড় থেকে ছোট</string>
+    <string name="ready_setups">তৈরি সেটিংস</string>
+    <string name="ready_setups_hint">চ্যাট অ্যাপ, টিভি, পুরনো প্লেয়ার ইত্যাদির জন্য</string>
+    <string name="preset_chat">চ্যাট অ্যাপ</string>
+    <string name="preset_chat_hint">সর্বোচ্চ 16 MB, 720p</string>
+    <string name="preset_mail">ইমেইল</string>
+    <string name="preset_mail_hint">সর্বোচ্চ 25 MB, 720p</string>
+    <string name="preset_story">স্টোরি বা ছোট ভিডিও</string>
+    <string name="preset_story_hint">ফোনের পুরো স্ক্রিন জুড়ে, 1080×1920</string>
+    <string name="preset_tv">টিভি ও কম্পিউটার</string>
+    <string name="preset_tv_hint">প্রায় সবখানে চলে, সর্বোচ্চ 1080p</string>
+    <string name="preset_old_tv">পুরনো টিভি বা DVD প্লেয়ার</string>
+    <string name="preset_old_tv_hint">Xvid ও MP3 সহ AVI, 480p</string>
+    <string name="preset_old_phone">পুরনো ফোন</string>
+    <string name="preset_old_phone_hint">3GP, 240p</string>
+    <string name="preset_archive">আর্কাইভ</string>
+    <string name="preset_archive_hint">হুবহু এক দেখতে সবচেয়ে ছোট ফাইল। ধীর।</string>
+    <string name="preset_editing">ভিডিও এডিটিং</string>
+    <string name="preset_editing_hint">কম্পিউটারের জন্য ProRes। খুব বড়।</string>
+    <string name="preset_music">মিউজিক</string>
+    <string name="preset_music_hint">MP3, 320 kbps</string>
+    <string name="preset_voice">ভয়েস রেকর্ডিং</string>
+    <string name="preset_voice_hint">ছোট ও পরিষ্কার, সমান আওয়াজ</string>
+    <string name="preset_lossless">লসলেস</string>
+    <string name="preset_lossless_hint">FLAC, মান একটুও কমে না</string>
+    <string name="delete_originals">আসলগুলো মুছুন</string>
+    <string name="licences_text">Codeclyra ফাইল কনভার্ট করে FFmpeg দিয়ে, যা আলাদা প্রোগ্রাম হিসেবে চলে। FFmpeg-এর এই বিল্ডে x264, x265 ও vid.stab আছে, তাই এটি GNU General Public License, সংস্করণ 2 বা পরবর্তী, অনুযায়ী লাইসেন্সকৃত এবং আপনি এর সোর্স কোড চাইতে পারেন।</string>
+    <plurals name="originals_left"><item quantity="one">%1$dটি আসল ভিডিও এখনও ফোনে আছে (%2$s)।</item><item quantity="other">%1$dটি আসল ভিডিও এখনও ফোনে আছে (%2$s)।</item></plurals>
+    <plurals name="delete_originals_text"><item quantity="one">কমপ্রেস করা ভিডিও থাকবে। %dটি আসল আর ফেরত আনা যাবে না।</item><item quantity="other">কমপ্রেস করা ভিডিওগুলো থাকবে। %dটি আসল আর ফেরত আনা যাবে না।</item></plurals>
+
+    <!-- About and updates -->
+    <string name="about_hint">আপডেট, সোর্স কোড ও যোগাযোগ</string>
+    <string name="about_text">আপনার ফোনেই ভিডিও ও গান কনভার্ট, কমপ্রেস ও এডিট করে। বিনামূল্যে, ওপেন সোর্স ও বিজ্ঞাপনমুক্ত।</string>
+    <string name="updates">আপডেট</string>
+    <string name="update">আপডেট করুন</string>
+    <string name="update_check">আপডেট আছে কি না দেখুন</string>
+    <string name="update_checking">দেখা হচ্ছে…</string>
+    <string name="update_none">আপনার কাছে সবচেয়ে নতুন ভার্সনটিই আছে</string>
+    <string name="update_offline">দেখা যায়নি। ইন্টারনেট চালু আছে তো?</string>
+    <string name="update_auto">নিজে থেকে দেখুক</string>
+    <string name="update_auto_hint">দিনে একবার। আপনার বা আপনার ফাইলের কোনো তথ্য পাঠানো হয় না।</string>
+    <string name="update_available">ভার্সন %s পাওয়া যাচ্ছে</string>
+    <string name="update_download">ডাউনলোড ও ইনস্টল (%s)</string>
+    <string name="update_downloading">%2$s এর মধ্যে %1$s</string>
+    <string name="update_download_failed">ডাউনলোড শেষ হয়নি। আবার চেষ্টা করুন।</string>
+    <string name="update_install">ইনস্টল</string>
+    <string name="update_installing">ইনস্টল হচ্ছে। অ্যাপটি কিছুক্ষণের জন্য বন্ধ হবে।</string>
+    <string name="update_allow">ইনস্টলের অনুমতি দিন</string>
+    <string name="update_allow_hint">Codeclyra নিজের আপডেট ইনস্টল করার আগে Android একবার আপনার অনুমতি চায়।</string>
+    <string name="update_busy">কনভার্ট শেষ হলে আপডেট হবে।</string>
+    <string name="update_install_failed">Android আপডেটটি ইনস্টল করতে পারেনি। আবার চেষ্টা করুন।</string>
+    <string name="update_signature">এই ভার্সনটি অন্য কী দিয়ে সাইন করা, তাই এটি আপনার অ্যাপের জায়গায় বসতে পারবে না। এই অ্যাপটি সরিয়ে ওয়েবসাইট থেকে নামিয়ে ইনস্টল করুন।</string>
+    <string name="open_website">ওয়েবসাইট খুলুন</string>
+    <string name="update_done">ভার্সন %s এ আপডেট হয়েছে</string>
+    <string name="update_done_text">Codeclyra খুলতে ট্যাপ করুন</string>
+    <string name="whats_new">নতুন কী আছে</string>
+    <string name="source_code">সোর্স কোড</string>
+    <string name="report_problem">সমস্যা জানান</string>
+    <string name="report_problem_hint">অথবা নতুন কিছুর প্রস্তাব দিন</string>
+    <string name="developer">ডেভেলপার</string>
+    <string name="this_phone">এই ফোন</string>
+    <string name="licences_own">Codeclyra নিজেও GNU General Public License, ভার্সন ৩-এর অধীনে মুক্ত সফটওয়্যার। অ্যাপ ও এর FFmpeg-এর সোর্স কোড GitHub-এ আছে।</string>
+    <string name="privacy_text">আপনার ফাইল কখনো এই ফোনের বাইরে যায় না। বিজ্ঞাপন, ট্র্যাকিং বা অ্যাকাউন্ট নেই। ইন্টারনেট শুধু নতুন ভার্সন খুঁজতে ব্যবহার হয়।</string>
+</resources>

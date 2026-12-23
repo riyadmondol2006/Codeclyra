@@ -1,0 +1,24 @@
+name: Something does not work
+description: A conversion fails, a result looks wrong, or the app misbehaves
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Version of Codeclyra, description: Settings › About, placeholder: 1.0.12 }
+    validations: { required: true }
+  - type: input
+    id: phone
+    attributes: { label: Phone and Android version, placeholder: "Pixel 6, Android 16" }
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes:
+      label: Technical details
+      description: "For a failed job: tap it in the queue and open Technical details. They can contain file names; remove what you do not want to show."
+      render: text

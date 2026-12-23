@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation and common actions -->
+    <string name="tab_tools">Инструменты</string>
+    <string name="tab_queue">Очередь</string>
+    <string name="tab_library">Библиотека</string>
+    <string name="back">Назад</string>
+    <string name="next">Далее</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="set">Задать</string>
+    <string name="stop">Остановить</string>
+    <string name="pause">Пауза</string>
+    <string name="resume">Продолжить</string>
+    <string name="play">Воспроизвести</string>
+    <string name="retry">Повторить</string>
+    <string name="remove">Убрать</string>
+    <string name="change">Изменить</string>
+    <string name="clear">Очистить</string>
+    <string name="copy">Копировать</string>
+    <string name="copied">Скопировано</string>
+    <string name="share">Поделиться</string>
+    <string name="delete">Удалить</string>
+    <string name="rename">Переименовать</string>
+    <string name="search">Поиск</string>
+    <string name="search_hint">Имя файла</string>
+    <string name="sort">Сортировка</string>
+    <string name="sort_date">Дата</string>
+    <string name="sort_name">Имя</string>
+    <string name="sort_size">Размер</string>
+    <string name="sort_duration">Длительность</string>
+    <string name="change_view">Переключить вид: сетка или список</string>
+    <string name="select_all">Выбрать все</string>
+    <string name="clear_selection">Снять выделение</string>
+    <string name="settings">Настройки</string>
+    <string name="help">Справка</string>
+    <string name="all">Все</string>
+    <string name="off">Выкл.</string>
+    <string name="light">Слабо</string>
+    <string name="medium">Средне</string>
+    <string name="strong">Сильно</string>
+    <string name="free">Свободно</string>
+    <string name="custom">Другое</string>
+    <string name="original">Оригинал</string>
+    <string name="automatic">Авто</string>
+    <string name="recommended">Рекомендуем</string>
+    <string name="fastest">Быстрее всего</string>
+    <string name="text">Текст</string>
+    <string name="image">Картинка</string>
+    <string name="seconds">Секунды</string>
+    <string name="name">Имя</string>
+    <string name="file">Файл</string>
+    <string name="video">Видео</string>
+    <string name="videos">Видео</string>
+    <string name="audio">Аудио</string>
+    <string name="pictures">Картинки</string>
+    <string name="subtitles">Субтитры</string>
+    <string name="size">Размер</string>
+    <string name="width">Ширина</string>
+    <string name="height">Высота</string>
+    <string name="speed">Скорость</string>
+    <string name="quality">Качество</string>
+    <string name="position">Положение</string>
+    <string name="strength">Сила</string>
+    <string name="language">Язык</string>
+
+    <!-- Home -->
+    <string name="recent">Недавние результаты</string>
+    <string name="group_video">Монтаж видео</string>
+    <string name="group_audio">Аудио</string>
+    <string name="group_files">Файлы</string>
+    <string name="choose_tool">Выберите инструмент</string>
+
+    <!-- Tools -->
+    <string name="tool_compress">Сжать</string>
+    <string name="tool_compress_hint">Файл меньше, картинка та же</string>
+    <string name="tool_convert">Конвертировать</string>
+    <string name="tool_convert_hint">MP4, MKV, MOV и другие</string>
+    <string name="tool_extract_audio">Видео в аудио</string>
+    <string name="tool_extract_audio_hint">Сохранить звук в MP3, M4A и других форматах</string>
+    <string name="tool_trim_video">Обрезать видео</string>
+    <string name="tool_trim_video_hint">Оставить или вырезать фрагменты</string>
+    <string name="tool_merge_video">Склеить видео</string>
+    <string name="tool_merge_video_hint">Друг за другом или рядом</string>
+    <string name="tool_crop">Кадрировать</string>
+    <string name="tool_crop_hint">Убрать лишнее по краям кадра</string>
+    <string name="tool_speed">Изменить скорость</string>
+    <string name="tool_speed_hint">Замедление, ускорение, обратный ход</string>
+    <string name="tool_split">Разделить на части</string>
+    <string name="tool_split_hint">Для историй и статусов</string>
+    <string name="tool_gif">Создать GIF</string>
+    <string name="tool_gif_hint">Анимация GIF или WebP</string>
+    <string name="tool_frames">Сохранить кадры</string>
+    <string name="tool_frames_hint">Превратить кадры видео в фото</string>
+    <string name="tool_stabilize">Стабилизация</string>
+    <string name="tool_stabilize_hint">Сгладить дрожание камеры</string>
+    <string name="tool_subtitles">Субтитры</string>
+    <string name="tool_subtitles_hint">Добавить дорожкой или наложить на видео</string>
+    <string name="tool_watermark">Водяной знак</string>
+    <string name="tool_watermark_hint">Добавить свой текст или логотип</string>
+    <string name="tool_replace_audio">Добавить музыку</string>
+    <string name="tool_replace_audio_hint">Заменить звук или смешать с ним</string>
+    <string name="tool_convert_audio">Конвертировать аудио</string>
+    <string name="tool_convert_audio_hint">MP3, M4A, WAV, FLAC и другие</string>
+    <string name="tool_trim_audio">Обрезать аудио</string>
+    <string name="tool_trim_audio_hint">Сделать рингтон или вырезать лишнее</string>
+    <string name="tool_merge_audio">Склеить аудио</string>
+    <string name="tool_merge_audio_hint">Объединить записи в один файл</string>
+    <string name="tool_clean_audio">Убрать шум</string>
+    <string name="tool_clean_audio_hint">Меньше шипения, ровная громкость</string>
+    <string name="tool_tags">Изменить теги</string>
+    <string name="tool_tags_hint">Название, исполнитель, обложка</string>
+    <string name="tool_repair">Исправить файл</string>
+    <string name="tool_repair_hint">Для видео, которые не открываются или не перематываются</string>
+    <string name="tool_command">Команда FFmpeg</string>
+    <string name="tool_command_hint">Выполнить свою команду</string>
+    <string name="tool_info">Сведения о файле</string>
+
+    <!-- Main button of each tool -->
+    <string name="action_extract">Сохранить аудио</string>
+    <string name="action_cut">Обрезать</string>
+    <string name="action_merge">Склеить</string>
+    <string name="action_crop">Кадрировать</string>
+    <string name="action_split">Разделить</string>
+    <string name="action_create">Создать</string>
+    <string name="action_save_pictures">Сохранить кадры</string>
+    <string name="action_repair">Исправить</string>
+    <string name="action_run">Выполнить</string>
+
+    <!-- Picking files -->
+    <string name="recent_files">Недавние</string>
+    <string name="folders">Папки</string>
+    <string name="browse">Обзор</string>
+    <string name="browse_files">Обзор файлов</string>
+    <string name="system_picker">Выбрать из галереи</string>
+    <string name="allow_access">Разрешить доступ</string>
+    <string name="open_settings">Открыть настройки</string>
+    <string name="access_title_video">Здесь появятся ваши видео</string>
+    <string name="access_title_audio">Здесь появятся ваши аудиофайлы</string>
+    <string name="access_text">Разрешите доступ, чтобы увидеть список файлов на телефоне, или выбирайте файлы по одному без разрешения. Ничего не загружается в интернет.</string>
+    <string name="partial_access">Показаны только выбранные вами видео.</string>
+    <string name="choose_more">Выбрать ещё</string>
+    <string name="nothing_found">Здесь нет файлов</string>
+    <string name="nothing_found_text">Некоторые типы, например VOB и MTS, Android скрывает. Их можно найти через «Обзор».</string>
+    <string name="no_match">Ничего не найдено</string>
+    <string name="no_match_text">Попробуйте сократить запрос.</string>
+    <string name="add_files">Добавить файлы</string>
+    <plurals name="files"><item quantity="one">%d файл</item><item quantity="few">%d файла</item><item quantity="many">%d файлов</item><item quantity="other">%d файла</item></plurals>
+    <plurals name="files_selected"><item quantity="one">Выбран %d</item><item quantity="few">Выбрано %d</item><item quantity="many">Выбрано %d</item><item quantity="other">Выбрано %d</item></plurals>
+    <plurals name="skipping_files"><item quantity="one">%d файл не читается и будет пропущен.</item><item quantity="few">%d файла не читаются и будут пропущены.</item><item quantity="many">%d файлов не читаются и будут пропущены.</item><item quantity="other">%d файла не читаются и будут пропущены.</item></plurals>
+    <plurals name="start_many"><item quantity="one">Начать: %d файл</item><item quantity="few">Начать: %d файла</item><item quantity="many">Начать: %d файлов</item><item quantity="other">Начать: %d файла</item></plurals>
+    <plurals name="more_waiting"><item quantity="one">Ещё %d в очереди</item><item quantity="few">Ещё %d в очереди</item><item quantity="many">Ещё %d в очереди</item><item quantity="other">Ещё %d в очереди</item></plurals>
+    <plurals name="delete_text"><item quantity="one">С телефона будет удалён %d файл. Это действие нельзя отменить.</item><item quantity="few">С телефона будут удалены %d файла. Это действие нельзя отменить.</item><item quantity="many">С телефона будут удалены %d файлов. Это действие нельзя отменить.</item><item quantity="other">С телефона будут удалены %d файла. Это действие нельзя отменить.</item></plurals>
+
+    <!-- Editor -->
+    <string name="reading_file">Чтение файла…</string>
+    <string name="cannot_open">Не удалось прочитать файл</string>
+    <string name="cannot_open_text">Возможно, он повреждён, записан не полностью или это не видео и не аудио.</string>
+    <string name="more_options">Дополнительно</string>
+    <string name="percent_smaller">на %d%% меньше</string>
+    <string name="percent_larger">на %d%% больше</string>
+    <string name="smart_footer">Сейчас %s. Итоговый размер станет известен после анализа.</string>
+    <string name="preview_unavailable">Android не воспроизводит этот формат, но конвертировать его можно.</string>
+    <string name="need_audio_file">Сначала добавьте аудиофайл</string>
+    <string name="need_subtitle_file">Сначала добавьте субтитры</string>
+    <string name="need_watermark">Сначала добавьте текст или картинку</string>
+    <string name="need_command">В команде должны быть {in} и {out}</string>
+    <string name="need_target">Сначала выберите размер</string>
+
+    <!-- Quality -->
+    <string name="how_small">Насколько сжать?</string>
+    <string name="rate_smart">Умное</string>
+    <string name="rate_target">Размер файла</string>
+    <string name="rate_quality">Качество</string>
+    <string name="rate_bitrate">Битрейт</string>
+    <string name="smart_identical">Без видимых отличий</string>
+    <string name="smart_identical_hint">Разницу не заметить даже вблизи</string>
+    <string name="smart_great">Отличное качество</string>
+    <string name="smart_great_hint">Лучший баланс для хранения и отправки</string>
+    <string name="smart_small">Меньше</string>
+    <string name="smart_small_hint">На большом экране чуть менее чётко</string>
+    <string name="smart_tiny">Минимум</string>
+    <string name="smart_tiny_hint">Потери заметны, для быстрых сообщений</string>
+    <string name="test_quality">Предпросмотр результата</string>
+    <string name="testing">Проверка на коротких фрагментах…</string>
+    <string name="test_failed">Для этого видео проверка не удалась. Запустить сжатие всё равно можно.</string>
+    <string name="test_result">Примерно на %1$d%% меньше. Качество %2$d из 100: %3$s.</string>
+    <string name="already_small">Это видео уже хорошо сжато. Если уменьшить его ещё, качество заметно снизится.</string>
+    <string name="quality_score">Качество %1$d из 100: %2$s</string>
+    <string name="score_identical">отличий не видно</string>
+    <string name="score_great">выглядит отлично</string>
+    <string name="score_good">выглядит хорошо</string>
+    <string name="score_soft">чуть менее чётко</string>
+    <string name="score_poor">потери заметны</string>
+    <string name="smaller_file">Меньше файл</string>
+    <string name="better_picture">Лучше картинка</string>
+    <string name="better_sound">Лучше звук</string>
+    <string name="no_larger_than">Не больше</string>
+    <string name="target_hint">Кодирует в два прохода и проверяет результат, чтобы файл уложился в лимит</string>
+    <string name="share_of_original">Доля от оригинала</string>
+    <string name="share_each_hint">У каждого файла свой предел</string>
+    <string name="video_bitrate">Битрейт видео</string>
+    <string name="before">До</string>
+    <string name="after">После</string>
+    <string name="compare">Сравнить с оригиналом</string>
+    <string name="compare_desc">До и после. Перетаскивайте, чтобы сравнить.</string>
+    <string name="compare_failed">Не удалось загрузить оба кадра</string>
+    <string name="show_video">Показать видео</string>
+
+    <!-- Formats and codecs -->
+    <string name="save_as">Сохранить как</string>
+    <string name="all_formats">Все форматы</string>
+    <string name="keep_as_is">Оставить как есть</string>
+    <string name="video_codec">Видеокодек</string>
+    <string name="audio_codec">Аудиокодек</string>
+    <string name="codec_copy">Копируется без потери качества</string>
+    <string name="codec_h264">Воспроизводится почти везде. Файлы больше, чем с новыми кодеками.</string>
+    <string name="codec_hevc">Примерно на треть меньше H.264. Работает на большинстве устройств с 2016 года.</string>
+    <string name="codec_av1">Самые маленькие файлы. Нужен современный телефон, браузер или телевизор.</string>
+    <string name="codec_vp9">Подходит для веба и YouTube. Кодируется медленно.</string>
+    <string name="codec_vp8">Для старых веб-плееров. Файлы больше.</string>
+    <string name="codec_mpeg4">Для старых телефонов и плееров. Файлы больше.</string>
+    <string name="codec_xvid">Для DivX и старых медиаплееров.</string>
+    <string name="codec_mpeg2">Для DVD-плееров и телевизоров. Большие файлы.</string>
+    <string name="codec_mpeg1">Для очень старых плееров. Большие файлы.</string>
+    <string name="codec_h263">Для первых мобильных телефонов. Низкое качество.</string>
+    <string name="codec_wmv">Для старых плееров Windows.</string>
+    <string name="codec_flv1">Для старых Flash-плееров. Низкое качество.</string>
+    <string name="codec_prores">Для монтажа на компьютере. Очень большие файлы.</string>
+    <string name="acodec_aac">Хорошее качество, работает везде</string>
+    <string name="acodec_mp3">Работает везде, даже на старых плеерах</string>
+    <string name="acodec_opus">Лучшее качество при малом размере. Нужен современный плеер.</string>
+    <string name="acodec_vorbis">Открытый формат для OGG и WebM</string>
+    <string name="acodec_ac3">Объёмный звук для телевизоров и ресиверов</string>
+    <string name="acodec_mp2">Для DVD и телевещания</string>
+    <string name="acodec_flac">Без потерь, примерно вдвое меньше WAV</string>
+    <string name="acodec_alac">Без потерь, для устройств Apple</string>
+    <string name="acodec_pcm">Без сжатия. Очень большие файлы.</string>
+    <string name="acodec_wma">Для старых плееров Windows</string>
+    <string name="acodec_none">Видео сохраняется без звука</string>
+    <string name="no_audio">Без звука</string>
+    <string name="encoder">Кодировщик</string>
+    <string name="encoder_auto">Авто</string>
+    <string name="encoder_auto_hint">По возможности использует видеочип телефона</string>
+    <string name="encoder_hw">Аппаратный</string>
+    <string name="encoder_hw_hint">Во много раз быстрее и бережёт батарею</string>
+    <string name="encoder_sw">Программный</string>
+    <string name="encoder_sw_hint">Медленнее, но файлы меньше при том же качестве</string>
+    <string name="effort">Тщательность кодирования</string>
+    <string name="effort_hint">Чем выше, тем дольше кодирование и меньше файл</string>
+    <string name="effort_ultrafast">Минимальная</string>
+    <string name="effort_veryfast">Низкая</string>
+    <string name="effort_fast">Обычная</string>
+    <string name="effort_medium">Высокая</string>
+    <string name="effort_slow">Очень высокая</string>
+    <string name="effort_veryslow">Максимальная</string>
+    <string name="h264_profile">Профиль H.264</string>
+    <string name="h264_profile_hint">Более низкие подходят для старых устройств</string>
+    <string name="h264_high_hint">Самые маленькие файлы. Воспроизводится почти везде.</string>
+    <string name="h264_high42_hint">Для устройств, которым нужен уровень 4.2 или ниже</string>
+    <string name="h264_main_hint">Для старых телевизоров и планшетов</string>
+    <string name="h264_baseline_hint">Для самых старых телефонов и плееров. Самые большие файлы.</string>
+    <string name="ten_bit">10-битный цвет</string>
+    <string name="ten_bit_hint">Более плавные градиенты. Некоторые старые устройства его не воспроизводят.</string>
+    <string name="hdr_video">Видео %s</string>
+    <string name="hdr_hint">Стандартный цвет выглядит правильно на любом экране</string>
+    <string name="hdr_keep">Оставить HDR</string>
+    <string name="hdr_sdr">Стандартный цвет</string>
+
+    <!-- Size and picture -->
+    <string name="resolution">Разрешение</string>
+    <string name="upscale_hint">Больше оригинала, но деталей не прибавится</string>
+    <string name="frame_rate">Частота кадров</string>
+    <string name="custom_size">Свой размер</string>
+    <string name="keep_shape">Сохранять пропорции</string>
+    <string name="shape">Поворот и пропорции</string>
+    <string name="rotate_left">Повернуть влево</string>
+    <string name="rotate_right">Повернуть вправо</string>
+    <string name="flip_h">Отразить слева направо</string>
+    <string name="flip_v">Отразить сверху вниз</string>
+    <string name="aspect_ratio">Соотношение сторон</string>
+    <string name="fill_space">Пустое место</string>
+    <string name="fit_bars">Чёрные полосы</string>
+    <string name="fit_blur">Размытый фон</string>
+    <string name="fit_crop">Заполнить кадр</string>
+    <string name="fit_stretch">Растянуть</string>
+    <string name="picture">Изображение</string>
+    <string name="brightness">Яркость</string>
+    <string name="contrast">Контрастность</string>
+    <string name="saturation">Насыщенность</string>
+    <string name="reduce_noise">Уменьшить шум</string>
+    <string name="reduce_noise_hint">Убирает зернистость ночных видео, и файл становится меньше</string>
+    <string name="sharpen">Повысить резкость</string>
+    <string name="deinterlace">Убрать «гребёнку»</string>
+    <string name="deinterlace_hint">Для записей с ТВ и старых видеокамер</string>
+    <string name="deinterlace_needed">Это чересстрочное видео, включите эту функцию</string>
+    <string name="fade_in">Плавное появление</string>
+    <string name="fade_out">Плавное затухание</string>
+    <string name="crop_to">Формат кадра</string>
+    <string name="crop_desc">Рамка кадрирования. Тяните за углы или передвигайте её.</string>
+    <string name="result_size">Результат</string>
+
+    <!-- Audio -->
+    <string name="bitrate_mode">Режим битрейта</string>
+    <string name="bitrate_mode_hint">С переменным звук лучше при том же размере</string>
+    <string name="cbr">Постоянный</string>
+    <string name="vbr">Переменный</string>
+    <string name="audio_bitrate">Битрейт аудио</string>
+    <string name="sample_rate">Частота дискретизации</string>
+    <string name="channels">Каналы</string>
+    <string name="mono">Моно</string>
+    <string name="stereo">Стерео</string>
+    <string name="surround51">Объёмный 5.1</string>
+    <string name="surround71">Объёмный 7.1</string>
+    <string name="volume">Громкость</string>
+    <string name="volume_boost">Громкие места ограничиваются, чтобы не было хрипа</string>
+    <string name="sound">Звук</string>
+    <string name="clean_up">Очистка</string>
+    <string name="audio_noise_hint">Убирает постоянное шипение, гул и шум вентилятора</string>
+    <string name="even_loudness">Выровнять громкость</string>
+    <string name="even_loudness_hint">Тихие и громкие записи станут одинаковой громкости</string>
+    <string name="trim_silence">Убрать тишину</string>
+    <string name="trim_silence_hint">Вырезает паузы длиннее половины секунды</string>
+    <string name="music">Музыка</string>
+    <string name="music_hint">Любой аудиофайл или звук из другого видео</string>
+    <string name="original_sound">Исходный звук</string>
+    <string name="new_sound">Добавленный звук</string>
+    <string name="loop_music">Повторять до конца</string>
+    <string name="loop_music_hint">Если музыка короче видео</string>
+
+    <!-- Tracks and tags -->
+    <string name="audio_track">Аудиодорожка</string>
+    <string name="audio_tracks">Аудиодорожки</string>
+    <string name="track_n">Дорожка %d</string>
+    <string name="add_audio_file">Добавить аудиофайл</string>
+    <string name="add_subtitle_file">Добавить файл субтитров</string>
+    <string name="one_audio_only">В файле %s может быть только одна аудиодорожка</string>
+    <string name="no_subs_in_format">Файлы %s не поддерживают субтитры</string>
+    <string name="use_mkv">Выбрать MKV</string>
+    <string name="subs_need_mkv">Для графических субтитров нужен файл MKV</string>
+    <string name="no_text_subs">Файлы %s поддерживают только графические субтитры с DVD</string>
+    <string name="tracks">Дорожки</string>
+    <string name="all_audio">Сохранить все аудиодорожки</string>
+    <string name="all_audio_hint">Иначе только основная из каждого файла</string>
+    <string name="all_subtitles">Сохранить все субтитры</string>
+    <string name="all_subtitles_hint">Все, которые поддерживают файлы %s</string>
+    <string name="track_tags">Название и язык</string>
+    <string name="how_shown">Как показывать</string>
+    <string name="subs_track">Можно отключить</string>
+    <string name="subs_track_hint">Сохраняются как дорожка. Видео не перекодируется.</string>
+    <string name="subs_burn">Видны всегда</string>
+    <string name="subs_burn_hint">Накладываются на картинку и видны в любом плеере</string>
+    <string name="no_language">Язык не указан</string>
+    <string name="language_code">Код, например ru или rus</string>
+    <string name="file_details">Теги</string>
+    <string name="keep_metadata">Сохранить дату, место и теги</string>
+    <string name="keep_metadata_hint">Чтобы результат оказался на своём месте в галерее</string>
+    <string name="remove_location">Удалить местоположение</string>
+    <string name="remove_location_hint">Удаляет координаты GPS, прежде чем вы поделитесь файлом</string>
+    <string name="remove_all_tags">Удалить все теги</string>
+    <string name="remove_all_tags_hint">Дата, место, устройство и названия</string>
+    <string name="tag_title">Название</string>
+    <string name="tag_artist">Исполнитель</string>
+    <string name="tag_album">Альбом</string>
+    <string name="tag_album_artist">Исполнитель альбома</string>
+    <string name="tag_genre">Жанр</string>
+    <string name="tag_year">Год</string>
+    <string name="tag_track">Номер трека</string>
+    <string name="tag_composer">Композитор</string>
+    <string name="tag_comment">Комментарий</string>
+    <string name="tag_copyright">Авторские права</string>
+    <string name="cover">Обложка</string>
+    <string name="choose_picture">Выбрать картинку</string>
+
+    <!-- Output -->
+    <string name="output">Результат</string>
+    <string name="file_name">Имя файла</string>
+    <string name="name_prefix">Имя для всех файлов</string>
+    <string name="name_auto">Исходные имена</string>
+    <string name="keep_if_larger">Оставить оригинал, если он меньше</string>
+    <string name="keep_if_larger_hint">Пропускает видео, которые уже хорошо сжаты</string>
+
+    <!-- Cutting -->
+    <string name="start">Начало</string>
+    <string name="end">Конец</string>
+    <string name="start_here">Начать здесь</string>
+    <string name="end_here">Закончить здесь</string>
+    <string name="step_back">На шаг назад</string>
+    <string name="step_forward">На шаг вперёд</string>
+    <string name="result_length">Результат: %s</string>
+    <string name="add_part">Добавить фрагмент</string>
+    <string name="remove_part">Убрать этот фрагмент</string>
+    <string name="cutting">Обрезка</string>
+    <string name="selected_parts">Выбранные фрагменты</string>
+    <string name="keep_parts">Оставить</string>
+    <string name="remove_parts">Вырезать</string>
+    <string name="lossless_cut">Быстрая обрезка без потери качества</string>
+    <string name="lossless_cut_hint">Займёт секунды. Фрагмент может начаться чуть раньше.</string>
+    <string name="separate_files">Сохранить фрагменты отдельно</string>
+    <string name="separate_files_hint">Иначе они будут склеены в один файл</string>
+    <string name="timeline_desc">Шкала времени. Тяните за маркеры, чтобы выбрать фрагмент.</string>
+    <string name="zoom_in">Увеличить</string>
+    <string name="zoom_out">Уменьшить</string>
+
+    <!-- Joining -->
+    <string name="joining">Склейка</string>
+    <string name="arrange">Расположение</string>
+    <string name="merge_sequence">Друг за другом</string>
+    <string name="merge_side">Рядом</string>
+    <string name="merge_stack">Одно над другим</string>
+    <string name="merge_grid">Сетка</string>
+    <string name="take_turns">Воспроизводить по очереди</string>
+    <string name="take_turns_hint">Каждый клип ждёт окончания предыдущего</string>
+    <string name="edit_clip">Изменить клип</string>
+    <string name="part_of">%1$s из %2$s</string>
+    <string name="muted">без звука</string>
+    <string name="mute_clip">Отключить звук этого клипа</string>
+    <string name="use_whole_clip">Использовать весь файл</string>
+    <string name="lossless_join">Быстрая склейка без потери качества</string>
+    <string name="lossless_join_hint">Эти файлы совместимы, склейка займёт секунды</string>
+    <string name="lossless_join_no">Только для целых файлов с одинаковым размером кадра и кодеком</string>
+    <string name="crossfade">Плавный переход</string>
+    <string name="different_shapes">Видео с другими пропорциями</string>
+    <string name="drag_to_reorder">Перетащите, чтобы изменить порядок</string>
+
+    <!-- Other tools -->
+    <string name="exact_speed">Точная скорость</string>
+    <string name="keep_pitch">Естественные голоса</string>
+    <string name="keep_pitch_hint">Иначе высота звука меняется вместе со скоростью</string>
+    <string name="smooth_slow">Более плавное замедление</string>
+    <string name="smooth_slow_hint">Добавляет промежуточные кадры</string>
+    <string name="reverse">В обратную сторону</string>
+    <string name="reverse_hint">Занимает больше времени, чем другие изменения</string>
+    <string name="split_into">Как разделить</string>
+    <string name="length_each">Длина каждой части</string>
+    <string name="equal_parts">Или на равные части</string>
+    <string name="number_of_files">Количество файлов</string>
+    <string name="webp_hint">У WebP лучше цвета и файл намного меньше. GIF работает везде.</string>
+    <string name="colours">Цвета</string>
+    <string name="repeat_forever">Повторять бесконечно</string>
+    <string name="frames_many">Много кадров</string>
+    <string name="frames_one">Один кадр</string>
+    <string name="frame_at">Кадр на</string>
+    <string name="frame_at_hint">Выберите место на шкале воспроизведения</string>
+    <string name="one_every">Один кадр каждые</string>
+    <string name="stabilize_hint">При сильном сглаживании кадр немного увеличивается</string>
+    <string name="watermark">Водяной знак</string>
+    <string name="opacity">Непрозрачность</string>
+    <string name="top_left">Сверху слева</string>
+    <string name="top_right">Сверху справа</string>
+    <string name="centre">По центру</string>
+    <string name="bottom_left">Снизу слева</string>
+    <string name="bottom_right">Снизу справа</string>
+    <string name="repair_note">Восстанавливает индекс и временные метки файла без перекодирования. Если этого мало, видео кодируется заново. Запись, индекс которой так и не был сохранён, восстановить нельзя.</string>
+    <string name="ffmpeg_command">Команда</string>
+    <string name="command_help">Укажите {in} для первого файла, {in2} для второго и {out} с расширением для результата, например {out}.mp4.</string>
+    <string name="examples">Примеры</string>
+    <string name="example_remux">Сменить только контейнер</string>
+    <string name="example_faststart">Быстрый старт видео в интернете</string>
+    <string name="example_av1">AV1 и Opus</string>
+    <string name="example_boomerang">Эффект бумеранга</string>
+
+    <!-- Queue -->
+    <string name="preparing">Подготовка…</string>
+    <string name="phase_analysing">Подбор лучших настроек…</string>
+    <string name="phase_finishing">Сохранение…</string>
+    <string name="time_left">Осталось %s</string>
+    <string name="eta_seconds">%d с</string>
+    <string name="eta_minutes">%d мин</string>
+    <string name="eta_hours">%1$d ч %2$d мин</string>
+    <string name="state_queued">Ожидает</string>
+    <string name="state_running">Выполняется</string>
+    <string name="state_paused">Пауза</string>
+    <string name="state_done">Готово</string>
+    <string name="state_kept">Оставлен оригинал</string>
+    <string name="state_failed">Ошибка</string>
+    <string name="state_cancelled">Отменено</string>
+    <string name="up_next">Далее</string>
+    <string name="finished">Завершённые</string>
+    <string name="move_up">Переместить вверх</string>
+    <string name="remove_from_list">Убрать из списка</string>
+    <string name="will_continue">Продолжится с места остановки</string>
+    <string name="queue_empty">Очередь пуста</string>
+    <string name="queue_empty_text">Здесь появятся файлы, которые вы конвертируете. Пока идёт обработка, из приложения можно выйти.</string>
+    <string name="cancel_all">Отменить всё</string>
+    <string name="cancel_all_title">Отменить всё?</string>
+    <string name="cancel_all_text">Готовые файлы сохранятся. Остальные не будут конвертированы.</string>
+    <string name="keep_going">Продолжить</string>
+    <string name="cancel_one_title">Остановить конвертацию?</string>
+    <string name="cancel_one_text">Ход выполнения будет потерян. Оригинал не изменится.</string>
+    <string name="clear_failed">Очистить</string>
+    <string name="battery_tip">Телефон может прервать долгую конвертацию ради экономии заряда. Чтобы этого не случилось, разрешите работу в фоне.</string>
+    <string name="battery_allow">Разрешить</string>
+    <string name="kept_original_short">Файл уже мал, оставлен оригинал</string>
+    <string name="kept_original_text">Результат занял бы около %1$s, а оригинал всего %2$s. Оригинал оставлен, новый файл не сохранён.</string>
+    <string name="compress_anyway">Всё равно сжать</string>
+    <string name="change_options">Изменить параметры</string>
+    <string name="retry_software">Попробовать программный</string>
+    <string name="technical_details">Технические сведения</string>
+    <string name="err_unknown">При конвертации произошла ошибка.</string>
+    <string name="err_space">Недостаточно места. Удалите ненужные файлы и повторите попытку.</string>
+    <string name="err_no_video">В этом файле нет видео.</string>
+    <string name="err_no_audio">В этом файле нет звука.</string>
+    <string name="err_unreadable">Файл удалён, или у приложения больше нет к нему доступа. Выберите его снова.</string>
+    <string name="err_corrupt">Файл повреждён или записан не полностью.</string>
+    <string name="err_unsupported">Кодек этого файла не поддерживается.</string>
+    <string name="err_target">Этот размер слишком мал для такого длинного видео. Выберите больше.</string>
+    <string name="err_nothing">Сохранять будет нечего. Измените выбор.</string>
+    <string name="err_two_files">Для склейки нужны хотя бы два файла.</string>
+    <string name="err_command">Команда не завершена.</string>
+    <string name="err_save">Не удалось сохранить результат. Проверьте папку в настройках.</string>
+
+    <!-- Results -->
+    <string name="library_empty">Пока пусто</string>
+    <string name="library_empty_text">Здесь появится всё, что вы создадите.</string>
+    <string name="open_with">Открыть с помощью</string>
+    <string name="use_in_tool">Открыть в другом инструменте</string>
+    <string name="delete_title">Удалить?</string>
+    <string name="delete_original">Удалить оригинал</string>
+    <string name="delete_original_hint">Освобождает место, занятое старым файлом</string>
+    <string name="delete_original_text">Файл «%s» будет удалён с телефона. Сначала проверьте результат: отменить удаление нельзя.</string>
+    <string name="delete_failed">Android не разрешил удалить этот файл</string>
+    <string name="rename_failed">Не удалось переименовать. Возможно, имя уже занято.</string>
+    <string name="saved_in">Сохранено в</string>
+    <string name="took">Время обработки</string>
+    <string name="fell_back">Видеочип не справился с этим файлом, поэтому он был сконвертирован программно.</string>
+    <string name="no_app">Нет приложения для этого файла</string>
+
+    <!-- File details -->
+    <string name="container">Контейнер</string>
+    <string name="duration">Длительность</string>
+    <string name="bitrate">Битрейт</string>
+    <string name="chapters">Главы</string>
+    <string name="tags">Теги</string>
+    <string name="codec">Кодек</string>
+    <string name="profile">Профиль</string>
+    <string name="rotation">Поворот</string>
+    <string name="variable">переменная</string>
+    <string name="colour_depth">Глубина цвета</string>
+    <string name="colour_space">Цветовое пространство</string>
+    <string name="dynamic_range">Динамический диапазон</string>
+    <string name="scan">Развёртка</string>
+    <string name="interlaced">Чересстрочная</string>
+
+    <!-- Settings -->
+    <string name="saving">Сохранение</string>
+    <string name="save_to">Куда сохранять</string>
+    <string name="save_default">Movies и Music</string>
+    <string name="save_default_hint">В папке Codeclyra</string>
+    <string name="save_next">Рядом с оригиналом</string>
+    <string name="save_next_hint">Если Android разрешает туда запись</string>
+    <string name="save_folder">Выбрать папку…</string>
+    <string name="save_folder_hint">Любая папка, в том числе на SD-карте</string>
+    <string name="name_pattern">Имя новых файлов</string>
+    <string name="keep_dates">Сохранять исходную дату</string>
+    <string name="keep_dates_hint">Результат будет рядом с оригиналом в галерее</string>
+    <string name="converting">Конвертация</string>
+    <string name="profiles">Профили</string>
+    <string name="profile_name">Название профиля</string>
+    <string name="save_profile">Сохранить текущие параметры</string>
+    <string name="manage_profiles">Управление профилями</string>
+    <string name="delete_profile">Удалить профиль?</string>
+    <string name="no_profiles">Профилей пока нет</string>
+    <string name="no_profiles_text">Настройте конвертацию и нажмите на звёздочку, чтобы сохранить параметры на будущее.</string>
+    <string name="use_by_default">Использовать по умолчанию</string>
+    <string name="use_by_default_hint">Новые конвертации начнутся с этих параметров</string>
+    <string name="remember_options">Запоминать последние параметры</string>
+    <string name="remember_options_hint">Инструменты открываются с прежними параметрами</string>
+    <string name="keep_screen_on">Не выключать экран при конвертации</string>
+    <string name="result_sound">Звук по завершении</string>
+    <string name="background_work">Работа в фоне</string>
+    <string name="background_work_hint">Долгие конвертации завершаются и при выключенном экране</string>
+    <string name="allowed">Разрешена</string>
+    <string name="restricted">Ограничена</string>
+    <string name="appearance">Оформление</string>
+    <string name="theme">Тема</string>
+    <string name="theme_system">Как на телефоне</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="dynamic_colour">Цвета обоев</string>
+    <string name="dynamic_colour_hint">В тон остальному интерфейсу телефона</string>
+    <string name="about">О приложении</string>
+    <string name="share_app">Рассказать другу</string>
+    <string name="share_app_text">Я сжимаю и конвертирую видео на телефоне с помощью Codeclyra. Работает без интернета.</string>
+    <string name="privacy">Конфиденциальность</string>
+    <string name="version">Версия</string>
+    <string name="hw_codecs">Видеочип: %s</string>
+    <string name="no_hw">Нет аппаратного кодировщика</string>
+    <string name="licences">Лицензии открытого ПО</string>
+    <string name="show_gpl">Прочитать лицензию</string>
+
+    <!-- Notifications -->
+    <string name="channel_progress">Ход конвертации</string>
+    <string name="channel_results">Завершённые конвертации</string>
+    <string name="waiting_title">Конвертация ждёт продолжения</string>
+    <string name="waiting_text">Откройте приложение, чтобы продолжить с места остановки.</string>
+
+    <string-array name="help_questions">
+        <item>Как работает умное сжатие?</item>
+        <item>Почему остался оригинал?</item>
+        <item>Какой формат выбрать?</item>
+        <item>Результат не воспроизводится. Что делать?</item>
+        <item>Как ускорить конвертацию?</item>
+        <item>Можно ли выйти из приложения во время работы?</item>
+        <item>Что будет, если телефон перезагрузится?</item>
+        <item>Я не вижу файл в списке</item>
+        <item>Почему при быстрой обрезке видео начинается чуть раньше?</item>
+        <item>Где сохраняются результаты?</item>
+        <item>Что значит «повреждён или записан не полностью»?</item>
+        <item>Какие настройки подойдут для телевизора или DVD-плеера?</item>
+    </string-array>
+    <string-array name="help_answers">
+        <item>Приложение кодирует несколько коротких фрагментов видео, сравнивает их с оригиналом с помощью модели человеческого зрения и выбирает самое сильное сжатие, при котором сохраняется нужное качество. Простые видео сильно уменьшаются, а сложные сохраняют необходимые детали.</item>
+        <item>Некоторые видео, например из мессенджеров, уже сильно сжаты. После повторного кодирования они стали бы больше или заметно хуже, поэтому приложение их не трогает. Это можно отключить в разделе «Дополнительно».</item>
+        <item>MP4 с H.264 воспроизводится почти везде. Выбирайте HEVC, если нужны файлы поменьше для новых устройств, и AV1, если нужны самые маленькие файлы для современных. MKV лучше всего подходит для нескольких аудиодорожек и субтитров.</item>
+        <item>Скорее всего, плеер не поддерживает кодек. Конвертируйте ещё раз в MP4 с видео H.264 и звуком AAC: этот вариант воспроизводят почти все устройства.</item>
+        <item>Используйте аппаратный кодировщик, выберите «Оставить как есть», если нужно сменить только тип файла, или уменьшите разрешение. Для обрезки и склейки включите быстрый вариант.</item>
+        <item>Да. Конвертация продолжается в фоне, а её ход виден в уведомлении. Некоторые телефоны останавливают фоновые приложения ради экономии заряда. Чтобы этого не происходило, разрешите работу в фоне в настройках.</item>
+        <item>Длинные видео во время конвертации сохраняются короткими фрагментами. Когда вы снова откроете приложение, оно продолжит с последнего готового фрагмента.</item>
+        <item>Android показывает в списке только знакомые ему типы файлов. Через «Обзор» доступны все файлы, включая VOB, MTS, FLV и DAV.</item>
+        <item>Без перекодирования видео может начинаться только с полного кадра, а такие кадры встречаются раз в несколько секунд. Чтобы начать точно с нужного кадра, отключите быструю обрезку.</item>
+        <item>В папке Codeclyra внутри Movies, Music или Pictures. В настройках можно выбрать другую папку, в том числе на SD-карте.</item>
+        <item>Вероятно, запись прервалась до завершения, например из-за разряженной батареи. В файле нет индекса, и восстановить его невозможно.</item>
+        <item>Многие телевизоры воспроизводят MP4 с H.264 и AAC. DVD-плеерам и старым телевизорам нужен MPG или VOB с видео MPEG-2 и звуком AC-3.</item>
+    </string-array>
+    <!-- Added later -->
+    <string name="about_size">Около %s</string>
+    <string name="priority">Что важнее всего?</string>
+    <string name="prio_fast">Скорость</string>
+    <string name="prio_fast_hint">Работает на видеочипе. Воспроизводится на большинстве устройств с 2016 года.</string>
+    <string name="prio_small">Самый маленький файл</string>
+    <string name="prio_small_hint">Часто вдвое меньше, но намного дольше. Нужен современный плеер.</string>
+    <string name="prio_compatible">Работает везде</string>
+    <string name="prio_compatible_hint">Для старых телефонов, телевизоров и компьютеров. Файлы больше.</string>
+    <string name="saved_elsewhere">Не удалось сохранить в выбранное место. Файл находится в %s.</string>
+    <string name="update_profile">Обновить «%s»</string>
+    <string name="not_now">Не сейчас</string>
+    <string name="move_down">Переместить вниз</string>
+    <string name="sort_ascending">По возрастанию</string>
+    <string name="sort_descending">По убыванию</string>
+    <string name="ready_setups">Готовые настройки</string>
+    <string name="ready_setups_hint">Для мессенджеров, телевизоров, старых плееров и не только</string>
+    <string name="preset_chat">Мессенджеры</string>
+    <string name="preset_chat_hint">До 16 МБ, 720p</string>
+    <string name="preset_mail">Почта</string>
+    <string name="preset_mail_hint">До 25 МБ, 720p</string>
+    <string name="preset_story">История или короткое видео</string>
+    <string name="preset_story_hint">На весь экран телефона, 1080×1920</string>
+    <string name="preset_tv">Телевизор и компьютер</string>
+    <string name="preset_tv_hint">Работает почти везде, до 1080p</string>
+    <string name="preset_old_tv">Старый телевизор или DVD</string>
+    <string name="preset_old_tv_hint">AVI с Xvid и MP3, 480p</string>
+    <string name="preset_old_phone">Старый телефон</string>
+    <string name="preset_old_phone_hint">3GP, 240p</string>
+    <string name="preset_archive">Архив</string>
+    <string name="preset_archive_hint">Самый маленький файл без видимых отличий. Медленно.</string>
+    <string name="preset_editing">Монтаж видео</string>
+    <string name="preset_editing_hint">ProRes для компьютера. Очень большой.</string>
+    <string name="preset_music">Музыка</string>
+    <string name="preset_music_hint">MP3, 320 кбит/с</string>
+    <string name="preset_voice">Запись голоса</string>
+    <string name="preset_voice_hint">Небольшой и чёткий, ровная громкость</string>
+    <string name="preset_lossless">Без потерь</string>
+    <string name="preset_lossless_hint">FLAC, качество не теряется</string>
+    <string name="delete_originals">Удалить оригиналы</string>
+    <string name="licences_text">Codeclyra преобразует файлы с помощью FFmpeg, который работает как отдельная программа. Эта сборка FFmpeg включает x264, x265 и vid.stab, поэтому распространяется по лицензии GNU General Public License версии 2 или новее, и вы можете запросить её исходный код.</string>
+    <plurals name="originals_left"><item quantity="one">На телефоне остался %1$d оригинал (%2$s).</item><item quantity="few">На телефоне осталось %1$d оригинала (%2$s).</item><item quantity="many">На телефоне осталось %1$d оригиналов (%2$s).</item><item quantity="other">На телефоне осталось %1$d оригинала (%2$s).</item></plurals>
+    <plurals name="delete_originals_text"><item quantity="one">Сжатые видео сохранятся. %d оригинал нельзя будет восстановить.</item><item quantity="few">Сжатые видео сохранятся. %d оригинала нельзя будет восстановить.</item><item quantity="many">Сжатые видео сохранятся. %d оригиналов нельзя будет восстановить.</item><item quantity="other">Сжатые видео сохранятся. %d оригинала нельзя будет восстановить.</item></plurals>
+
+    <!-- About and updates -->
+    <string name="about_hint">Обновления, исходный код и связь</string>
+    <string name="about_text">Конвертирует, сжимает и редактирует видео и музыку на телефоне. Бесплатно, с открытым кодом и без рекламы.</string>
+    <string name="updates">Обновления</string>
+    <string name="update">Обновить</string>
+    <string name="update_check">Проверить обновления</string>
+    <string name="update_checking">Проверка…</string>
+    <string name="update_none">У вас самая новая версия</string>
+    <string name="update_offline">Не удалось проверить. Есть ли интернет?</string>
+    <string name="update_auto">Проверять автоматически</string>
+    <string name="update_auto_hint">Раз в день. О вас и ваших файлах ничего не отправляется.</string>
+    <string name="update_available">Доступна версия %s</string>
+    <string name="update_download">Скачать и установить (%s)</string>
+    <string name="update_downloading">%1$s из %2$s</string>
+    <string name="update_download_failed">Загрузка не завершилась. Попробуйте ещё раз.</string>
+    <string name="update_install">Установить</string>
+    <string name="update_installing">Установка. Приложение ненадолго закроется.</string>
+    <string name="update_allow">Разрешить установку</string>
+    <string name="update_allow_hint">Android один раз попросит разрешение, чтобы Codeclyra мог устанавливать свои обновления.</string>
+    <string name="update_busy">Обновление подождёт, пока закончатся конвертации.</string>
+    <string name="update_install_failed">Android не смог установить обновление. Попробуйте ещё раз.</string>
+    <string name="update_signature">Эта версия подписана другим ключом и не может заменить вашу. Скачайте её с сайта и установите после удаления этой.</string>
+    <string name="open_website">Открыть сайт</string>
+    <string name="update_done">Обновлено до версии %s</string>
+    <string name="update_done_text">Нажмите, чтобы открыть Codeclyra</string>
+    <string name="whats_new">Что нового</string>
+    <string name="source_code">Исходный код</string>
+    <string name="report_problem">Сообщить о проблеме</string>
+    <string name="report_problem_hint">Или предложить что-то новое</string>
+    <string name="developer">Разработчик</string>
+    <string name="this_phone">Этот телефон</string>
+    <string name="licences_own">Codeclyra — свободная программа под лицензией GNU GPL версии 3. Исходный код приложения и его FFmpeg есть на GitHub.</string>
+    <string name="privacy_text">Ваши файлы никогда не покидают этот телефон. Без рекламы, слежки и аккаунта. Интернет нужен только для поиска новых версий.</string>
+</resources>

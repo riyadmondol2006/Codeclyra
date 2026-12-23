@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation and common actions -->
+    <string name="tab_tools">Alat</string>
+    <string name="tab_queue">Antrean</string>
+    <string name="tab_library">Koleksi</string>
+    <string name="back">Kembali</string>
+    <string name="next">Berikutnya</string>
+    <string name="cancel">Batal</string>
+    <string name="save">Simpan</string>
+    <string name="set">Setel</string>
+    <string name="stop">Hentikan</string>
+    <string name="pause">Jeda</string>
+    <string name="resume">Lanjutkan</string>
+    <string name="play">Putar</string>
+    <string name="retry">Coba lagi</string>
+    <string name="remove">Hapus</string>
+    <string name="change">Ubah</string>
+    <string name="clear">Hapus</string>
+    <string name="copy">Salin</string>
+    <string name="copied">Disalin</string>
+    <string name="share">Bagikan</string>
+    <string name="delete">Hapus</string>
+    <string name="rename">Ganti nama</string>
+    <string name="search">Telusuri</string>
+    <string name="search_hint">Nama file</string>
+    <string name="sort">Urutkan</string>
+    <string name="sort_date">Tanggal</string>
+    <string name="sort_name">Nama</string>
+    <string name="sort_size">Ukuran</string>
+    <string name="sort_duration">Durasi</string>
+    <string name="change_view">Beralih antara petak dan daftar</string>
+    <string name="select_all">Pilih semua</string>
+    <string name="clear_selection">Hapus pilihan</string>
+    <string name="settings">Setelan</string>
+    <string name="help">Bantuan</string>
+    <string name="all">Semua</string>
+    <string name="off">Nonaktif</string>
+    <string name="light">Ringan</string>
+    <string name="medium">Sedang</string>
+    <string name="strong">Kuat</string>
+    <string name="free">Bebas</string>
+    <string name="custom">Kustom</string>
+    <string name="original">Asli</string>
+    <string name="automatic">Otomatis</string>
+    <string name="recommended">Disarankan</string>
+    <string name="fastest">Tercepat</string>
+    <string name="text">Teks</string>
+    <string name="image">Gambar</string>
+    <string name="seconds">Detik</string>
+    <string name="name">Nama</string>
+    <string name="file">File</string>
+    <string name="video">Video</string>
+    <string name="videos">Video</string>
+    <string name="audio">Audio</string>
+    <string name="pictures">Gambar</string>
+    <string name="subtitles">Subtitel</string>
+    <string name="size">Ukuran</string>
+    <string name="width">Lebar</string>
+    <string name="height">Tinggi</string>
+    <string name="speed">Kecepatan</string>
+    <string name="quality">Kualitas</string>
+    <string name="position">Posisi</string>
+    <string name="strength">Kekuatan</string>
+    <string name="language">Bahasa</string>
+
+    <!-- Home -->
+    <string name="recent">Hasil terbaru</string>
+    <string name="group_video">Edit video</string>
+    <string name="group_audio">Audio</string>
+    <string name="group_files">File</string>
+    <string name="choose_tool">Pilih alat</string>
+
+    <!-- Tools -->
+    <string name="tool_compress">Kompres</string>
+    <string name="tool_compress_hint">File lebih kecil, tampilan sama</string>
+    <string name="tool_convert">Konversi</string>
+    <string name="tool_convert_hint">MP4, MKV, MOV, dan lainnya</string>
+    <string name="tool_extract_audio">Video ke audio</string>
+    <string name="tool_extract_audio_hint">Simpan suara sebagai MP3, M4A, dan lainnya</string>
+    <string name="tool_trim_video">Potong video</string>
+    <string name="tool_trim_video_hint">Simpan atau buang bagian tertentu</string>
+    <string name="tool_merge_video">Gabungkan video</string>
+    <string name="tool_merge_video_hint">Berurutan atau berdampingan</string>
+    <string name="tool_crop">Pangkas</string>
+    <string name="tool_crop_hint">Buang bagian tepi gambar</string>
+    <string name="tool_speed">Ubah kecepatan</string>
+    <string name="tool_speed_hint">Gerak lambat, dipercepat, mundur</string>
+    <string name="tool_split">Bagi video</string>
+    <string name="tool_split_hint">Untuk story dan status</string>
+    <string name="tool_gif">Buat GIF</string>
+    <string name="tool_gif_hint">GIF atau WebP animasi</string>
+    <string name="tool_frames">Simpan gambar</string>
+    <string name="tool_frames_hint">Ubah frame menjadi foto</string>
+    <string name="tool_stabilize">Stabilkan video</string>
+    <string name="tool_stabilize_hint">Redam guncangan kamera</string>
+    <string name="tool_subtitles">Subtitel</string>
+    <string name="tool_subtitles_hint">Tambahkan sebagai trek atau di atas gambar</string>
+    <string name="tool_watermark">Watermark</string>
+    <string name="tool_watermark_hint">Tambahkan teks atau logo Anda</string>
+    <string name="tool_replace_audio">Tambahkan musik</string>
+    <string name="tool_replace_audio_hint">Ganti atau campur suaranya</string>
+    <string name="tool_convert_audio">Konversi audio</string>
+    <string name="tool_convert_audio_hint">MP3, M4A, WAV, FLAC, dan lainnya</string>
+    <string name="tool_trim_audio">Potong audio</string>
+    <string name="tool_trim_audio_hint">Buat nada dering atau buang bagian tertentu</string>
+    <string name="tool_merge_audio">Gabungkan audio</string>
+    <string name="tool_merge_audio_hint">Satukan rekaman dalam satu file</string>
+    <string name="tool_clean_audio">Hilangkan derau</string>
+    <string name="tool_clean_audio_hint">Desis berkurang, volume merata</string>
+    <string name="tool_tags">Edit tag</string>
+    <string name="tool_tags_hint">Judul, artis, gambar sampul</string>
+    <string name="tool_repair">Perbaiki file</string>
+    <string name="tool_repair_hint">Untuk video yang tidak bisa diputar atau digeser</string>
+    <string name="tool_command">Perintah FFmpeg</string>
+    <string name="tool_command_hint">Jalankan perintah Anda sendiri</string>
+    <string name="tool_info">Detail file</string>
+
+    <!-- Main button of each tool -->
+    <string name="action_extract">Simpan audio</string>
+    <string name="action_cut">Potong</string>
+    <string name="action_merge">Gabungkan</string>
+    <string name="action_crop">Pangkas</string>
+    <string name="action_split">Bagi</string>
+    <string name="action_create">Buat</string>
+    <string name="action_save_pictures">Simpan gambar</string>
+    <string name="action_repair">Perbaiki</string>
+    <string name="action_run">Jalankan</string>
+
+    <!-- Picking files -->
+    <string name="recent_files">Terbaru</string>
+    <string name="folders">Folder</string>
+    <string name="browse">Jelajahi</string>
+    <string name="browse_files">Jelajahi file</string>
+    <string name="system_picker">Pilih dari galeri</string>
+    <string name="allow_access">Izinkan akses</string>
+    <string name="open_settings">Buka setelan</string>
+    <string name="access_title_video">Lihat video Anda di sini</string>
+    <string name="access_title_audio">Lihat audio Anda di sini</string>
+    <string name="access_text">Izinkan akses untuk menampilkan daftar file di ponsel ini, atau pilih file satu per satu tanpa memberi akses. Tidak ada yang diupload.</string>
+    <string name="partial_access">Hanya video yang Anda pilih yang ditampilkan.</string>
+    <string name="choose_more">Pilih lainnya</string>
+    <string name="nothing_found">Tidak ada file di sini</string>
+    <string name="nothing_found_text">Beberapa jenis, seperti VOB atau MTS, disembunyikan oleh Android. Buka Jelajahi untuk menemukannya.</string>
+    <string name="no_match">Tidak ada yang cocok</string>
+    <string name="no_match_text">Coba nama yang lebih pendek.</string>
+    <string name="add_files">Tambahkan file</string>
+    <plurals name="files"><item quantity="other">%d file</item></plurals>
+    <plurals name="files_selected"><item quantity="other">%d dipilih</item></plurals>
+    <plurals name="skipping_files"><item quantity="other">%d file tidak dapat dibaca dan akan dilewati.</item></plurals>
+    <plurals name="start_many"><item quantity="other">Mulai %d file</item></plurals>
+    <plurals name="more_waiting"><item quantity="other">%d lagi menunggu</item></plurals>
+    <plurals name="delete_text"><item quantity="other">%d file akan dihapus dari ponsel Anda. Tindakan ini tidak dapat diurungkan.</item></plurals>
+
+    <!-- Editor -->
+    <string name="reading_file">Membaca file…</string>
+    <string name="cannot_open">Tidak dapat membaca file ini</string>
+    <string name="cannot_open_text">File mungkin rusak, tidak lengkap, atau bukan file video atau audio.</string>
+    <string name="more_options">Opsi lainnya</string>
+    <string name="percent_smaller">%d%% lebih kecil</string>
+    <string name="percent_larger">%d%% lebih besar</string>
+    <string name="smart_footer">Sekarang %s. Ukuran akhir ditentukan saat analisis.</string>
+    <string name="preview_unavailable">Android tidak dapat memutar format ini, tetapi konversi tetap bisa dilakukan.</string>
+    <string name="need_audio_file">Tambahkan file audio dahulu</string>
+    <string name="need_subtitle_file">Tambahkan subtitel dahulu</string>
+    <string name="need_watermark">Tambahkan teks atau gambar dahulu</string>
+    <string name="need_command">Perintah memerlukan {in} dan {out}</string>
+    <string name="need_target">Pilih ukuran dahulu</string>
+
+    <!-- Quality -->
+    <string name="how_small">Seberapa kecil?</string>
+    <string name="rate_smart">Cerdas</string>
+    <string name="rate_target">Ukuran file</string>
+    <string name="rate_quality">Kualitas</string>
+    <string name="rate_bitrate">Bitrate</string>
+    <string name="smart_identical">Tampak identik</string>
+    <string name="smart_identical_hint">Tidak terlihat bedanya, bahkan dari dekat</string>
+    <string name="smart_great">Sangat bagus</string>
+    <string name="smart_great_hint">Paling seimbang untuk disimpan dan dibagikan</string>
+    <string name="smart_small">Lebih kecil</string>
+    <string name="smart_small_hint">Sedikit kurang tajam di layar besar</string>
+    <string name="smart_tiny">Terkecil</string>
+    <string name="smart_tiny_hint">Penurunan terlihat, untuk pesan singkat</string>
+    <string name="test_quality">Pratinjau hasil</string>
+    <string name="testing">Menguji cuplikan singkat…</string>
+    <string name="test_failed">Pengujian tidak berhasil untuk video ini. Anda tetap bisa memulai.</string>
+    <string name="test_result">Sekitar %1$d%% lebih kecil. Kualitas %2$d dari 100: %3$s.</string>
+    <string name="already_small">Video ini sudah terkompresi dengan baik. Jika diperkecil lagi, kualitasnya akan terlihat menurun.</string>
+    <string name="quality_score">Kualitas %1$d dari 100: %2$s</string>
+    <string name="score_identical">tampak identik</string>
+    <string name="score_great">tampak sangat bagus</string>
+    <string name="score_good">tampak bagus</string>
+    <string name="score_soft">sedikit kurang tajam</string>
+    <string name="score_poor">penurunan terlihat</string>
+    <string name="smaller_file">File lebih kecil</string>
+    <string name="better_picture">Gambar lebih baik</string>
+    <string name="better_sound">Suara lebih baik</string>
+    <string name="no_larger_than">Maksimal</string>
+    <string name="target_hint">Mengenkode dua kali dan memeriksa hasilnya agar sesuai batas upload</string>
+    <string name="share_of_original">Persentase dari aslinya</string>
+    <string name="share_each_hint">Setiap file punya batas sendiri</string>
+    <string name="video_bitrate">Bitrate video</string>
+    <string name="before">Sebelum</string>
+    <string name="after">Sesudah</string>
+    <string name="compare">Bandingkan dengan aslinya</string>
+    <string name="compare_desc">Sebelum dan sesudah. Tarik untuk membandingkan.</string>
+    <string name="compare_failed">Tidak dapat memuat kedua gambar</string>
+    <string name="show_video">Tampilkan video</string>
+
+    <!-- Formats and codecs -->
+    <string name="save_as">Simpan sebagai</string>
+    <string name="all_formats">Semua format</string>
+    <string name="keep_as_is">Biarkan apa adanya</string>
+    <string name="video_codec">Codec video</string>
+    <string name="audio_codec">Codec audio</string>
+    <string name="codec_copy">Disalin tanpa penurunan kualitas</string>
+    <string name="codec_h264">Dapat diputar hampir di mana saja. File lebih besar daripada codec baru.</string>
+    <string name="codec_hevc">Sekitar sepertiga lebih kecil dari H.264. Dapat diputar di sebagian besar perangkat sejak 2016.</string>
+    <string name="codec_av1">File terkecil. Memerlukan ponsel, browser, atau TV terbaru.</string>
+    <string name="codec_vp9">Cocok untuk web dan YouTube. Proses encoding lambat.</string>
+    <string name="codec_vp8">Untuk pemutar web lama. File lebih besar.</string>
+    <string name="codec_mpeg4">Untuk ponsel dan pemutar lama. File lebih besar.</string>
+    <string name="codec_xvid">Untuk DivX dan pemutar media lama.</string>
+    <string name="codec_mpeg2">Untuk pemutar DVD dan TV. File besar.</string>
+    <string name="codec_mpeg1">Untuk pemutar yang sangat lama. File besar.</string>
+    <string name="codec_h263">Untuk ponsel generasi awal. Kualitas rendah.</string>
+    <string name="codec_wmv">Untuk pemutar Windows lama.</string>
+    <string name="codec_flv1">Untuk pemutar Flash lama. Kualitas rendah.</string>
+    <string name="codec_prores">Untuk mengedit di komputer. File sangat besar.</string>
+    <string name="acodec_aac">Kualitas baik dan dapat diputar di mana saja</string>
+    <string name="acodec_mp3">Dapat diputar di mana saja, termasuk pemutar lama</string>
+    <string name="acodec_opus">Kualitas terbaik pada ukuran kecil. Perlu pemutar yang lebih baru.</string>
+    <string name="acodec_vorbis">Format terbuka untuk OGG dan WebM</string>
+    <string name="acodec_ac3">Suara surround untuk TV dan receiver</string>
+    <string name="acodec_mp2">Untuk DVD dan siaran</string>
+    <string name="acodec_flac">Lossless dan sekitar separuh ukuran WAV</string>
+    <string name="acodec_alac">Lossless untuk perangkat Apple</string>
+    <string name="acodec_pcm">Tanpa kompresi. File sangat besar.</string>
+    <string name="acodec_wma">Untuk pemutar Windows lama</string>
+    <string name="acodec_none">Menyimpan video tanpa suara</string>
+    <string name="no_audio">Tanpa audio</string>
+    <string name="encoder">Encoder</string>
+    <string name="encoder_auto">Otomatis</string>
+    <string name="encoder_auto_hint">Memakai chip video ponsel jika memungkinkan</string>
+    <string name="encoder_hw">Hardware</string>
+    <string name="encoder_hw_hint">Jauh lebih cepat dan hemat baterai</string>
+    <string name="encoder_sw">Software</string>
+    <string name="encoder_sw_hint">Lebih lambat, tetapi file lebih kecil dengan kualitas sama</string>
+    <string name="effort">Intensitas encoding</string>
+    <string name="effort_hint">Makin tinggi, makin lama prosesnya dan makin kecil filenya</string>
+    <string name="effort_ultrafast">Minimal</string>
+    <string name="effort_veryfast">Rendah</string>
+    <string name="effort_fast">Normal</string>
+    <string name="effort_medium">Tinggi</string>
+    <string name="effort_slow">Sangat tinggi</string>
+    <string name="effort_veryslow">Maksimal</string>
+    <string name="h264_profile">Profil H.264</string>
+    <string name="h264_profile_hint">Profil lebih rendah dapat diputar di perangkat lama</string>
+    <string name="h264_high_hint">File terkecil. Dapat diputar hampir di mana saja.</string>
+    <string name="h264_high42_hint">Untuk perangkat yang meminta level 4.2 atau lebih rendah</string>
+    <string name="h264_main_hint">Untuk TV dan tablet lama</string>
+    <string name="h264_baseline_hint">Untuk ponsel dan pemutar paling lama. File terbesar.</string>
+    <string name="ten_bit">Warna 10-bit</string>
+    <string name="ten_bit_hint">Gradasi lebih halus. Beberapa perangkat lama tidak dapat memutarnya.</string>
+    <string name="hdr_video">Video %s</string>
+    <string name="hdr_hint">Warna standar tampak benar di semua layar</string>
+    <string name="hdr_keep">Pertahankan HDR</string>
+    <string name="hdr_sdr">Warna standar</string>
+
+    <!-- Size and picture -->
+    <string name="resolution">Resolusi</string>
+    <string name="upscale_hint">Lebih besar dari aslinya, tetapi detail tidak bertambah</string>
+    <string name="frame_rate">Kecepatan frame</string>
+    <string name="custom_size">Ukuran kustom</string>
+    <string name="keep_shape">Pertahankan proporsi</string>
+    <string name="shape">Rotasi dan rasio</string>
+    <string name="rotate_left">Putar ke kiri</string>
+    <string name="rotate_right">Putar ke kanan</string>
+    <string name="flip_h">Cerminkan kiri ke kanan</string>
+    <string name="flip_v">Cerminkan atas ke bawah</string>
+    <string name="aspect_ratio">Rasio aspek</string>
+    <string name="fill_space">Ruang kosong</string>
+    <string name="fit_bars">Bilah hitam</string>
+    <string name="fit_blur">Latar buram</string>
+    <string name="fit_crop">Zoom hingga penuh</string>
+    <string name="fit_stretch">Regangkan</string>
+    <string name="picture">Gambar</string>
+    <string name="brightness">Kecerahan</string>
+    <string name="contrast">Kontras</string>
+    <string name="saturation">Saturasi</string>
+    <string name="reduce_noise">Kurangi bintik</string>
+    <string name="reduce_noise_hint">Membersihkan bintik pada video malam sekaligus memperkecil filenya</string>
+    <string name="sharpen">Pertajam</string>
+    <string name="deinterlace">Hilangkan garis sisir</string>
+    <string name="deinterlace_hint">Untuk rekaman TV dan camcorder lama</string>
+    <string name="deinterlace_needed">Video ini interlaced, jadi aktifkan opsi ini</string>
+    <string name="fade_in">Fade in</string>
+    <string name="fade_out">Fade out</string>
+    <string name="crop_to">Pangkas ke</string>
+    <string name="crop_desc">Bingkai pangkas. Tarik sudutnya atau geser bingkainya.</string>
+    <string name="result_size">Hasil</string>
+
+    <!-- Audio -->
+    <string name="bitrate_mode">Mode bitrate</string>
+    <string name="bitrate_mode_hint">Variabel menghasilkan suara lebih baik pada ukuran yang sama</string>
+    <string name="cbr">Konstan</string>
+    <string name="vbr">Variabel</string>
+    <string name="audio_bitrate">Bitrate audio</string>
+    <string name="sample_rate">Frekuensi sampel</string>
+    <string name="channels">Saluran</string>
+    <string name="mono">Mono</string>
+    <string name="stereo">Stereo</string>
+    <string name="surround51">Surround 5.1</string>
+    <string name="surround71">Surround 7.1</string>
+    <string name="volume">Volume</string>
+    <string name="volume_boost">Bagian yang keras dibatasi agar tidak pecah</string>
+    <string name="sound">Suara</string>
+    <string name="clean_up">Pembersihan</string>
+    <string name="audio_noise_hint">Menghilangkan desis, dengung, dan suara kipas yang konstan</string>
+    <string name="even_loudness">Ratakan volume</string>
+    <string name="even_loudness_hint">Rekaman pelan dan keras menjadi sama kerasnya</string>
+    <string name="trim_silence">Hapus bagian hening</string>
+    <string name="trim_silence_hint">Memotong jeda yang lebih dari setengah detik</string>
+    <string name="music">Musik</string>
+    <string name="music_hint">File audio apa pun, atau suara dari video lain</string>
+    <string name="original_sound">Suara asli</string>
+    <string name="new_sound">Suara tambahan</string>
+    <string name="loop_music">Ulangi sampai selesai</string>
+    <string name="loop_music_hint">Jika musik lebih pendek dari video</string>
+
+    <!-- Tracks and tags -->
+    <string name="audio_track">Trek audio</string>
+    <string name="audio_tracks">Trek audio</string>
+    <string name="track_n">Trek %d</string>
+    <string name="add_audio_file">Tambahkan file audio</string>
+    <string name="add_subtitle_file">Tambahkan file subtitel</string>
+    <string name="one_audio_only">File %s hanya dapat memuat satu trek audio</string>
+    <string name="no_subs_in_format">File %s tidak dapat memuat subtitel</string>
+    <string name="use_mkv">Gunakan MKV</string>
+    <string name="subs_need_mkv">Subtitel gambar memerlukan file MKV</string>
+    <string name="no_text_subs">File %s hanya dapat memuat subtitel gambar dari DVD</string>
+    <string name="tracks">Trek</string>
+    <string name="all_audio">Simpan semua trek audio</string>
+    <string name="all_audio_hint">Jika tidak, hanya trek utama setiap file</string>
+    <string name="all_subtitles">Simpan semua subtitel</string>
+    <string name="all_subtitles_hint">Semua yang dapat dimuat file %s</string>
+    <string name="track_tags">Nama dan bahasa</string>
+    <string name="how_shown">Cara ditampilkan</string>
+    <string name="subs_track">Dapat dinonaktifkan</string>
+    <string name="subs_track_hint">Disimpan sebagai trek. Video tidak dienkode ulang.</string>
+    <string name="subs_burn">Selalu terlihat</string>
+    <string name="subs_burn_hint">Menyatu dengan gambar, jadi muncul di semua pemutar</string>
+    <string name="no_language">Bahasa belum disetel</string>
+    <string name="language_code">Kode, misalnya id atau ind</string>
+    <string name="file_details">Tag</string>
+    <string name="keep_metadata">Pertahankan tanggal, lokasi, dan tag</string>
+    <string name="keep_metadata_hint">Agar hasilnya terurut dengan benar di galeri</string>
+    <string name="remove_location">Hapus lokasi</string>
+    <string name="remove_location_hint">Menghapus posisi GPS sebelum Anda membagikan</string>
+    <string name="remove_all_tags">Hapus semua tag</string>
+    <string name="remove_all_tags_hint">Tanggal, lokasi, perangkat, dan judul</string>
+    <string name="tag_title">Judul</string>
+    <string name="tag_artist">Artis</string>
+    <string name="tag_album">Album</string>
+    <string name="tag_album_artist">Artis album</string>
+    <string name="tag_genre">Genre</string>
+    <string name="tag_year">Tahun</string>
+    <string name="tag_track">Nomor trek</string>
+    <string name="tag_composer">Komposer</string>
+    <string name="tag_comment">Komentar</string>
+    <string name="tag_copyright">Hak cipta</string>
+    <string name="cover">Gambar sampul</string>
+    <string name="choose_picture">Pilih gambar</string>
+
+    <!-- Output -->
+    <string name="output">Hasil</string>
+    <string name="file_name">Nama file</string>
+    <string name="name_prefix">Nama untuk semua file</string>
+    <string name="name_auto">Nama asli</string>
+    <string name="keep_if_larger">Pertahankan file asli jika lebih kecil</string>
+    <string name="keep_if_larger_hint">Melewati video yang sudah terkompresi dengan baik</string>
+
+    <!-- Cutting -->
+    <string name="start">Mulai</string>
+    <string name="end">Akhir</string>
+    <string name="start_here">Mulai di sini</string>
+    <string name="end_here">Akhiri di sini</string>
+    <string name="step_back">Mundur satu langkah</string>
+    <string name="step_forward">Maju satu langkah</string>
+    <string name="result_length">Hasil: %s</string>
+    <string name="add_part">Tambahkan bagian</string>
+    <string name="remove_part">Hapus bagian ini</string>
+    <string name="cutting">Pemotongan</string>
+    <string name="selected_parts">Bagian yang dipilih</string>
+    <string name="keep_parts">Pertahankan</string>
+    <string name="remove_parts">Buang</string>
+    <string name="lossless_cut">Potong cepat tanpa penurunan kualitas</string>
+    <string name="lossless_cut_hint">Selesai dalam hitungan detik. Potongan bisa mulai sedikit lebih awal.</string>
+    <string name="separate_files">Simpan bagian sebagai file terpisah</string>
+    <string name="separate_files_hint">Jika tidak, semuanya digabung menjadi satu</string>
+    <string name="timeline_desc">Linimasa. Tarik gagangnya untuk memilih bagian.</string>
+    <string name="zoom_in">Perbesar</string>
+    <string name="zoom_out">Perkecil</string>
+
+    <!-- Joining -->
+    <string name="joining">Penggabungan</string>
+    <string name="arrange">Susunan</string>
+    <string name="merge_sequence">Berurutan</string>
+    <string name="merge_side">Berdampingan</string>
+    <string name="merge_stack">Atas dan bawah</string>
+    <string name="merge_grid">Petak</string>
+    <string name="take_turns">Putar bergantian</string>
+    <string name="take_turns_hint">Setiap klip menunggu klip sebelumnya selesai</string>
+    <string name="edit_clip">Edit klip</string>
+    <string name="part_of">%1$s dari %2$s</string>
+    <string name="muted">tanpa suara</string>
+    <string name="mute_clip">Bisukan klip ini</string>
+    <string name="use_whole_clip">Gunakan seluruh file</string>
+    <string name="lossless_join">Gabung cepat tanpa penurunan kualitas</string>
+    <string name="lossless_join_hint">File ini cocok, jadi dapat digabungkan dalam hitungan detik</string>
+    <string name="lossless_join_no">Hanya untuk file utuh dengan ukuran dan codec yang sama</string>
+    <string name="crossfade">Crossfade</string>
+    <string name="different_shapes">Video dengan rasio berbeda</string>
+    <string name="drag_to_reorder">Tarik untuk mengubah urutan</string>
+
+    <!-- Other tools -->
+    <string name="exact_speed">Kecepatan persis</string>
+    <string name="keep_pitch">Suara tetap alami</string>
+    <string name="keep_pitch_hint">Jika tidak, nada suara berubah mengikuti kecepatan</string>
+    <string name="smooth_slow">Gerak lambat lebih halus</string>
+    <string name="smooth_slow_hint">Menambahkan frame perantara</string>
+    <string name="reverse">Putar mundur</string>
+    <string name="reverse_hint">Lebih lama daripada perubahan lain</string>
+    <string name="split_into">Cara membagi</string>
+    <string name="length_each">Durasi tiap bagian</string>
+    <string name="equal_parts">Atau bagian sama panjang</string>
+    <string name="number_of_files">Jumlah file</string>
+    <string name="webp_hint">Warna WebP lebih baik dan ukurannya jauh lebih kecil. GIF dapat dipakai di mana saja.</string>
+    <string name="colours">Warna</string>
+    <string name="repeat_forever">Ulangi terus</string>
+    <string name="frames_many">Banyak gambar</string>
+    <string name="frames_one">Satu gambar</string>
+    <string name="frame_at">Gambar pada</string>
+    <string name="frame_at_hint">Geser bilah posisi untuk memilih</string>
+    <string name="one_every">Satu setiap</string>
+    <string name="stabilize_hint">Makin kuat, gambar makin diperbesar sedikit</string>
+    <string name="watermark">Watermark</string>
+    <string name="opacity">Opasitas</string>
+    <string name="top_left">Kiri atas</string>
+    <string name="top_right">Kanan atas</string>
+    <string name="centre">Tengah</string>
+    <string name="bottom_left">Kiri bawah</string>
+    <string name="bottom_right">Kanan bawah</string>
+    <string name="repair_note">Membangun ulang indeks dan pengaturan waktu file tanpa encoding ulang. Jika itu belum cukup, video dienkode ulang. Rekaman yang indeksnya tidak pernah ditulis tidak dapat dipulihkan.</string>
+    <string name="ffmpeg_command">Perintah</string>
+    <string name="command_help">Tulis {in} untuk file pertama, {in2} untuk file kedua, dan {out} beserta ekstensi untuk hasilnya, misalnya {out}.mp4.</string>
+    <string name="examples">Contoh</string>
+    <string name="example_remux">Ubah kontainernya saja</string>
+    <string name="example_faststart">Mulai diputar lebih cepat di web</string>
+    <string name="example_av1">AV1 dengan Opus</string>
+    <string name="example_boomerang">Efek bumerang</string>
+
+    <!-- Queue -->
+    <string name="preparing">Menyiapkan…</string>
+    <string name="phase_analysing">Mencari setelan terbaik…</string>
+    <string name="phase_finishing">Menyimpan…</string>
+    <string name="time_left">Sisa %s</string>
+    <string name="eta_seconds">%d dtk</string>
+    <string name="eta_minutes">%d mnt</string>
+    <string name="eta_hours">%1$d j %2$d mnt</string>
+    <string name="state_queued">Menunggu</string>
+    <string name="state_running">Berjalan</string>
+    <string name="state_paused">Dijeda</string>
+    <string name="state_done">Selesai</string>
+    <string name="state_kept">Pakai file asli</string>
+    <string name="state_failed">Gagal</string>
+    <string name="state_cancelled">Dibatalkan</string>
+    <string name="up_next">Berikutnya</string>
+    <string name="finished">Selesai</string>
+    <string name="move_up">Naikkan</string>
+    <string name="remove_from_list">Hapus dari daftar</string>
+    <string name="will_continue">Dilanjutkan dari titik terakhir</string>
+    <string name="queue_empty">Antrean kosong</string>
+    <string name="queue_empty_text">File yang Anda konversi muncul di sini. Anda dapat keluar dari aplikasi selama proses berjalan.</string>
+    <string name="cancel_all">Batalkan semua</string>
+    <string name="cancel_all_title">Batalkan semuanya?</string>
+    <string name="cancel_all_text">File yang sudah selesai tetap disimpan. Sisanya tidak akan dikonversi.</string>
+    <string name="keep_going">Lanjutkan konversi</string>
+    <string name="cancel_one_title">Hentikan konversi ini?</string>
+    <string name="cancel_one_text">Progresnya akan hilang. File asli tidak berubah.</string>
+    <string name="clear_failed">Bersihkan</string>
+    <string name="battery_tip">Ponsel Anda mungkin menghentikan konversi panjang untuk menghemat baterai. Izinkan aktivitas latar belakang untuk mencegahnya.</string>
+    <string name="battery_allow">Izinkan</string>
+    <string name="kept_original_short">Sudah kecil, file asli dipertahankan</string>
+    <string name="kept_original_text">Hasilnya akan berukuran sekitar %1$s, sedangkan aslinya hanya %2$s. File asli dipertahankan dan tidak ada yang disimpan.</string>
+    <string name="compress_anyway">Tetap kompres</string>
+    <string name="change_options">Ubah opsi</string>
+    <string name="retry_software">Coba dengan software</string>
+    <string name="technical_details">Detail teknis</string>
+    <string name="err_unknown">Terjadi masalah saat mengonversi.</string>
+    <string name="err_space">Ruang kosong tidak cukup. Hapus beberapa file, lalu coba lagi.</string>
+    <string name="err_no_video">File ini tidak memiliki video.</string>
+    <string name="err_no_audio">File ini tidak memiliki audio.</string>
+    <string name="err_unreadable">File sudah tidak ada atau aplikasi tidak lagi dapat membacanya. Pilih lagi filenya.</string>
+    <string name="err_corrupt">File rusak atau tidak lengkap.</string>
+    <string name="err_unsupported">File ini memakai codec yang tidak didukung.</string>
+    <string name="err_target">Ukuran itu terlalu kecil untuk video sepanjang ini. Pilih yang lebih besar.</string>
+    <string name="err_nothing">Tidak akan ada yang tersisa untuk disimpan. Ubah pilihan Anda.</string>
+    <string name="err_two_files">Penggabungan memerlukan minimal dua file.</string>
+    <string name="err_command">Perintah belum lengkap.</string>
+    <string name="err_save">Hasil tidak dapat disimpan. Periksa folder di Setelan.</string>
+
+    <!-- Results -->
+    <string name="library_empty">Belum ada hasil</string>
+    <string name="library_empty_text">Semua yang Anda buat tercantum di sini.</string>
+    <string name="open_with">Buka dengan</string>
+    <string name="use_in_tool">Gunakan di alat lain</string>
+    <string name="delete_title">Hapus?</string>
+    <string name="delete_original">Hapus file asli</string>
+    <string name="delete_original_hint">Mengosongkan ruang yang dipakai file lama</string>
+    <string name="delete_original_text">“%s” akan dihapus dari ponsel Anda. Periksa hasilnya dahulu karena tindakan ini tidak dapat diurungkan.</string>
+    <string name="delete_failed">Android tidak mengizinkan penghapusan file ini</string>
+    <string name="rename_failed">Tidak dapat mengganti nama. Nama mungkin sudah dipakai.</string>
+    <string name="saved_in">Disimpan di</string>
+    <string name="took">Waktu proses</string>
+    <string name="fell_back">Chip video tidak dapat menangani file ini, jadi file dikonversi dengan software.</string>
+    <string name="no_app">Tidak ada aplikasi yang dapat membuka file ini</string>
+
+    <!-- File details -->
+    <string name="container">Kontainer</string>
+    <string name="duration">Durasi</string>
+    <string name="bitrate">Bitrate</string>
+    <string name="chapters">Bab</string>
+    <string name="tags">Tag</string>
+    <string name="codec">Codec</string>
+    <string name="profile">Profil</string>
+    <string name="rotation">Rotasi</string>
+    <string name="variable">variabel</string>
+    <string name="colour_depth">Kedalaman warna</string>
+    <string name="colour_space">Ruang warna</string>
+    <string name="dynamic_range">Rentang dinamis</string>
+    <string name="scan">Pemindaian</string>
+    <string name="interlaced">Interlaced</string>
+
+    <!-- Settings -->
+    <string name="saving">Penyimpanan</string>
+    <string name="save_to">Simpan ke</string>
+    <string name="save_default">Movies dan Music</string>
+    <string name="save_default_hint">Di folder bernama Codeclyra</string>
+    <string name="save_next">Di samping file asli</string>
+    <string name="save_next_hint">Jika Android mengizinkan penulisan di sana</string>
+    <string name="save_folder">Pilih folder…</string>
+    <string name="save_folder_hint">Folder mana pun, termasuk kartu SD</string>
+    <string name="name_pattern">Nama file baru</string>
+    <string name="keep_dates">Pertahankan tanggal asli</string>
+    <string name="keep_dates_hint">Hasil berada di samping file asli di galeri</string>
+    <string name="converting">Konversi</string>
+    <string name="profiles">Profil</string>
+    <string name="profile_name">Nama profil</string>
+    <string name="save_profile">Simpan opsi saat ini</string>
+    <string name="manage_profiles">Kelola profil</string>
+    <string name="delete_profile">Hapus profil?</string>
+    <string name="no_profiles">Belum ada profil</string>
+    <string name="no_profiles_text">Siapkan konversi, lalu ketuk bintang untuk menyimpan opsinya buat lain kali.</string>
+    <string name="use_by_default">Gunakan secara default</string>
+    <string name="use_by_default_hint">Konversi baru dimulai dengan opsi ini</string>
+    <string name="remember_options">Ingat opsi terakhir</string>
+    <string name="remember_options_hint">Setiap alat terbuka seperti terakhir Anda tinggalkan</string>
+    <string name="keep_screen_on">Layar tetap menyala saat mengonversi</string>
+    <string name="result_sound">Putar suara saat selesai</string>
+    <string name="background_work">Aktivitas latar belakang</string>
+    <string name="background_work_hint">Konversi panjang tetap selesai meski layar mati</string>
+    <string name="allowed">Diizinkan</string>
+    <string name="restricted">Dibatasi</string>
+    <string name="appearance">Tampilan</string>
+    <string name="theme">Tema</string>
+    <string name="theme_system">Sama dengan ponsel</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="dynamic_colour">Gunakan warna wallpaper</string>
+    <string name="dynamic_colour_hint">Serasi dengan tampilan ponsel Anda</string>
+    <string name="about">Tentang</string>
+    <string name="share_app">Beri tahu teman</string>
+    <string name="share_app_text">Saya memakai Codeclyra untuk mengompresi dan mengonversi video di ponsel. Bisa dipakai offline.</string>
+    <string name="privacy">Privasi</string>
+    <string name="version">Versi</string>
+    <string name="hw_codecs">Chip video: %s</string>
+    <string name="no_hw">Tidak ada encoder hardware</string>
+    <string name="licences">Lisensi open source</string>
+    <string name="show_gpl">Baca lisensi</string>
+
+    <!-- Notifications -->
+    <string name="channel_progress">Progres konversi</string>
+    <string name="channel_results">Konversi selesai</string>
+    <string name="waiting_title">Ada konversi yang menunggu</string>
+    <string name="waiting_text">Buka aplikasi untuk melanjutkan dari titik terakhir.</string>
+
+    <string-array name="help_questions">
+        <item>Bagaimana cara kerja kompresi Cerdas?</item>
+        <item>Mengapa file asli saya dipertahankan?</item>
+        <item>Format apa yang sebaiknya saya pilih?</item>
+        <item>Hasilnya tidak bisa diputar. Apa yang harus saya lakukan?</item>
+        <item>Bagaimana cara mempercepat konversi?</item>
+        <item>Bolehkah saya keluar dari aplikasi saat proses berjalan?</item>
+        <item>Apa yang terjadi jika ponsel saya dimulai ulang?</item>
+        <item>Saya tidak menemukan file di daftar</item>
+        <item>Mengapa potongan cepat mulai sedikit lebih awal?</item>
+        <item>Di mana hasil saya disimpan?</item>
+        <item>Apa arti “rusak atau tidak lengkap”?</item>
+        <item>Setelan apa yang cocok untuk TV atau pemutar DVD?</item>
+    </string-array>
+    <string-array name="help_answers">
+        <item>Aplikasi mengenkode beberapa cuplikan singkat dari video Anda, membandingkannya dengan aslinya memakai model penglihatan manusia, lalu memilih kompresi terkuat yang masih mencapai kualitas pilihan Anda. Video yang mudah menyusut banyak, sedangkan yang sulit tetap mendapat detail yang dibutuhkan.</item>
+        <item>Beberapa video, misalnya dari aplikasi pesan, sudah sangat terkompresi. Jika dienkode lagi, ukurannya bertambah atau kualitasnya terlihat menurun, jadi aplikasi membiarkannya. Anda dapat menonaktifkan ini di Opsi lainnya.</item>
+        <item>MP4 dengan H.264 dapat diputar hampir di mana saja. Pilih HEVC untuk file lebih kecil di perangkat yang lebih baru, dan AV1 untuk file terkecil di perangkat terbaru. MKV paling cocok untuk beberapa trek audio dan subtitel.</item>
+        <item>Pemutarnya mungkin tidak mendukung codec tersebut. Konversi lagi ke MP4 dengan video H.264 dan audio AAC, yang dapat diputar di hampir semua perangkat.</item>
+        <item>Gunakan encoder hardware, pilih “Biarkan apa adanya” jika hanya jenis file yang perlu diubah, atau turunkan resolusinya. Untuk memotong dan menggabungkan, gunakan opsi cepat.</item>
+        <item>Ya. Konversi berlanjut di latar belakang dan progresnya ditampilkan di notifikasi. Beberapa ponsel menghentikan aplikasi latar belakang untuk menghemat baterai. Izinkan aktivitas latar belakang di Setelan untuk mencegahnya.</item>
+        <item>Video panjang disimpan dalam potongan pendek selama dikonversi. Saat Anda membuka aplikasi lagi, proses berlanjut setelah potongan terakhir yang selesai.</item>
+        <item>Android hanya mencantumkan jenis file yang dikenalnya. Gunakan Jelajahi untuk membuka semua file, termasuk VOB, MTS, FLV, dan DAV.</item>
+        <item>Tanpa encoding ulang, video hanya dapat dimulai dari gambar utuh, yang muncul setiap beberapa detik. Nonaktifkan potong cepat untuk memulai tepat di frame yang diinginkan.</item>
+        <item>Di folder bernama Codeclyra di dalam Movies, Music, atau Pictures. Anda dapat memilih folder lain di Setelan, termasuk di kartu SD.</item>
+        <item>Perekaman mungkin terhenti sebelum selesai, misalnya karena baterai habis. Indeks file tidak ada dan tidak dapat dibuat ulang.</item>
+        <item>Banyak TV dapat memutar MP4 dengan H.264 dan AAC. Pemutar DVD dan TV lama memerlukan MPG atau VOB dengan video MPEG-2 dan audio AC-3.</item>
+    </string-array>
+    <!-- Added later -->
+    <string name="about_size">Sekitar %s</string>
+    <string name="priority">Apa yang paling penting?</string>
+    <string name="prio_fast">Kecepatan</string>
+    <string name="prio_fast_hint">Memakai chip video. Dapat diputar di sebagian besar perangkat sejak 2016.</string>
+    <string name="prio_small">File terkecil</string>
+    <string name="prio_small_hint">Sering setengah ukuran, tetapi jauh lebih lama. Perlu pemutar terbaru.</string>
+    <string name="prio_compatible">Diputar di mana saja</string>
+    <string name="prio_compatible_hint">Untuk ponsel, TV, dan komputer lama. File lebih besar.</string>
+    <string name="saved_elsewhere">Tidak dapat menyimpan di lokasi pilihan. File ada di %s.</string>
+    <string name="update_profile">Perbarui “%s”</string>
+    <string name="not_now">Jangan sekarang</string>
+    <string name="move_down">Turunkan</string>
+    <string name="sort_ascending">Menaik</string>
+    <string name="sort_descending">Menurun</string>
+    <string name="ready_setups">Setelan siap pakai</string>
+    <string name="ready_setups_hint">Untuk aplikasi chat, TV, pemutar lama, dan lainnya</string>
+    <string name="preset_chat">Aplikasi chat</string>
+    <string name="preset_chat_hint">Hingga 16 MB, 720p</string>
+    <string name="preset_mail">Email</string>
+    <string name="preset_mail_hint">Hingga 25 MB, 720p</string>
+    <string name="preset_story">Story atau video pendek</string>
+    <string name="preset_story_hint">Memenuhi layar ponsel, 1080×1920</string>
+    <string name="preset_tv">TV dan komputer</string>
+    <string name="preset_tv_hint">Diputar hampir di mana saja, hingga 1080p</string>
+    <string name="preset_old_tv">TV atau pemutar DVD lama</string>
+    <string name="preset_old_tv_hint">AVI dengan Xvid dan MP3, 480p</string>
+    <string name="preset_old_phone">Ponsel lama</string>
+    <string name="preset_old_phone_hint">3GP, 240p</string>
+    <string name="preset_archive">Arsip</string>
+    <string name="preset_archive_hint">File terkecil yang tampak identik. Lambat.</string>
+    <string name="preset_editing">Penyuntingan video</string>
+    <string name="preset_editing_hint">ProRes untuk komputer. Sangat besar.</string>
+    <string name="preset_music">Musik</string>
+    <string name="preset_music_hint">MP3, 320 kbps</string>
+    <string name="preset_voice">Rekaman suara</string>
+    <string name="preset_voice_hint">Kecil dan jernih, volume merata</string>
+    <string name="preset_lossless">Lossless</string>
+    <string name="preset_lossless_hint">FLAC, tanpa penurunan kualitas</string>
+    <string name="delete_originals">Hapus file asli</string>
+    <string name="licences_text">Codeclyra mengonversi file dengan FFmpeg, yang dijalankan sebagai program terpisah. Versi FFmpeg ini menyertakan x264, x265, dan vid.stab, sehingga dilisensikan di bawah GNU General Public License, versi 2 atau yang lebih baru, dan Anda dapat meminta kode sumbernya.</string>
+    <plurals name="originals_left"><item quantity="other">%1$d file asli masih ada di ponsel (%2$s).</item></plurals>
+    <plurals name="delete_originals_text"><item quantity="other">Video hasil kompresi tetap disimpan. %d file asli tidak dapat dipulihkan.</item></plurals>
+
+    <!-- About and updates -->
+    <string name="about_hint">Pembaruan, kode sumber, dan kontak</string>
+    <string name="about_text">Mengonversi, mengompresi, dan mengedit video serta musik di ponsel. Gratis, sumber terbuka, dan tanpa iklan.</string>
+    <string name="updates">Pembaruan</string>
+    <string name="update">Perbarui</string>
+    <string name="update_check">Periksa pembaruan</string>
+    <string name="update_checking">Memeriksa…</string>
+    <string name="update_none">Anda memiliki versi terbaru</string>
+    <string name="update_offline">Tidak dapat memeriksa. Apakah Anda online?</string>
+    <string name="update_auto">Periksa otomatis</string>
+    <string name="update_auto_hint">Sekali sehari. Tidak ada data tentang Anda atau file Anda yang dikirim.</string>
+    <string name="update_available">Versi %s tersedia</string>
+    <string name="update_download">Unduh dan instal (%s)</string>
+    <string name="update_downloading">%1$s dari %2$s</string>
+    <string name="update_download_failed">Unduhan tidak selesai. Coba lagi.</string>
+    <string name="update_install">Instal</string>
+    <string name="update_installing">Menginstal. Aplikasi akan tertutup sebentar.</string>
+    <string name="update_allow">Izinkan penginstalan</string>
+    <string name="update_allow_hint">Android memerlukan izin Anda sekali agar Codeclyra dapat menginstal pembaruannya sendiri.</string>
+    <string name="update_busy">Pembaruan menunggu sampai konversi Anda selesai.</string>
+    <string name="update_install_failed">Android tidak dapat menginstal pembaruan. Coba lagi.</string>
+    <string name="update_signature">Versi ini ditandatangani dengan kunci lain sehingga tidak dapat menggantikan versi Anda. Unduh dari situs web dan instal setelah menghapus yang ini.</string>
+    <string name="open_website">Buka situs web</string>
+    <string name="update_done">Diperbarui ke versi %s</string>
+    <string name="update_done_text">Ketuk untuk membuka Codeclyra</string>
+    <string name="whats_new">Yang baru</string>
+    <string name="source_code">Kode sumber</string>
+    <string name="report_problem">Laporkan masalah</string>
+    <string name="report_problem_hint">Atau usulkan sesuatu yang baru</string>
+    <string name="developer">Pengembang</string>
+    <string name="this_phone">Ponsel ini</string>
+    <string name="licences_own">Codeclyra adalah perangkat lunak bebas di bawah GNU General Public License versi 3. Kode sumber aplikasi dan FFmpeg-nya ada di GitHub.</string>
+    <string name="privacy_text">File Anda tidak pernah keluar dari ponsel ini. Tanpa iklan, tanpa pelacakan, tanpa akun. Internet hanya dipakai untuk mencari versi baru.</string>
+</resources>

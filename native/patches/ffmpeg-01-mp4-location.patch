@@ -1,0 +1,13 @@
+diff --git a/libavformat/movenc.c b/libavformat/movenc.c
+index 759ef94..53e2482 100644
+--- a/libavformat/movenc.c
++++ b/libavformat/movenc.c
+@@ -5240,6 +5240,8 @@ static int mov_write_udta_tag(AVIOContext *pb, MOVMuxContext *mov,
+         /* iTunes meta data */
+         mov_write_meta_tag(pb_buf, mov, s);
+         mov_write_loci_tag(s, pb_buf);
++        // Android's media scanner and galleries only read the position from \251xyz
++        mov_write_string_metadata(s, pb_buf, "\251xyz", "location",    0);
+     }
+ 
+     if (s->nb_chapters && !(mov->flags & FF_MOV_FLAG_DISABLE_CHPL))
