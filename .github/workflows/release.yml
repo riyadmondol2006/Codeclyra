@@ -72,7 +72,16 @@ jobs:
             echo "publish=false" >> "$GITHUB_OUTPUT"
             echo "::warning title=Nothing was published::Missing repository secrets:$missing. Add them under Settings > Secrets and variables > Actions, then run this workflow again."
           else
-            tr -d '[:space:]' <<< "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/release.keystore"
+            key="$RUNNER_TEMP/release.keystore"
+            if ! grep -v '^-----' <<< "$KEYSTORE_BASE64" | tr -d '[:space:]' | base64 --decode > "$key"; then
+              echo "::error title=KEYSTORE_BASE64::This secret is not valid Base64. Create it with: base64 -w0 my-key.jks"; exit 1
+            fi
+            if ! keytool -list -keystore "$key" -storepass:env KEYSTORE_PASSWORD > /dev/null 2>&1; then
+              echo "::error title=KEYSTORE_PASSWORD::The keystore does not open. Check KEYSTORE_PASSWORD, and that KEYSTORE_BASE64 is the whole file."; exit 1
+            fi
+            if ! keytool -list -keystore "$key" -storepass:env KEYSTORE_PASSWORD -alias "$KEY_ALIAS" > /dev/null 2>&1; then
+              echo "::error title=KEY_ALIAS::The keystore has no key with this name. This lists them: keytool -list -keystore my-key.jks"; exit 1
+            fi
             echo "publish=true" >> "$GITHUB_OUTPUT"
           fi
 

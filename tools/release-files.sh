@@ -22,7 +22,8 @@ grep -m1 "SHA-256" <<< "$certs"
 (cd release && sha256sum ./*.apk | sed 's# \./# #' > SHA256SUMS.txt)
 
 previous=$(git tag --list 'v*' --sort=-v:refname | grep -vx "v$name" | head -1 || true)
-changes=$(git log ${previous:+"$previous.."}HEAD --no-merges --pretty='- %s' -n 25 | grep -viE '^- (docs|ci|test|build)[:(]' || true)
+if [ -n "$previous" ]; then changes=$(git log "$previous..HEAD" --no-merges --pretty='- %s' -n 25 | grep -viE '^- (docs|ci|test|build)[:(]' || true)
+else changes="- First public release: convert, compress, cut, join and repair videos and music on your phone"; fi
 jq -n --arg v "$name" --argjson c "$build" --arg notes "$(head -8 <<< "$changes")" --argjson files "$files" '{versionName: $v, versionCode: $c, notes: $notes, files: $files}' > release/update.json
 
 cat > release-notes.md <<N
