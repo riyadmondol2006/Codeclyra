@@ -56,7 +56,8 @@ jobs:
         run: |
           echo "CODECLYRA_NATIVE_WORK=$HOME/native-work" >> "$GITHUB_ENV"
           sudo apt-get update -q
-          sudo apt-get install -yq meson ninja-build autoconf automake libtool pkg-config gperf gettext autopoint nasm
+          sudo apt-get install -yq ninja-build autoconf automake libtool pkg-config gperf gettext autopoint nasm
+          pipx install 'meson>=1.11' # Ubuntu's own is too old for fontconfig
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;30.0.16248370" "cmake;4.1.2" > /dev/null
       - name: Download the sources

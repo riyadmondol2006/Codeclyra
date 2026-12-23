@@ -104,7 +104,7 @@ native/build.sh arm64-v8a       # also armeabi-v7a and x86_64
 ./gradlew :app:testDebugUnitTest
 ```
 
-Needs Linux, JDK 21 or newer, Android SDK 37.2, NDK 30.0.16248370, CMake 4.1.2, meson, ninja, autotools and gperf.
+Needs Linux, JDK 21 or newer, Android SDK 37.2, NDK 30.0.16248370, CMake 4.1.2, meson 1.11, ninja, autotools and gperf.
 To skip the native build, download the three `.tar.xz` files of the newest `native-…`
 [pre-release](https://github.com/riyadmondol2006/Codeclyra/releases) and unpack them in `app/src/main/jniLibs/`.
 
